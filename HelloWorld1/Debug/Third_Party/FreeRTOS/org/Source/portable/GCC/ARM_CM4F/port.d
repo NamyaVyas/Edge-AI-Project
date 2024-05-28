@@ -1,0 +1,20 @@
+Third_Party/FreeRTOS/org/Source/portable/GCC/ARM_CM4F/port.o: \
+ ../Third_Party/FreeRTOS/org/Source/portable/GCC/ARM_CM4F/port.c \
+ C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/FreeRTOS.h \
+ C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/config/FreeRTOSConfig.h \
+ C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/projdefs.h \
+ C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/portable.h \
+ C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/deprecated_definitions.h \
+ C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/portable/GCC/ARM_CM4F/portmacro.h \
+ C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/mpu_wrappers.h \
+ C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/task.h \
+ C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/list.h
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/FreeRTOS.h:
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/config/FreeRTOSConfig.h:
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/projdefs.h:
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/portable.h:
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/deprecated_definitions.h:
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/portable/GCC/ARM_CM4F/portmacro.h:
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/mpu_wrappers.h:
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/task.h:
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/HelloWorld1/Third_Party/FreeRTOS/org/Source/include/list.h:

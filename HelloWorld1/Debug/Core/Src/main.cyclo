@@ -1,0 +1,8 @@
+../Core/Src/main.c:75:5:main	1
+../Core/Src/main.c:116:6:blink_task	1
+../Core/Src/main.c:121:6:print_task	1
+../Core/Src/main.c:127:1:vApplicationMallocFailedHook	1
+../Core/Src/main.c:131:1:vApplicationIdleHook	1
+../Core/Src/main.c:138:6:SystemClock_Config	3
+../Core/Src/main.c:180:13:MX_GPIO_Init	1
+../Core/Src/main.c:211:6:Error_Handler	1

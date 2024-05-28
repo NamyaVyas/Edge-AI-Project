@@ -1,0 +1,10 @@
+13:29:26 **** Build of configuration Debug for project Task_creation ****
+make -j4 all 
+arm-none-eabi-size  Task_creation.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23208	     24	  20496	  43728	   aad0	Task_creation.elf
+Finished building: default.size.stdout
+ 
+
+13:29:27 Build Finished. 0 errors, 0 warnings. (took 843ms)
+

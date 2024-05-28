@@ -1,0 +1,39 @@
+14:45:50 **** Incremental Build of configuration Debug for project Queue ****
+make -j4 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../Core/Inc -I"C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/Queue/Third_Party/FreeRTOS/org/Source/include" -I"C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/Queue/config" -I"C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/Queue/Third_Party/FreeRTOS/org/Source/portable/GCC/ARM_CM4F" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:194:1: warning: return type defaults to 'int' [-Wimplicit-int]
+  194 | vApplicationMallocFailedHook(){
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:194:1: warning: conflicting types for 'vApplicationMallocFailedHook'
+In file included from C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/Queue/Third_Party/FreeRTOS/org/Source/include/FreeRTOS.h:65,
+                 from ../Core/Src/main.c:21:
+C:/Users/Namya/STM32CubeIDE/workspace_1.14.3/Queue/Third_Party/FreeRTOS/org/Source/include/portable.h:201:10: note: previous declaration of 'vApplicationMallocFailedHook' with type 'void(void)'
+  201 |     void vApplicationMallocFailedHook( void ); /*lint !e526 Symbol not defined as it is an application callback. */
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.11.3.rel1.win32_1.1.100.202309141235\tools\bin/../lib/gcc/arm-none-eabi/11.3.1/../../../../arm-none-eabi/include/stdio.h: In function 'fputc':
+../Core/Src/main.c:65:1: warning: control reaches end of non-void function [-Wreturn-type]
+   65 | }
+      | ^
+../Core/Src/main.c: In function 'Receiver_Task':
+../Core/Src/main.c:187:92: warning: ' to the queue
+
+Leaving RECEI...' directive writing 42 bytes into a region of size between 5 and 15 [-Wformat-overflow=]
+  187 |                         sprintf(str, " Successfully RECEIVED the number %d to the queue\n\rLeaving RECEIVER Task\n\r\n\r\n\r",received);
+      |                                                                           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:187:25: note: 'sprintf' output between 78 and 88 bytes into a destination of size 50
+  187 |                         sprintf(str, " Successfully RECEIVED the number %d to the queue\n\rLeaving RECEIVER Task\n\r\n\r\n\r",received);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "Queue.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Namya\STM32CubeIDE\workspace_1.14.3\Queue\STM32F429ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Queue.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Queue.elf
+ 
+arm-none-eabi-size  Queue.elf 
+arm-none-eabi-objdump -h -S Queue.elf  > "Queue.list"
+   text	   data	    bss	    dec	    hex	filename
+  26372	    120	  79264	 105756	  19d1c	Queue.elf
+Finished building: default.size.stdout
+ 
+Finished building: Queue.list
+ 
+
+14:45:53 Build Finished. 0 errors, 4 warnings. (took 2s.861ms)
+
