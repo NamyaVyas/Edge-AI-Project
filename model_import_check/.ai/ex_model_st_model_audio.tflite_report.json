@@ -1,0 +1,403 @@
+{
+    "_allocate_inputs": 4,
+    "_allocate_outputs": 4,
+    "cli_parameters": "analyze --target stm32f4 --name ex_model -m C:/Users/Namya/Downloads/st_model_audio.tflite --compression high --verbosity 1 --allocate-inputs -O ram --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace164987442307410016612055635086521903 --output C:/Users/Namya/.stm32cubemx/ex_model_output",
+    "cli_version": {
+        "extra": "19802",
+        "major": 9,
+        "micro": 0,
+        "minor": 0
+    },
+    "cli_version_str": "9.0.0-19802",
+    "code_size": 0,
+    "compression": [],
+    "date_time": "Mon May 13 18:49:05 2024",
+    "error": 0,
+    "error_str": [],
+    "exec_cmd": "analyze",
+    "exec_duration": 0.0,
+    "hash": "0x1dacb967dd843942c79b64d5e38ba883",
+    "inputs": [
+        "serving_default_input_20"
+    ],
+    "layers": [
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 0,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 307200,
+                    "fmt": {
+                        "format": "float"
+                    },
+                    "shape": [
+                        600,
+                        1,
+                        128
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 0,
+            "inputs": [],
+            "name": "serving_default_input_20",
+            "original": "",
+            "type": "Input"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 11059216,
+                "n_params": 160,
+                "psize": 640,
+                "rom_output": {
+                    "c_size": 1228800,
+                    "fmt": {
+                        "format": "float"
+                    },
+                    "shape": [
+                        300,
+                        16,
+                        64
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 0,
+            "inputs": [
+                "serving_default_input_20"
+            ],
+            "name": "conv2d_0",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 1228800,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 0
+            },
+            "id": 0,
+            "inputs": [
+                "conv2d_0"
+            ],
+            "name": "nl_0_nl",
+            "original": "CONV_2D",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                0
+            ],
+            "extras": {
+                "n_macc": 1228800,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 640
+            },
+            "id": 1,
+            "inputs": [
+                "nl_0_nl"
+            ],
+            "name": "pool_1",
+            "original": "MAX_POOL_2D",
+            "type": "Pool"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 88473632,
+                "n_params": 4640,
+                "psize": 18560,
+                "rom_output": {
+                    "c_size": 614400,
+                    "fmt": {
+                        "format": "float"
+                    },
+                    "shape": [
+                        150,
+                        32,
+                        32
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 2,
+            "inputs": [
+                "pool_1"
+            ],
+            "name": "conv2d_2",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 614400,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 0
+            },
+            "id": 2,
+            "inputs": [
+                "conv2d_2"
+            ],
+            "name": "nl_2_nl",
+            "original": "CONV_2D",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                1
+            ],
+            "extras": {
+                "n_macc": 614400,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 18560
+            },
+            "id": 3,
+            "inputs": [
+                "nl_2_nl"
+            ],
+            "name": "pool_3",
+            "original": "MAX_POOL_2D",
+            "type": "Pool"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 22118464,
+                "n_params": 18496,
+                "psize": 73984,
+                "rom_output": {
+                    "c_size": 75776,
+                    "fmt": {
+                        "format": "float"
+                    },
+                    "shape": [
+                        37,
+                        64,
+                        8
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 4,
+            "inputs": [
+                "pool_3"
+            ],
+            "name": "conv2d_4",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 76800,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 0
+            },
+            "id": 4,
+            "inputs": [
+                "conv2d_4"
+            ],
+            "name": "nl_4_nl",
+            "original": "CONV_2D",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                2
+            ],
+            "extras": {
+                "n_macc": 75776,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 73984
+            },
+            "id": 5,
+            "inputs": [
+                "nl_4_nl"
+            ],
+            "name": "pool_5",
+            "original": "MAX_POOL_2D",
+            "type": "Pool"
+        },
+        {
+            "c_id": [
+                3
+            ],
+            "extras": {
+                "n_macc": 18944,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 256,
+                    "fmt": {
+                        "format": "float"
+                    },
+                    "shape": [
+                        1,
+                        64,
+                        1
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 6,
+            "inputs": [
+                "pool_5"
+            ],
+            "name": "pool_6",
+            "original": "MEAN",
+            "type": "Pool"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 0,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 0
+            },
+            "id": 6,
+            "inputs": [
+                "pool_6"
+            ],
+            "name": "reshape_6_reshape",
+            "original": "MEAN",
+            "type": "Reshape"
+        },
+        {
+            "c_id": [
+                4
+            ],
+            "extras": {
+                "n_macc": 0,
+                "n_params": 384,
+                "psize": 1536,
+                "rom_size": 216
+            },
+            "id": 7,
+            "inputs": [],
+            "name": "custom_model_dense_MatMul",
+            "original": "",
+            "type": "Placeholder"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 0,
+                "n_params": 6,
+                "psize": 24,
+                "rom_size": 0
+            },
+            "id": 7,
+            "inputs": [],
+            "name": "custom_model_dense_BiasAdd_ReadVariableOp",
+            "original": "",
+            "type": "Placeholder"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 390,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 24,
+                    "fmt": {
+                        "format": "float"
+                    },
+                    "shape": [
+                        6
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 7,
+            "inputs": [
+                "reshape_6_reshape",
+                "custom_model_dense_MatMul",
+                "custom_model_dense_BiasAdd_ReadVariableOp"
+            ],
+            "name": "gemm_7",
+            "original": "FULLY_CONNECTED",
+            "type": "Gemm"
+        },
+        {
+            "c_id": [
+                5
+            ],
+            "extras": {
+                "n_macc": 90,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 24,
+                    "fmt": {
+                        "format": "float"
+                    },
+                    "shape": [
+                        6
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 8,
+            "inputs": [
+                "gemm_7"
+            ],
+            "name": "nl_8",
+            "original": "SOFTMAX",
+            "type": "Nonlinearity"
+        }
+    ],
+    "model_files": [
+        "C:\\Users\\Namya\\Downloads\\st_model_audio.tflite"
+    ],
+    "model_n_params": 23686,
+    "model_name": "st_model_audio",
+    "model_size": 94744,
+    "model_type": "tflite",
+    "name": "ex_model",
+    "outputs": [
+        "nl_8"
+    ],
+    "ram_io_size": [
+        0,
+        0
+    ],
+    "ram_size": 1399776,
+    "report_version": 1.1,
+    "rom_cfact": 1.0,
+    "rom_heap_inspector": 2048,
+    "rom_inputs": [
+        {
+            "c_size": 307200,
+            "c_type": "float",
+            "name": "serving_default_input_20"
+        }
+    ],
+    "rom_n_macc": 125509712,
+    "rom_outputs": [
+        {
+            "c_size": 24,
+            "c_type": "float",
+            "name": "nl_8"
+        }
+    ],
+    "rom_size": 93464,
+    "strategy": "",
+    "tools_api_version": "9.0.0-19802",
+    "tools_version": "9.0.0-19802",
+    "val_error": -1.0,
+    "val_error_desc": "None (None) #-1",
+    "val_metrics": []
+}

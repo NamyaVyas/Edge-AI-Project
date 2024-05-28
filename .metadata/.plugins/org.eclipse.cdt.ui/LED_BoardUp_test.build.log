@@ -1,0 +1,10 @@
+13:29:30 **** Incremental Build of configuration Debug for project LED_BoardUp_test ****
+make -j4 all 
+arm-none-eabi-size  LED_BoardUp_test.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7504	     24	   1568	   9096	   2388	LED_BoardUp_test.elf
+Finished building: default.size.stdout
+ 
+
+13:29:31 Build Finished. 0 errors, 0 warnings. (took 434ms)
+

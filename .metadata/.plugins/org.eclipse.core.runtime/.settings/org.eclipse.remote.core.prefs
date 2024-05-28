@@ -1,0 +1,6 @@
+connections/org.eclipse.remote.serial.core.connectionType/i2s/serial.baudRate=11
+connections/org.eclipse.remote.serial.core.connectionType/i2s/serial.byteSize=3
+connections/org.eclipse.remote.serial.core.connectionType/i2s/serial.parity=0
+connections/org.eclipse.remote.serial.core.connectionType/i2s/serial.portName=COM7
+connections/org.eclipse.remote.serial.core.connectionType/i2s/serial.stopBits=0
+eclipse.preferences.version=1

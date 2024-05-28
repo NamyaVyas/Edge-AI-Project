@@ -1,0 +1,10 @@
+05:04:20 **** Incremental Build of configuration Debug for project store_i2s_data_array ****
+make -j4 all 
+arm-none-eabi-size  store_i2s_data_array.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14652	    112	   4744	  19508	   4c34	store_i2s_data_array.elf
+Finished building: default.size.stdout
+ 
+
+05:04:21 Build Finished. 0 errors, 0 warnings. (took 287ms)
+

@@ -1,0 +1,894 @@
+2024-05-27 12:04:09,109 [INFO] AI:971 - getUI adding AI com.st.microxplorer.plugins.ip.ai.AI@36986f84 on STMicroelectronics.X-CUBE-AI.9.0.0
+2024-05-27 12:04:09,140 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 12:04:09,140 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 12:04:09,140 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:24:28,791 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:24:28,792 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:24:28,792 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:24:28,793 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:24:28,793 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:24:28,793 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:24:28,802 [INFO] AIModelDetailledView:2350 - Analysis status: -
+2024-05-27 15:24:30,217 [INFO] AInterface:252 - ModelName:audiomodel; files:[C:\Users\Namya\Downloads\miniresnet_1stack.tflite]; type:Keras; compression:None
+2024-05-27 15:24:30,221 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace6923259538990005046346142712772994
+2024-05-27 15:24:30,223 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-05-27 15:24:30,232 [INFO] STM32CubeIDEBuilder:265 - Looking for gnu-tools-for-stm32 tools/bin/arm-none-eabi-gcc.exe in C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE
+2024-05-27 15:24:30,295 [INFO] STM32CubeIDEBuilder:294 - checking C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-05-27 15:24:30,296 [INFO] STM32CubeIDEBuilder:297 - ret=C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-05-27 15:24:30,296 [INFO] STM32CubeIDEBuilder:311 - returning C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-05-27 15:24:30,297 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;;C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin
+2024-05-27 15:24:30,303 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe analyze --target stm32f4 --name audiomodel -m C:/Users/Namya/Downloads/miniresnet_1stack.tflite --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace6923259538990005046346142712772994 --output C:/Users/Namya/.stm32cubemx/audiomodel_output
+2024-05-27 15:24:30,305 [INFO] AIModelDetailledView:2350 - Analysis status: pending
+2024-05-27 15:25:19,946 [INFO] CmdLine:67 - STEdgeAI Core v9.0.0-19802
+2024-05-27 15:25:22,548 [INFO] CmdLine:67 - Creating c (debug) info json file C:\Users\Namya\AppData\Local\Temp\mxAI_workspace6923259538990005046346142712772994\audiomodel_c_info.json
+2024-05-27 15:25:22,642 [INFO] CmdLine:67 -  
+2024-05-27 15:25:22,642 [INFO] CmdLine:67 -  Exec/report summary (analyze)
+2024-05-27 15:25:22,643 [INFO] CmdLine:67 -  ------------------------------------------------------------------------------------------------------------
+2024-05-27 15:25:22,643 [INFO] CmdLine:67 -  model file         :   C:\Users\Namya\Downloads\miniresnet_1stack.tflite                                    
+2024-05-27 15:25:22,643 [INFO] CmdLine:67 -  type               :   tflite                                                                               
+2024-05-27 15:25:22,643 [INFO] CmdLine:67 -  c_name             :   audiomodel                                                                           
+2024-05-27 15:25:22,646 [INFO] CmdLine:67 -  compression        :   none                                                                                 
+2024-05-27 15:25:22,647 [INFO] CmdLine:67 -  options            :   allocate-inputs, allocate-outputs                                                    
+2024-05-27 15:25:22,648 [INFO] CmdLine:67 -  optimization       :   balanced                                                                             
+2024-05-27 15:25:22,650 [INFO] CmdLine:67 -  target/series      :   stm32f4                                                                              
+2024-05-27 15:25:22,652 [INFO] CmdLine:67 -  workspace dir      :   C:\Users\Namya\AppData\Local\Temp\mxAI_workspace6923259538990005046346142712772994   
+2024-05-27 15:25:22,652 [INFO] CmdLine:67 -  output dir         :   C:\Users\Namya\.stm32cubemx\audiomodel_output                                        
+2024-05-27 15:25:22,655 [INFO] CmdLine:67 -  model_fmt          :   float                                                                                
+2024-05-27 15:25:22,655 [INFO] CmdLine:67 -  model_name         :   miniresnet_1stack                                                                    
+2024-05-27 15:25:22,655 [INFO] CmdLine:67 -  model_hash         :   0xb148697906dc8ab12536f6e1cd8693c4                                                   
+2024-05-27 15:25:22,656 [INFO] CmdLine:67 -  params #           :   438,346 items (1.67 MiB)                                                             
+2024-05-27 15:25:22,656 [INFO] CmdLine:67 -  ------------------------------------------------------------------------------------------------------------
+2024-05-27 15:25:22,656 [INFO] CmdLine:67 -  input 1/1          :   'serving_default_input_20', f32(1x64x50x1), 12.50 KBytes, activations                
+2024-05-27 15:25:22,660 [INFO] CmdLine:67 -  output 1/1         :   'nl_20', f32(1x10), 40 Bytes, activations                                            
+2024-05-27 15:25:22,662 [INFO] CmdLine:67 -  macc               :   12,806,304                                                                           
+2024-05-27 15:25:22,663 [INFO] CmdLine:67 -  weights (ro)       :   1,753,384 B (1.67 MiB) (1 segment)                                                   
+2024-05-27 15:25:22,664 [INFO] CmdLine:67 -  activations (rw)   :   238,592 B (233.00 KiB) (1 segment) *                                                 
+2024-05-27 15:25:22,665 [INFO] CmdLine:67 -  ram (total)        :   238,592 B (233.00 KiB) = 238,592 + 0 + 0                                             
+2024-05-27 15:25:22,665 [INFO] CmdLine:67 -  ------------------------------------------------------------------------------------------------------------
+2024-05-27 15:25:22,666 [INFO] CmdLine:67 -  (*) 'input'/'output' buffers can be used from the activations buffer
+2024-05-27 15:25:25,930 [INFO] CmdLine:67 -  Model name - miniresnet_1stack
+2024-05-27 15:25:25,931 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,932 [INFO] CmdLine:67 -  m_id   layer (original)                           oshape                 param/size               macc                            connected to
+2024-05-27 15:25:25,933 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,936 [INFO] CmdLine:67 -  0      serving_default_input_20 ()                [b:1,h:64,w:50,c:1]
+2024-05-27 15:25:25,938 [INFO] CmdLine:67 -         pad_0 (PAD)                                [b:1,h:70,w:56,c:1]                                                 serving_default_input_20
+2024-05-27 15:25:25,940 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,941 [INFO] CmdLine:67 -  1      conv2d_1 (CONV_2D)                         [b:1,h:32,w:25,c:64]   3,200/12,800        2,508,864                                   pad_0
+2024-05-27 15:25:25,942 [INFO] CmdLine:67 -         nl_1_nl (CONV_2D)                          [b:1,h:32,w:25,c:64]                          51,200                                conv2d_1
+2024-05-27 15:25:25,943 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,947 [INFO] CmdLine:67 -  2      pad_2 (PAD)                                [b:1,h:34,w:27,c:64]                                                                 nl_1_nl
+2024-05-27 15:25:25,947 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,949 [INFO] CmdLine:67 -  3      pool_3 (MAX_POOL_2D)                       [b:1,h:16,w:13,c:64]                         119,808                                   pad_2
+2024-05-27 15:25:25,950 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,951 [INFO] CmdLine:67 -  4      conv2d_4 (CONV_2D)                         [b:1,h:8,w:7,c:64]     4,160/16,640          229,440                                  pool_3
+2024-05-27 15:25:25,951 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,953 [INFO] CmdLine:67 -  5      conv2d_5 (CONV_2D)                         [b:1,h:8,w:7,c:64]     4,160/16,640          229,440                                  pool_3
+2024-05-27 15:25:25,953 [INFO] CmdLine:67 -         nl_5_nl (CONV_2D)                          [b:1,h:8,w:7,c:64]                             3,584                                conv2d_5
+2024-05-27 15:25:25,955 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,955 [INFO] CmdLine:67 -  6      conv2d_6 (CONV_2D)                         [b:1,h:8,w:7,c:64]     36,928/147,712      2,064,448                                 nl_5_nl
+2024-05-27 15:25:25,957 [INFO] CmdLine:67 -         nl_6_nl (CONV_2D)                          [b:1,h:8,w:7,c:64]                             3,584                                conv2d_6
+2024-05-27 15:25:25,957 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,958 [INFO] CmdLine:67 -  7      eltwise_7 (ADD)                            [b:1,h:8,w:7,c:64]                             3,584                                conv2d_4
+2024-05-27 15:25:25,960 [INFO] CmdLine:67 -                                                                                                                                         nl_6_nl
+2024-05-27 15:25:25,961 [INFO] CmdLine:67 -         nl_7_nl (ADD)                              [b:1,h:8,w:7,c:64]                             3,584                               eltwise_7
+2024-05-27 15:25:25,961 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,967 [INFO] CmdLine:67 -  8      conv2d_8 (CONV_2D)                         [b:1,h:8,w:7,c:64]     4,160/16,640          229,440                                 nl_7_nl
+2024-05-27 15:25:25,968 [INFO] CmdLine:67 -         nl_8_nl (CONV_2D)                          [b:1,h:8,w:7,c:64]                             3,584                                conv2d_8
+2024-05-27 15:25:25,969 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,971 [INFO] CmdLine:67 -  9      conv2d_9 (CONV_2D)                         [b:1,h:8,w:7,c:64]     36,928/147,712      2,064,448                                 nl_8_nl
+2024-05-27 15:25:25,972 [INFO] CmdLine:67 -         nl_9_nl (CONV_2D)                          [b:1,h:8,w:7,c:64]                             3,584                                conv2d_9
+2024-05-27 15:25:25,973 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,974 [INFO] CmdLine:67 -  10     eltwise_10 (ADD)                           [b:1,h:8,w:7,c:64]                             3,584                                 nl_7_nl
+2024-05-27 15:25:25,975 [INFO] CmdLine:67 -                                                                                                                                         nl_9_nl
+2024-05-27 15:25:25,976 [INFO] CmdLine:67 -         nl_10_nl (ADD)                             [b:1,h:8,w:7,c:64]                             3,584                              eltwise_10
+2024-05-27 15:25:25,977 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,978 [INFO] CmdLine:67 -  11     conv2d_11 (CONV_2D)                        [b:1,h:4,w:4,c:128]    8,320/33,280          131,200                                nl_10_nl
+2024-05-27 15:25:25,978 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,980 [INFO] CmdLine:67 -  12     conv2d_12 (CONV_2D)                        [b:1,h:4,w:4,c:128]    8,320/33,280          131,200                                nl_10_nl
+2024-05-27 15:25:25,981 [INFO] CmdLine:67 -         nl_12_nl (CONV_2D)                         [b:1,h:4,w:4,c:128]                            2,048                               conv2d_12
+2024-05-27 15:25:25,982 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,982 [INFO] CmdLine:67 -  13     conv2d_13 (CONV_2D)                        [b:1,h:4,w:4,c:128]    147,584/590,336     2,359,424                                nl_12_nl
+2024-05-27 15:25:25,983 [INFO] CmdLine:67 -         nl_13_nl (CONV_2D)                         [b:1,h:4,w:4,c:128]                            2,048                               conv2d_13
+2024-05-27 15:25:25,983 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,985 [INFO] CmdLine:67 -  14     eltwise_14 (ADD)                           [b:1,h:4,w:4,c:128]                            2,048                               conv2d_11
+2024-05-27 15:25:25,987 [INFO] CmdLine:67 -                                                                                                                                        nl_13_nl
+2024-05-27 15:25:25,988 [INFO] CmdLine:67 -         nl_14_nl (ADD)                             [b:1,h:4,w:4,c:128]                            2,048                              eltwise_14
+2024-05-27 15:25:25,989 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,990 [INFO] CmdLine:67 -  15     conv2d_15 (CONV_2D)                        [b:1,h:4,w:4,c:128]    16,512/66,048         262,272                                nl_14_nl
+2024-05-27 15:25:25,991 [INFO] CmdLine:67 -         nl_15_nl (CONV_2D)                         [b:1,h:4,w:4,c:128]                            2,048                               conv2d_15
+2024-05-27 15:25:25,994 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,994 [INFO] CmdLine:67 -  16     conv2d_16 (CONV_2D)                        [b:1,h:4,w:4,c:128]    147,584/590,336     2,359,424                                nl_15_nl
+2024-05-27 15:25:25,995 [INFO] CmdLine:67 -         nl_16_nl (CONV_2D)                         [b:1,h:4,w:4,c:128]                            2,048                               conv2d_16
+2024-05-27 15:25:25,996 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:25,997 [INFO] CmdLine:67 -  17     eltwise_17 (ADD)                           [b:1,h:4,w:4,c:128]                            2,048                                nl_14_nl
+2024-05-27 15:25:25,999 [INFO] CmdLine:67 -                                                                                                                                        nl_16_nl
+2024-05-27 15:25:26,000 [INFO] CmdLine:67 -         nl_17_nl (ADD)                             [b:1,h:4,w:4,c:128]                            2,048                              eltwise_17
+2024-05-27 15:25:26,001 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:26,004 [INFO] CmdLine:67 -  18     reshape_18 (RESHAPE)                       [b:1,c:2048]                                                                        nl_17_nl
+2024-05-27 15:25:26,005 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:26,006 [INFO] CmdLine:67 -  19     model_new_head_MatMul ()                   [h:10,c:2048]          20,480/81,920
+2024-05-27 15:25:26,007 [INFO] CmdLine:67 -         model_new_head_BiasAdd_ReadVariableOp ()   [c:10]                 10/40
+2024-05-27 15:25:26,009 [INFO] CmdLine:67 -         gemm_19 (FULLY_CONNECTED)                  [b:1,c:10]                                    20,490                              reshape_18
+2024-05-27 15:25:26,010 [INFO] CmdLine:67 -                                                                                                                           model_new_head_MatMul
+2024-05-27 15:25:26,027 [INFO] CmdLine:67 -                                                                                                           model_new_head_BiasAdd_ReadVariableOp
+2024-05-27 15:25:26,028 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:26,030 [INFO] CmdLine:67 -  20     nl_20 (SOFTMAX)                            [b:1,c:10]                                       150                                 gemm_19
+2024-05-27 15:25:26,031 [INFO] CmdLine:67 -  ------ ------------------------------------------ ---------------------- ----------------- ----------- ---------------------------------------
+2024-05-27 15:25:26,032 [INFO] CmdLine:67 -  model: macc=12,806,304 weights=1,753,384 activations=-- io=--
+2024-05-27 15:25:26,033 [INFO] CmdLine:67 -  Number of operations per c-layer
+2024-05-27 15:25:26,034 [INFO] CmdLine:67 -  ------- ------ -------------------------- ------------ --------------
+2024-05-27 15:25:26,036 [INFO] CmdLine:67 -  c_id    m_id   name (type)                         #op           type
+2024-05-27 15:25:26,040 [INFO] CmdLine:67 -  ------- ------ -------------------------- ------------ --------------
+2024-05-27 15:25:26,041 [INFO] CmdLine:67 -  0       0      conv2d_1 (Conv2D)             2,508,864   smul_f32_f32
+2024-05-27 15:25:26,042 [INFO] CmdLine:67 -  1       1      nl_1_nl (Nonlinearity)           51,200     op_f32_f32
+2024-05-27 15:25:26,043 [INFO] CmdLine:67 -  2       2      pad_2 (Pad)                           0   smul_f32_f32
+2024-05-27 15:25:26,044 [INFO] CmdLine:67 -  3       3      pool_3 (Pool)                   119,808   smul_f32_f32
+2024-05-27 15:25:26,045 [INFO] CmdLine:67 -  4       5      conv2d_5 (Conv2D)               229,440   smul_f32_f32
+2024-05-27 15:25:26,046 [INFO] CmdLine:67 -  5       5      nl_5_nl (Nonlinearity)            3,584     op_f32_f32
+2024-05-27 15:25:26,047 [INFO] CmdLine:67 -  6       6      conv2d_6 (Conv2D)             2,064,448   smul_f32_f32
+2024-05-27 15:25:26,048 [INFO] CmdLine:67 -  7       6      nl_6_nl (Nonlinearity)            3,584     op_f32_f32
+2024-05-27 15:25:26,049 [INFO] CmdLine:67 -  8       4      conv2d_4 (Conv2D)               229,440   smul_f32_f32
+2024-05-27 15:25:26,050 [INFO] CmdLine:67 -  9       7      eltwise_7 (Eltwise/add)           3,584     op_f32_f32
+2024-05-27 15:25:26,053 [INFO] CmdLine:67 -  10      7      nl_7_nl (Nonlinearity)            3,584     op_f32_f32
+2024-05-27 15:25:26,055 [INFO] CmdLine:67 -  11      8      conv2d_8 (Conv2D)               229,440   smul_f32_f32
+2024-05-27 15:25:26,056 [INFO] CmdLine:67 -  12      8      nl_8_nl (Nonlinearity)            3,584     op_f32_f32
+2024-05-27 15:25:26,057 [INFO] CmdLine:67 -  13      9      conv2d_9 (Conv2D)             2,064,448   smul_f32_f32
+2024-05-27 15:25:26,060 [INFO] CmdLine:67 -  14      9      nl_9_nl (Nonlinearity)            3,584     op_f32_f32
+2024-05-27 15:25:26,062 [INFO] CmdLine:67 -  15      10     eltwise_10 (Eltwise/add)          3,584     op_f32_f32
+2024-05-27 15:25:26,063 [INFO] CmdLine:67 -  16      10     nl_10_nl (Nonlinearity)           3,584     op_f32_f32
+2024-05-27 15:25:26,064 [INFO] CmdLine:67 -  17      12     conv2d_12 (Conv2D)              131,200   smul_f32_f32
+2024-05-27 15:25:26,065 [INFO] CmdLine:67 -  18      12     nl_12_nl (Nonlinearity)           2,048     op_f32_f32
+2024-05-27 15:25:26,066 [INFO] CmdLine:67 -  19      13     conv2d_13 (Conv2D)            2,359,424   smul_f32_f32
+2024-05-27 15:25:26,068 [INFO] CmdLine:67 -  20      13     nl_13_nl (Nonlinearity)           2,048     op_f32_f32
+2024-05-27 15:25:26,069 [INFO] CmdLine:67 -  21      11     conv2d_11 (Conv2D)              131,200   smul_f32_f32
+2024-05-27 15:25:26,071 [INFO] CmdLine:67 -  22      14     eltwise_14 (Eltwise/add)          2,048     op_f32_f32
+2024-05-27 15:25:26,073 [INFO] CmdLine:67 -  23      14     nl_14_nl (Nonlinearity)           2,048     op_f32_f32
+2024-05-27 15:25:26,077 [INFO] CmdLine:67 -  24      15     conv2d_15 (Conv2D)              262,272   smul_f32_f32
+2024-05-27 15:25:26,078 [INFO] CmdLine:67 -  25      15     nl_15_nl (Nonlinearity)           2,048     op_f32_f32
+2024-05-27 15:25:26,080 [INFO] CmdLine:67 -  26      16     conv2d_16 (Conv2D)            2,359,424   smul_f32_f32
+2024-05-27 15:25:26,081 [INFO] CmdLine:67 -  27      16     nl_16_nl (Nonlinearity)           2,048     op_f32_f32
+2024-05-27 15:25:26,082 [INFO] CmdLine:67 -  28      17     eltwise_17 (Eltwise/add)          2,048     op_f32_f32
+2024-05-27 15:25:26,083 [INFO] CmdLine:67 -  29      17     nl_17_nl (Nonlinearity)           2,048     op_f32_f32
+2024-05-27 15:25:26,084 [INFO] CmdLine:67 -  30      19     gemm_19 (Dense)                  20,490   smul_f32_f32
+2024-05-27 15:25:26,087 [INFO] CmdLine:67 -  31      20     nl_20 (Nonlinearity)                150     op_f32_f32
+2024-05-27 15:25:26,088 [INFO] CmdLine:67 -  ------- ------ -------------------------- ------------ --------------
+2024-05-27 15:25:26,090 [INFO] CmdLine:67 -  total                                       12,806,304
+2024-05-27 15:25:26,091 [INFO] CmdLine:67 -  Number of operation types
+2024-05-27 15:25:26,092 [INFO] CmdLine:67 -  ---------------- ------------ -----------
+2024-05-27 15:25:26,094 [INFO] CmdLine:67 -  operation type              #           %
+2024-05-27 15:25:26,095 [INFO] CmdLine:67 -  ---------------- ------------ -----------
+2024-05-27 15:25:26,097 [INFO] CmdLine:67 -  smul_f32_f32       12,709,898       99.2%
+2024-05-27 15:25:26,102 [INFO] CmdLine:67 -  op_f32_f32             96,406        0.8%
+2024-05-27 15:25:26,104 [INFO] CmdLine:67 -  Complexity report (model)
+2024-05-27 15:25:26,106 [INFO] CmdLine:67 -  ------ -------------------------- ------------------------- ------------------------- ----------
+2024-05-27 15:25:26,108 [INFO] CmdLine:67 -  m_id   name                       c_macc                    c_rom                     c_id
+2024-05-27 15:25:26,109 [INFO] CmdLine:67 -  ------ -------------------------- ------------------------- ------------------------- ----------
+2024-05-27 15:25:26,110 [INFO] CmdLine:67 -  0      serving_default_input_20   ||||||||||||||||  19.6%   |                  0.7%   [0]
+2024-05-27 15:25:26,112 [INFO] CmdLine:67 -  1      conv2d_1                   |                  0.4%   |                  0.0%   [1]
+2024-05-27 15:25:26,113 [INFO] CmdLine:67 -  2      pad_2                      |                  0.0%   |                  0.0%   [2]
+2024-05-27 15:25:26,115 [INFO] CmdLine:67 -  3      pool_3                     |                  0.9%   |                  0.0%   [3]
+2024-05-27 15:25:26,116 [INFO] CmdLine:67 -  4      conv2d_4                   ||                 1.8%   |                  0.9%   [8]
+2024-05-27 15:25:26,117 [INFO] CmdLine:67 -  5      conv2d_5                   ||                 1.8%   |                  0.9%   [4, 5]
+2024-05-27 15:25:26,119 [INFO] CmdLine:67 -  6      conv2d_6                   |||||||||||||     16.1%   ||||               8.4%   [6, 7]
+2024-05-27 15:25:26,120 [INFO] CmdLine:67 -  7      eltwise_7                  |                  0.1%   |                  0.0%   [9, 10]
+2024-05-27 15:25:26,122 [INFO] CmdLine:67 -  8      conv2d_8                   ||                 1.8%   |                  0.9%   [11, 12]
+2024-05-27 15:25:26,124 [INFO] CmdLine:67 -  9      conv2d_9                   |||||||||||||     16.1%   ||||               8.4%   [13, 14]
+2024-05-27 15:25:26,125 [INFO] CmdLine:67 -  10     eltwise_10                 |                  0.1%   |                  0.0%   [15, 16]
+2024-05-27 15:25:26,127 [INFO] CmdLine:67 -  11     conv2d_11                  |                  1.0%   |                  1.9%   [21]
+2024-05-27 15:25:26,137 [INFO] CmdLine:67 -  12     conv2d_12                  |                  1.0%   |                  1.9%   [17, 18]
+2024-05-27 15:25:26,140 [INFO] CmdLine:67 -  13     conv2d_13                  |||||||||||||||   18.4%   ||||||||||||||||  33.7%   [19, 20]
+2024-05-27 15:25:26,143 [INFO] CmdLine:67 -  14     eltwise_14                 |                  0.0%   |                  0.0%   [22, 23]
+2024-05-27 15:25:26,151 [INFO] CmdLine:67 -  15     conv2d_15                  ||                 2.1%   ||                 3.8%   [24, 25]
+2024-05-27 15:25:26,154 [INFO] CmdLine:67 -  16     conv2d_16                  |||||||||||||||   18.4%   ||||||||||||||||  33.7%   [26, 27]
+2024-05-27 15:25:26,157 [INFO] CmdLine:67 -  17     eltwise_17                 |                  0.0%   |                  0.0%   [28, 29]
+2024-05-27 15:25:26,159 [INFO] CmdLine:67 -  19     model_new_head_MatMul      |                  0.2%   |||                4.7%   [30]
+2024-05-27 15:25:26,162 [INFO] CmdLine:67 -  20     nl_20                      |                  0.0%   |                  0.0%   [31]
+2024-05-27 15:25:26,165 [INFO] CmdLine:67 -  ------ -------------------------- ------------------------- ------------------------- ----------
+2024-05-27 15:25:26,167 [INFO] CmdLine:67 -  macc=12,806,304 weights=1,753,384 act=238,592 ram_io=0
+2024-05-27 15:25:26,170 [INFO] CmdLine:67 -  Requested memory size per segment ("stm32f4" series)
+2024-05-27 15:25:26,172 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:25:26,174 [INFO] CmdLine:67 -  module                            text      rodata    data       bss
+2024-05-27 15:25:26,175 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:25:26,178 [INFO] CmdLine:67 -  NetworkRuntime900_CM4_GCC.a     11,852           0       0         0
+2024-05-27 15:25:26,180 [INFO] CmdLine:67 -  audiomodel.o                     1,380         276   8,124       432
+2024-05-27 15:25:26,182 [INFO] CmdLine:67 -  audiomodel_data.o                   52          16      88         0
+2024-05-27 15:25:26,183 [INFO] CmdLine:67 -  lib (toolchain)*                   614          24       0         0
+2024-05-27 15:25:26,185 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:25:26,188 [INFO] CmdLine:67 -  RT total**                      13,898         316   8,212       432
+2024-05-27 15:25:26,190 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:25:26,192 [INFO] CmdLine:67 -  weights                              0   1,753,384       0         0
+2024-05-27 15:25:26,194 [INFO] CmdLine:67 -  activations                          0           0       0   238,592
+2024-05-27 15:25:26,195 [INFO] CmdLine:67 -  io                                   0           0       0         0
+2024-05-27 15:25:26,197 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:25:26,198 [INFO] CmdLine:67 -  TOTAL                           13,898   1,753,700   8,212   239,024
+2024-05-27 15:25:26,200 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:25:26,203 [INFO] CmdLine:67 -  *  toolchain objects (libm/libgcc*)
+2024-05-27 15:25:26,205 [INFO] CmdLine:67 -  ** RT - AI runtime objects (kernels+infrastructure)
+2024-05-27 15:25:26,209 [INFO] CmdLine:67 -   Summary per type of memory device
+2024-05-27 15:25:26,212 [INFO] CmdLine:67 -   -----------------------------------------------
+2024-05-27 15:25:26,214 [INFO] CmdLine:67 -                    FLASH      %       RAM      %
+2024-05-27 15:25:26,216 [INFO] CmdLine:67 -   -----------------------------------------------
+2024-05-27 15:25:26,217 [INFO] CmdLine:67 -   RT total        22,426   1.3%     8,644   3.5%
+2024-05-27 15:25:26,221 [INFO] CmdLine:67 -   -----------------------------------------------
+2024-05-27 15:25:26,224 [INFO] CmdLine:67 -   TOTAL        1,775,810          247,236
+2024-05-27 15:25:26,225 [INFO] CmdLine:67 -   -----------------------------------------------
+2024-05-27 15:25:26,228 [INFO] CmdLine:67 - Creating txt report file C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel_analyze_report.txt
+2024-05-27 15:25:26,360 [INFO] CmdLine:67 - elapsed time (analyze): 6.439s
+2024-05-27 15:25:27,264 [INFO] CmdLine:134 - stm32ai exit with status: 0
+2024-05-27 15:25:27,287 [INFO] AIModelDetailledView:1172 - Model file:      miniresnet_1stack.tflite
+2024-05-27 15:25:27,289 [INFO] AIModelDetailledView:1172 - Total Flash:     1775810 B (1.69 MiB)
+2024-05-27 15:25:27,291 [INFO] AIModelDetailledView:1172 -     Weights:     1753384 B (1.67 MiB)
+2024-05-27 15:25:27,293 [INFO] AIModelDetailledView:1172 -     Library:     22426 B (21.90 KiB)
+2024-05-27 15:25:27,295 [INFO] AIModelDetailledView:1172 - Total Ram:       247236 B (241.44 KiB)
+2024-05-27 15:25:27,298 [INFO] AIModelDetailledView:1172 -     Activations: 238592 B (233.00 KiB)
+2024-05-27 15:25:27,300 [INFO] AIModelDetailledView:1172 -     Library:     8644 B (8.44 KiB)
+2024-05-27 15:25:27,303 [INFO] AIModelDetailledView:1172 -     Input:       12800 B (12.50 KiB included in Activations)
+2024-05-27 15:25:27,305 [INFO] AIModelDetailledView:1172 -     Output:      40 B (included in Activations)
+2024-05-27 15:25:27,306 [INFO] AIModelDetailledView:1172 - Done
+2024-05-27 15:25:27,311 [INFO] AIModelDetailledView:2685 - Analyze complete on AI model
+2024-05-27 15:25:27,380 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,380 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,380 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,380 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,380 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,380 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,447 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,448 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,448 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,448 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,448 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,448 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:25:27,460 [INFO] AIModelDetailledView:2350 - Analysis status: done
+2024-05-27 15:27:09,595 [INFO] MainUpdater:2873 - connection check result : 10
+2024-05-27 15:27:09,618 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2024-05-27 15:27:10,037 [INFO] ServerAccessManage:473 - Download File mcusAds.json._tmp_
+2024-05-27 15:27:10,174 [INFO] LoadUrlFilesThread:156 - End of LoadUrlFiles Thread
+2024-05-27 15:27:10,739 [INFO] ServerAccessManage:473 - Download File cube-finder-db.zip
+2024-05-27 15:27:16,271 [INFO] FileExtend:240 - Unzip File : cube-finder-db.zip
+2024-05-27 15:27:16,271 [INFO] FileExtend:255 - Standard Zip Deflate
+2024-05-27 15:27:17,846 [INFO] LoadUrlFilesThread:156 - End of LoadUrlFiles Thread
+2024-05-27 15:27:19,063 [INFO] ServerAccessManage:473 - Download File crdb.zip
+2024-05-27 15:27:19,968 [INFO] FileExtend:240 - Unzip File : crdb.zip
+2024-05-27 15:27:19,968 [INFO] FileExtend:255 - Standard Zip Deflate
+2024-05-27 15:27:20,172 [INFO] LoadUrlFilesThread:156 - End of LoadUrlFiles Thread
+2024-05-27 15:27:20,449 [INFO] ServerAccessManage:473 - Download File tutoVideoDB.zip
+2024-05-27 15:27:20,465 [INFO] FileExtend:240 - Unzip File : tutoVideoDB.zip
+2024-05-27 15:27:20,465 [INFO] FileExtend:255 - Standard Zip Deflate
+2024-05-27 15:27:20,617 [INFO] LoadUrlFilesThread:156 - End of LoadUrlFiles Thread
+2024-05-27 15:27:20,629 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\Namya\.stmcufinder\plugins\mcufinder/ => C:\Users\Namya\.stmcufinder\plugins\mcufinder
+2024-05-27 15:27:20,844 [INFO] ServerAccessManage:473 - Download File api_config.json
+2024-05-27 15:27:20,975 [INFO] LoadUrlFilesThread:156 - End of LoadUrlFiles Thread
+2024-05-27 15:27:20,983 [INFO] DbMcusAds:53 - JSON generation date=Thu May 16 14:52:00 IST 2024 (1715851320852)
+2024-05-27 15:27:20,998 [INFO] ApiDb:448 - Save user favorites file C:\Users\Namya/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2024-05-27 15:27:20,998 [INFO] ApiDb:452 - User favorites MCUs=[]
+2024-05-27 15:27:21,032 [INFO] ApiDb:581 - Connected to CubeFinder SQLite database (C:\Users\Namya\.stmcufinder\plugins\mcufinder\mcu\cube-finder-db.db)
+2024-05-27 15:27:21,105 [INFO] ApiDb:668 - CubeFinder database Data Model version=2.1
+2024-05-27 15:27:21,105 [INFO] ApiDb:669 - CubeFinder database Configuration version=3.0.39
+2024-05-27 15:27:21,105 [INFO] ApiDb:670 - CubeFinder database generation date=2024-04-15 (1713193726)
+2024-05-27 15:27:21,105 [INFO] ApiDb:671 - CubeFinder database FW Pack versions=[FP-ATR-ASTRA1_V2.0.0, FP-SNS-FLIGHT1_V5.0.1, FP-SNS-FLIGHT1_V5.0.2, FP-SNS-MOTENV1_V4.3.1, FP-SNS-MOTENV1_V4.3.2, FP-SNS-MOTENVWB1_V1.3.1, FP-SNS-SMARTAG2_V1.2.0, STM32Cube_FW_C0_V1.1.0, STM32Cube_FW_F4_V1.28.0, STM32Cube_FW_F7_V1.17.0, STM32Cube_FW_G0_V1.6.2, STM32Cube_FW_G4_V1.5.2, STM32Cube_FW_H5_V0.5.1, STM32Cube_FW_H5_V1.1.1, STM32Cube_FW_H5_V1.2.0, STM32Cube_FW_H5_V1.2.0RC4, STM32Cube_FW_H7RS_V1.0.0, STM32Cube_FW_H7RS_V1.0.0RC4, STM32Cube_FW_H7_V1.11.0, STM32Cube_FW_L0_V1.12.2, STM32Cube_FW_L5_V1.5.1, STM32Cube_FW_U0_V1.0.0, STM32Cube_FW_U0_V1.0.0RC1, STM32Cube_FW_U5_V1.3.0RC4, STM32Cube_FW_U5_V1.5.0, STM32Cube_FW_U5_V1.5.0RC1, STM32Cube_FW_WBA_V1.0.0RC1, STM32Cube_FW_WBA_V1.2.0, STM32Cube_FW_WBA_V1.2.0RC2, STM32Cube_FW_WBA_V1.3.0, STM32Cube_FW_WBA_V1.3.0RC1, STM32Cube_FW_WB_V1.15.0RC1, STM32Cube_FW_WB_V1.16.0, STM32Cube_FW_WB_V1.16.0RC2, STM32Cube_FW_WB_V1.18.0, STM32Cube_FW_WB_V1.19.0, STM32Cube_FW_WL_V1.3.0, X-CUBE-ALGOBUILD_V1.3.0, X-CUBE-ALS_V1.0.1, X-CUBE-AZRTOS-F4_V1.1.0, X-CUBE-AZRTOS-F7_V1.1.0, X-CUBE-AZRTOS-G0_V1.1.0, X-CUBE-AZRTOS-G4_V2.0.0, X-CUBE-AZRTOS-H7_V3.2.0, X-CUBE-AZRTOS-L4_V1.0.0, X-CUBE-AZRTOS-L4_V2.0.0, X-CUBE-AZRTOS-L5_V1.1.0, X-CUBE-AZRTOS-WB_V2.0.0, X-CUBE-AZRTOS-WL_V2.0.0, X-CUBE-BLE1_V7.0.0, X-CUBE-BLE2_V3.3.0, X-CUBE-BLEMGR_V3.1.0, X-CUBE-EEPRMA1_V4.1.0, X-CUBE-EEPRMA1_V5.1.0, X-CUBE-FREERTOS_V1.1.0, X-CUBE-GNSS1_V6.0.0, X-CUBE-MEMS1_V10.0.0, X-CUBE-MEMS1_V9.1.0, X-CUBE-MEMS1_V9.4.0, X-CUBE-MEMS1_V9.6.0, X-CUBE-NFC4_V3.0.0, X-CUBE-NFC7_V1.0.1, X-CUBE-SFXS2LP1_V4.0.0, X-CUBE-SUBG2_V5.0.0, X-CUBE-TOF1_V3.4.0]
+2024-05-27 15:27:23,150 [INFO] ApiDb:240 - Found 483 in-development CPN: [B-G473E-ZEST1S, B-WB1M-WPAN1, B-WL5M-SUBG1, NUCLEO-C031C6, NUCLEO-H503RB, NUCLEO-H533RE, NUCLEO-H563ZI, NUCLEO-H7S3L8, NUCLEO-U031R8, NUCLEO-U083RC, NUCLEO-U545RE-Q, NUCLEO-U5A5ZJ-Q, NUCLEO-WBA52CG, NUCLEO-WBA55CG, STEVAL-PROTEUS1, STEVAL-SMARTAG2, STEVAL-STWINBX1, STM320518-EVAL, STM32C0116-DK, STM32C011D6Y3TR, STM32C011D6Y6TR, STM32C011F4P3, STM32C011F4P6, STM32C011F4U3, STM32C011F4U6TR, STM32C011F6P3, STM32C011F6P6, STM32C011F6U3, STM32C011F6U6TR, STM32C011J4M3, STM32C011J4M6, STM32C011J6M3, STM32C011J6M6, STM32C0316-DK, STM32C031C4T3, STM32C031C4T6, STM32C031C4U3, STM32C031C4U6, STM32C031C6T3, STM32C031C6T6, STM32C031C6U3, STM32C031C6U6, STM32C031F4P3, STM32C031F4P6, STM32C031F6P3, STM32C031F6P6, STM32C031G4U3, STM32C031G4U6, STM32C031G6U3, STM32C031G6U6, STM32C031K4T3, STM32C031K4T6, STM32C031K4U3, STM32C031K4U6, STM32C031K6T3, STM32C031K6T6, STM32C031K6U3, STM32C031K6U6, STM32G071K8TXN, STM32G071K8UXN, STM32G081GBU6N, STM32G081KBT6N, STM32G081KBUXN, STM32G0B1CCT6N, STM32G0B1KCT6, STM32G0B1NEY6TR, STM32G0B1RCT6N, STM32G0C1CCT6, STM32G0C1CCT6N, STM32G0C1CCU6N, STM32G0C1CET6N, STM32G0C1CEU6N, STM32G0C1KCT6, STM32G0C1NEY6TR, STM32G0C1RCI6N, STM32G0C1RCT6N, STM32G0C1REI6N, STM32G0C1RET6N, STM32G0C1VCI6, STM32G0C1VEI6, STM32G471CCT6, STM32G471CCU6, STM32G471CET3, STM32G471CET6, STM32G471CEU3, STM32G471CEU6, STM32G471MCT6, STM32G471MET3, STM32G471MET6, STM32G471MEY6TR, STM32G471QCT6, STM32G471QET3, STM32G471RCT6, STM32G471RET3, STM32G471RET6, STM32G471VCH6, STM32G471VCI6, STM32G471VCT6, STM32G471VEH3, STM32G471VEH6, STM32G471VEI3, STM32G471VEI6, STM32G471VET3, STM32G471VET6, STM32G474CCT6, STM32H503CBT6, STM32H503CBU6, STM32H503EBY6TR, STM32H503KBU6, STM32H503RBT6, STM32H523CCT6, STM32H523CCU6, STM32H523CET6, STM32H523CEU6, STM32H523HEY6TR, STM32H523RCT6, STM32H523RET6, STM32H523VCI6, STM32H523VCT6, STM32H523VEI6, STM32H523VET6, STM32H523ZCJ6, STM32H523ZCT6, STM32H523ZEJ6, STM32H523ZET6, STM32H533CET6, STM32H533CEU6, STM32H533HEY6TR, STM32H533RET6, STM32H533VEI6, STM32H533VET6, STM32H533ZEJ6, STM32H533ZET6, STM32H562AGI6, STM32H562AII6, STM32H562IGK6, STM32H562IGT6, STM32H562IIK6, STM32H562IIT6, STM32H562RGT6, STM32H562RGV6, STM32H562RIT6, STM32H562RIV6, STM32H562VGT6, STM32H562VIT6, STM32H562ZGT6, STM32H562ZIT6, STM32H563AGI6, STM32H563AII3Q, STM32H563AII6, STM32H563IGK6, STM32H563IGT6, STM32H563IIK3Q, STM32H563IIK6, STM32H563IIT3Q, STM32H563IIT6, STM32H563MIY3QTR, STM32H563RGT6, STM32H563RGV6, STM32H563RIT6, STM32H563RIV6, STM32H563VGT6, STM32H563VIT3Q, STM32H563VIT6, STM32H563ZGT6, STM32H563ZIT3Q, STM32H563ZIT6, STM32H573AII3Q, STM32H573AII6, STM32H573I-DK, STM32H573IIK3Q, STM32H573IIK6, STM32H573IIT3Q, STM32H573IIT6, STM32H573MIY3QTR, STM32H573RIT6, STM32H573RIV6, STM32H573VIT3Q, STM32H573VIT6, STM32H573ZIT3Q, STM32H573ZIT6, STM32H7R3A8I6, STM32H7R3I8K6, STM32H7R3I8T6, STM32H7R3L8H6, STM32H7R3L8H6H, STM32H7R3R8V6, STM32H7R3V8H6, STM32H7R3V8T6, STM32H7R3V8Y6, STM32H7R3Z8J6, STM32H7R3Z8T6, STM32H7R7A8I6, STM32H7R7I8K6, STM32H7R7I8T6, STM32H7R7L8H6, STM32H7R7L8H6H, STM32H7R7Z8J6, STM32H7S3A8I6, STM32H7S3I8K6, STM32H7S3I8T6, STM32H7S3L8H6, STM32H7S3L8H6H, STM32H7S3R8V6, STM32H7S3V8H6, STM32H7S3V8T6, STM32H7S3V8Y6, STM32H7S3Z8J6, STM32H7S3Z8T6, STM32H7S78-DK, STM32H7S7A8I6, STM32H7S7I8K6, STM32H7S7I8T6, STM32H7S7L8H6, STM32H7S7L8H6H, STM32H7S7Z8J6, STM32L4R5QGI6STR, STM32MP131AAE3, STM32MP131AAF3, STM32MP131AAG3, STM32MP131CAE3, STM32MP131CAF3, STM32MP131CAG3, STM32MP131DAE7, STM32MP131DAF7, STM32MP131DAG7, STM32MP131FAE7, STM32MP131FAF7, STM32MP131FAG7, STM32MP133AAE3, STM32MP133AAF3, STM32MP133AAG3, STM32MP133CAE3, STM32MP133CAF3, STM32MP133CAG3, STM32MP133DAE7, STM32MP133DAF7, STM32MP133DAG7, STM32MP133FAE7, STM32MP133FAF7, STM32MP133FAG7, STM32MP135AAE3, STM32MP135AAF3, STM32MP135AAG3, STM32MP135CAE3, STM32MP135CAF3, STM32MP135CAG3, STM32MP135DAE7, STM32MP135DAF7, STM32MP135DAG7, STM32MP135F-DK, STM32MP135FAE7, STM32MP135FAF7, STM32MP135FAF7T, STM32MP135FAF7U, STM32MP135FAG7, STM32U031C6T6, STM32U031C6U6, STM32U031C8T6, STM32U031C8U6, STM32U031F4P6, STM32U031F6P6, STM32U031F8P6, STM32U031G6Y6TR, STM32U031G8Y6TR, STM32U031K4U6, STM32U031K6U6, STM32U031K8U6, STM32U031R6I6, STM32U031R6T6, STM32U031R8I6, STM32U031R8T6, STM32U073C8T6, STM32U073C8U6, STM32U073CBT6, STM32U073CBU6, STM32U073CCT6, STM32U073CCU6, STM32U073H8Y6TR, STM32U073HBY6TR, STM32U073HCY6TR, STM32U073K8U6, STM32U073KBU6, STM32U073KCU6, STM32U073M8I6, STM32U073M8T6, STM32U073MBI6, STM32U073MBT6, STM32U073MCI6, STM32U073MCT6, STM32U073R8I6, STM32U073R8T6, STM32U073RBI6, STM32U073RBT6, STM32U073RCI6, STM32U073RCT6, STM32U083C-DK, STM32U083CCT6, STM32U083CCU6, STM32U083HCY6TR, STM32U083KCU6, STM32U083MCI6, STM32U083MCT6, STM32U083RCI6, STM32U083RCT6, STM32U535CBT6, STM32U535CBT6Q, STM32U535CBU6, STM32U535CBU6Q, STM32U535CCT6, STM32U535CCT6Q, STM32U535CCU6, STM32U535CCU6Q, STM32U535CET6, STM32U535CET6Q, STM32U535CEU6, STM32U535CEU6Q, STM32U535JEY6QTR, STM32U535NCY6QTR, STM32U535NEY6QTR, STM32U535RBI6, STM32U535RBI6Q, STM32U535RBT6, STM32U535RBT6Q, STM32U535RCI6, STM32U535RCI6Q, STM32U535RCT6, STM32U535RCT6Q, STM32U535REI6, STM32U535REI6Q, STM32U535RET6, STM32U535RET6Q, STM32U535VCI6, STM32U535VCI6Q, STM32U535VCT6, STM32U535VCT6Q, STM32U535VEI6, STM32U535VEI6Q, STM32U535VET6, STM32U535VET6Q, STM32U545CET6, STM32U545CET6Q, STM32U545CEU6, STM32U545CEU6Q, STM32U545JEY6QTR, STM32U545NEY6QTR, STM32U545REI6, STM32U545REI6Q, STM32U545RET6, STM32U545RET6Q, STM32U545VEI6, STM32U545VEI6Q, STM32U545VET6, STM32U545VET6Q, STM32U595AIH6, STM32U595AIH6Q, STM32U595AJH6, STM32U595AJH6Q, STM32U595QII6, STM32U595QII6Q, STM32U595QJI6, STM32U595QJI6Q, STM32U595RIT6, STM32U595RIT6Q, STM32U595RJT6, STM32U595RJT6Q, STM32U595VIT6, STM32U595VIT6Q, STM32U595VJT6, STM32U595VJT6Q, STM32U595ZIT6, STM32U595ZIT6Q, STM32U595ZIY6QTR, STM32U595ZJT6, STM32U595ZJT6Q, STM32U595ZJY6QTR, STM32U599BJY6QTR, STM32U599NIH6Q, STM32U599NJH6Q, STM32U599VIT6Q, STM32U599VJT6, STM32U599VJT6Q, STM32U599ZIT6Q, STM32U599ZIY6QTR, STM32U599ZJT6Q, STM32U599ZJY6QTR, STM32U5A5AJH6, STM32U5A5AJH6Q, STM32U5A5QII3Q , STM32U5A5QJI6, STM32U5A5QJI6Q, STM32U5A5RJT6, STM32U5A5RJT6Q, STM32U5A5VJT6, STM32U5A5VJT6Q, STM32U5A5ZJT6, STM32U5A5ZJT6Q, STM32U5A5ZJY6QTR, STM32U5A9BJY6QTR, STM32U5A9J-DK, STM32U5A9NJH6Q, STM32U5A9VJT6Q, STM32U5A9ZJT6Q, STM32U5A9ZJY6QTR, STM32U5F7VIT6, STM32U5F7VIT6Q, STM32U5F7VJT6, STM32U5F7VJT6Q, STM32U5F9BJY6QTR, STM32U5F9NJH6Q, STM32U5F9VIT6Q, STM32U5F9VJT6Q, STM32U5F9ZIJ6QTR, STM32U5F9ZIT6Q, STM32U5F9ZJJ6QTR, STM32U5F9ZJT6Q, STM32U5G7VJT6, STM32U5G7VJT6Q, STM32U5G9BJY6QTR, STM32U5G9J-DK1, STM32U5G9J-DK2, STM32U5G9NJH6Q, STM32U5G9VJT6Q, STM32U5G9ZJJ6QTR, STM32U5G9ZJT6Q, STM32WB1MMCH6, STM32WBA50KEU6, STM32WBA50KEU6TR, STM32WBA50KGU6, STM32WBA50KGU6TR, STM32WBA52CEU6, STM32WBA52CEU6TR, STM32WBA52CEU7, STM32WBA52CEU7TR, STM32WBA52CGU6, STM32WBA52CGU6TR, STM32WBA52CGU6U, STM32WBA52CGU7, STM32WBA52CGU7TR, STM32WBA52KEU6, STM32WBA52KEU6TR, STM32WBA52KGU6, STM32WBA52KGU6TR, STM32WBA54CEU6, STM32WBA54CEU6TR, STM32WBA54CEU7, STM32WBA54CEU7TR, STM32WBA54CGU6, STM32WBA54CGU6TR, STM32WBA54CGU7, STM32WBA54CGU7TR, STM32WBA54KEU6, STM32WBA54KEU6TR, STM32WBA54KEU7, STM32WBA54KEU7TR, STM32WBA54KGU6, STM32WBA54KGU6TR, STM32WBA54KGU7, STM32WBA54KGU7TR, STM32WBA55CEU6, STM32WBA55CEU6TR, STM32WBA55CEU7, STM32WBA55CEU7TR, STM32WBA55CGU6, STM32WBA55CGU6TR, STM32WBA55CGU6U, STM32WBA55CGU7, STM32WBA55CGU7TR, STM32WBA55G-DK1, STM32WBA55HEF6, STM32WBA55HEF7, STM32WBA55HGF6, STM32WBA55HGF7, STM32WBA55UEI6, STM32WBA55UEI6TR, STM32WBA55UEI7, STM32WBA55UEI7TR, STM32WBA55UGI6, STM32WBA55UGI6TR, STM32WBA55UGI7, STM32WBA55UGI7TR, STM32WL5MOCH6, STM32WL5MOCH6TR]
+2024-05-27 15:27:23,153 [INFO] DbMcus:218 - Found 4096 MCUs, 4096 are supported
+2024-05-27 15:27:23,154 [INFO] ApiDb:423 - Load user favorites file C:\Users\Namya/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2024-05-27 15:27:23,154 [INFO] ApiDb:427 - User favorites MCUs=[]
+2024-05-27 15:27:23,154 [INFO] DbMcus:224 - Set 0 / 0 favorites MCUs
+2024-05-27 15:27:23,667 [INFO] ApiDb:448 - Save user favorites file C:\Users\Namya/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2024-05-27 15:27:23,667 [INFO] ApiDb:452 - User favorites Boards=[]
+2024-05-27 15:27:23,670 [INFO] ApiDb:581 - Connected to CubeFinder SQLite database (C:\Users\Namya\.stmcufinder\plugins\mcufinder\mcu\cube-finder-db.db)
+2024-05-27 15:27:23,744 [INFO] ApiDb:668 - CubeFinder database Data Model version=2.1
+2024-05-27 15:27:23,745 [INFO] ApiDb:669 - CubeFinder database Configuration version=3.0.39
+2024-05-27 15:27:23,745 [INFO] ApiDb:670 - CubeFinder database generation date=2024-04-15 (1713193726)
+2024-05-27 15:27:23,745 [INFO] ApiDb:671 - CubeFinder database FW Pack versions=[FP-ATR-ASTRA1_V2.0.0, FP-SNS-FLIGHT1_V5.0.1, FP-SNS-FLIGHT1_V5.0.2, FP-SNS-MOTENV1_V4.3.1, FP-SNS-MOTENV1_V4.3.2, FP-SNS-MOTENVWB1_V1.3.1, FP-SNS-SMARTAG2_V1.2.0, STM32Cube_FW_C0_V1.1.0, STM32Cube_FW_F4_V1.28.0, STM32Cube_FW_F7_V1.17.0, STM32Cube_FW_G0_V1.6.2, STM32Cube_FW_G4_V1.5.2, STM32Cube_FW_H5_V0.5.1, STM32Cube_FW_H5_V1.1.1, STM32Cube_FW_H5_V1.2.0, STM32Cube_FW_H5_V1.2.0RC4, STM32Cube_FW_H7RS_V1.0.0, STM32Cube_FW_H7RS_V1.0.0RC4, STM32Cube_FW_H7_V1.11.0, STM32Cube_FW_L0_V1.12.2, STM32Cube_FW_L5_V1.5.1, STM32Cube_FW_U0_V1.0.0, STM32Cube_FW_U0_V1.0.0RC1, STM32Cube_FW_U5_V1.3.0RC4, STM32Cube_FW_U5_V1.5.0, STM32Cube_FW_U5_V1.5.0RC1, STM32Cube_FW_WBA_V1.0.0RC1, STM32Cube_FW_WBA_V1.2.0, STM32Cube_FW_WBA_V1.2.0RC2, STM32Cube_FW_WBA_V1.3.0, STM32Cube_FW_WBA_V1.3.0RC1, STM32Cube_FW_WB_V1.15.0RC1, STM32Cube_FW_WB_V1.16.0, STM32Cube_FW_WB_V1.16.0RC2, STM32Cube_FW_WB_V1.18.0, STM32Cube_FW_WB_V1.19.0, STM32Cube_FW_WL_V1.3.0, X-CUBE-ALGOBUILD_V1.3.0, X-CUBE-ALS_V1.0.1, X-CUBE-AZRTOS-F4_V1.1.0, X-CUBE-AZRTOS-F7_V1.1.0, X-CUBE-AZRTOS-G0_V1.1.0, X-CUBE-AZRTOS-G4_V2.0.0, X-CUBE-AZRTOS-H7_V3.2.0, X-CUBE-AZRTOS-L4_V1.0.0, X-CUBE-AZRTOS-L4_V2.0.0, X-CUBE-AZRTOS-L5_V1.1.0, X-CUBE-AZRTOS-WB_V2.0.0, X-CUBE-AZRTOS-WL_V2.0.0, X-CUBE-BLE1_V7.0.0, X-CUBE-BLE2_V3.3.0, X-CUBE-BLEMGR_V3.1.0, X-CUBE-EEPRMA1_V4.1.0, X-CUBE-EEPRMA1_V5.1.0, X-CUBE-FREERTOS_V1.1.0, X-CUBE-GNSS1_V6.0.0, X-CUBE-MEMS1_V10.0.0, X-CUBE-MEMS1_V9.1.0, X-CUBE-MEMS1_V9.4.0, X-CUBE-MEMS1_V9.6.0, X-CUBE-NFC4_V3.0.0, X-CUBE-NFC7_V1.0.1, X-CUBE-SFXS2LP1_V4.0.0, X-CUBE-SUBG2_V5.0.0, X-CUBE-TOF1_V3.4.0]
+2024-05-27 15:27:23,818 [INFO] DbBoardsSqlite:226 - include board P-NUCLEO-WB55-NUCLEO as a kit item of type 'Nucleo-64'
+2024-05-27 15:27:23,819 [INFO] DbBoardsSqlite:226 - include board P-NUCLEO-WB55-USBDONGLE as a kit item of type 'Nucleo USB Dongle'
+2024-05-27 15:27:23,819 [INFO] DbBoardsSqlite:226 - include board STEVAL-IDP005V1 as a kit item of type 'Evaluation Board'
+2024-05-27 15:27:23,819 [INFO] DbBoardsSqlite:226 - include board STEVAL-IDP005V2 as a kit item of type 'Evaluation Board'
+2024-05-27 15:27:23,899 [INFO] ApiDb:240 - Found 483 in-development CPN: [B-G473E-ZEST1S, B-WB1M-WPAN1, B-WL5M-SUBG1, NUCLEO-C031C6, NUCLEO-H503RB, NUCLEO-H533RE, NUCLEO-H563ZI, NUCLEO-H7S3L8, NUCLEO-U031R8, NUCLEO-U083RC, NUCLEO-U545RE-Q, NUCLEO-U5A5ZJ-Q, NUCLEO-WBA52CG, NUCLEO-WBA55CG, STEVAL-PROTEUS1, STEVAL-SMARTAG2, STEVAL-STWINBX1, STM320518-EVAL, STM32C0116-DK, STM32C011D6Y3TR, STM32C011D6Y6TR, STM32C011F4P3, STM32C011F4P6, STM32C011F4U3, STM32C011F4U6TR, STM32C011F6P3, STM32C011F6P6, STM32C011F6U3, STM32C011F6U6TR, STM32C011J4M3, STM32C011J4M6, STM32C011J6M3, STM32C011J6M6, STM32C0316-DK, STM32C031C4T3, STM32C031C4T6, STM32C031C4U3, STM32C031C4U6, STM32C031C6T3, STM32C031C6T6, STM32C031C6U3, STM32C031C6U6, STM32C031F4P3, STM32C031F4P6, STM32C031F6P3, STM32C031F6P6, STM32C031G4U3, STM32C031G4U6, STM32C031G6U3, STM32C031G6U6, STM32C031K4T3, STM32C031K4T6, STM32C031K4U3, STM32C031K4U6, STM32C031K6T3, STM32C031K6T6, STM32C031K6U3, STM32C031K6U6, STM32G071K8TXN, STM32G071K8UXN, STM32G081GBU6N, STM32G081KBT6N, STM32G081KBUXN, STM32G0B1CCT6N, STM32G0B1KCT6, STM32G0B1NEY6TR, STM32G0B1RCT6N, STM32G0C1CCT6, STM32G0C1CCT6N, STM32G0C1CCU6N, STM32G0C1CET6N, STM32G0C1CEU6N, STM32G0C1KCT6, STM32G0C1NEY6TR, STM32G0C1RCI6N, STM32G0C1RCT6N, STM32G0C1REI6N, STM32G0C1RET6N, STM32G0C1VCI6, STM32G0C1VEI6, STM32G471CCT6, STM32G471CCU6, STM32G471CET3, STM32G471CET6, STM32G471CEU3, STM32G471CEU6, STM32G471MCT6, STM32G471MET3, STM32G471MET6, STM32G471MEY6TR, STM32G471QCT6, STM32G471QET3, STM32G471RCT6, STM32G471RET3, STM32G471RET6, STM32G471VCH6, STM32G471VCI6, STM32G471VCT6, STM32G471VEH3, STM32G471VEH6, STM32G471VEI3, STM32G471VEI6, STM32G471VET3, STM32G471VET6, STM32G474CCT6, STM32H503CBT6, STM32H503CBU6, STM32H503EBY6TR, STM32H503KBU6, STM32H503RBT6, STM32H523CCT6, STM32H523CCU6, STM32H523CET6, STM32H523CEU6, STM32H523HEY6TR, STM32H523RCT6, STM32H523RET6, STM32H523VCI6, STM32H523VCT6, STM32H523VEI6, STM32H523VET6, STM32H523ZCJ6, STM32H523ZCT6, STM32H523ZEJ6, STM32H523ZET6, STM32H533CET6, STM32H533CEU6, STM32H533HEY6TR, STM32H533RET6, STM32H533VEI6, STM32H533VET6, STM32H533ZEJ6, STM32H533ZET6, STM32H562AGI6, STM32H562AII6, STM32H562IGK6, STM32H562IGT6, STM32H562IIK6, STM32H562IIT6, STM32H562RGT6, STM32H562RGV6, STM32H562RIT6, STM32H562RIV6, STM32H562VGT6, STM32H562VIT6, STM32H562ZGT6, STM32H562ZIT6, STM32H563AGI6, STM32H563AII3Q, STM32H563AII6, STM32H563IGK6, STM32H563IGT6, STM32H563IIK3Q, STM32H563IIK6, STM32H563IIT3Q, STM32H563IIT6, STM32H563MIY3QTR, STM32H563RGT6, STM32H563RGV6, STM32H563RIT6, STM32H563RIV6, STM32H563VGT6, STM32H563VIT3Q, STM32H563VIT6, STM32H563ZGT6, STM32H563ZIT3Q, STM32H563ZIT6, STM32H573AII3Q, STM32H573AII6, STM32H573I-DK, STM32H573IIK3Q, STM32H573IIK6, STM32H573IIT3Q, STM32H573IIT6, STM32H573MIY3QTR, STM32H573RIT6, STM32H573RIV6, STM32H573VIT3Q, STM32H573VIT6, STM32H573ZIT3Q, STM32H573ZIT6, STM32H7R3A8I6, STM32H7R3I8K6, STM32H7R3I8T6, STM32H7R3L8H6, STM32H7R3L8H6H, STM32H7R3R8V6, STM32H7R3V8H6, STM32H7R3V8T6, STM32H7R3V8Y6, STM32H7R3Z8J6, STM32H7R3Z8T6, STM32H7R7A8I6, STM32H7R7I8K6, STM32H7R7I8T6, STM32H7R7L8H6, STM32H7R7L8H6H, STM32H7R7Z8J6, STM32H7S3A8I6, STM32H7S3I8K6, STM32H7S3I8T6, STM32H7S3L8H6, STM32H7S3L8H6H, STM32H7S3R8V6, STM32H7S3V8H6, STM32H7S3V8T6, STM32H7S3V8Y6, STM32H7S3Z8J6, STM32H7S3Z8T6, STM32H7S78-DK, STM32H7S7A8I6, STM32H7S7I8K6, STM32H7S7I8T6, STM32H7S7L8H6, STM32H7S7L8H6H, STM32H7S7Z8J6, STM32L4R5QGI6STR, STM32MP131AAE3, STM32MP131AAF3, STM32MP131AAG3, STM32MP131CAE3, STM32MP131CAF3, STM32MP131CAG3, STM32MP131DAE7, STM32MP131DAF7, STM32MP131DAG7, STM32MP131FAE7, STM32MP131FAF7, STM32MP131FAG7, STM32MP133AAE3, STM32MP133AAF3, STM32MP133AAG3, STM32MP133CAE3, STM32MP133CAF3, STM32MP133CAG3, STM32MP133DAE7, STM32MP133DAF7, STM32MP133DAG7, STM32MP133FAE7, STM32MP133FAF7, STM32MP133FAG7, STM32MP135AAE3, STM32MP135AAF3, STM32MP135AAG3, STM32MP135CAE3, STM32MP135CAF3, STM32MP135CAG3, STM32MP135DAE7, STM32MP135DAF7, STM32MP135DAG7, STM32MP135F-DK, STM32MP135FAE7, STM32MP135FAF7, STM32MP135FAF7T, STM32MP135FAF7U, STM32MP135FAG7, STM32U031C6T6, STM32U031C6U6, STM32U031C8T6, STM32U031C8U6, STM32U031F4P6, STM32U031F6P6, STM32U031F8P6, STM32U031G6Y6TR, STM32U031G8Y6TR, STM32U031K4U6, STM32U031K6U6, STM32U031K8U6, STM32U031R6I6, STM32U031R6T6, STM32U031R8I6, STM32U031R8T6, STM32U073C8T6, STM32U073C8U6, STM32U073CBT6, STM32U073CBU6, STM32U073CCT6, STM32U073CCU6, STM32U073H8Y6TR, STM32U073HBY6TR, STM32U073HCY6TR, STM32U073K8U6, STM32U073KBU6, STM32U073KCU6, STM32U073M8I6, STM32U073M8T6, STM32U073MBI6, STM32U073MBT6, STM32U073MCI6, STM32U073MCT6, STM32U073R8I6, STM32U073R8T6, STM32U073RBI6, STM32U073RBT6, STM32U073RCI6, STM32U073RCT6, STM32U083C-DK, STM32U083CCT6, STM32U083CCU6, STM32U083HCY6TR, STM32U083KCU6, STM32U083MCI6, STM32U083MCT6, STM32U083RCI6, STM32U083RCT6, STM32U535CBT6, STM32U535CBT6Q, STM32U535CBU6, STM32U535CBU6Q, STM32U535CCT6, STM32U535CCT6Q, STM32U535CCU6, STM32U535CCU6Q, STM32U535CET6, STM32U535CET6Q, STM32U535CEU6, STM32U535CEU6Q, STM32U535JEY6QTR, STM32U535NCY6QTR, STM32U535NEY6QTR, STM32U535RBI6, STM32U535RBI6Q, STM32U535RBT6, STM32U535RBT6Q, STM32U535RCI6, STM32U535RCI6Q, STM32U535RCT6, STM32U535RCT6Q, STM32U535REI6, STM32U535REI6Q, STM32U535RET6, STM32U535RET6Q, STM32U535VCI6, STM32U535VCI6Q, STM32U535VCT6, STM32U535VCT6Q, STM32U535VEI6, STM32U535VEI6Q, STM32U535VET6, STM32U535VET6Q, STM32U545CET6, STM32U545CET6Q, STM32U545CEU6, STM32U545CEU6Q, STM32U545JEY6QTR, STM32U545NEY6QTR, STM32U545REI6, STM32U545REI6Q, STM32U545RET6, STM32U545RET6Q, STM32U545VEI6, STM32U545VEI6Q, STM32U545VET6, STM32U545VET6Q, STM32U595AIH6, STM32U595AIH6Q, STM32U595AJH6, STM32U595AJH6Q, STM32U595QII6, STM32U595QII6Q, STM32U595QJI6, STM32U595QJI6Q, STM32U595RIT6, STM32U595RIT6Q, STM32U595RJT6, STM32U595RJT6Q, STM32U595VIT6, STM32U595VIT6Q, STM32U595VJT6, STM32U595VJT6Q, STM32U595ZIT6, STM32U595ZIT6Q, STM32U595ZIY6QTR, STM32U595ZJT6, STM32U595ZJT6Q, STM32U595ZJY6QTR, STM32U599BJY6QTR, STM32U599NIH6Q, STM32U599NJH6Q, STM32U599VIT6Q, STM32U599VJT6, STM32U599VJT6Q, STM32U599ZIT6Q, STM32U599ZIY6QTR, STM32U599ZJT6Q, STM32U599ZJY6QTR, STM32U5A5AJH6, STM32U5A5AJH6Q, STM32U5A5QII3Q , STM32U5A5QJI6, STM32U5A5QJI6Q, STM32U5A5RJT6, STM32U5A5RJT6Q, STM32U5A5VJT6, STM32U5A5VJT6Q, STM32U5A5ZJT6, STM32U5A5ZJT6Q, STM32U5A5ZJY6QTR, STM32U5A9BJY6QTR, STM32U5A9J-DK, STM32U5A9NJH6Q, STM32U5A9VJT6Q, STM32U5A9ZJT6Q, STM32U5A9ZJY6QTR, STM32U5F7VIT6, STM32U5F7VIT6Q, STM32U5F7VJT6, STM32U5F7VJT6Q, STM32U5F9BJY6QTR, STM32U5F9NJH6Q, STM32U5F9VIT6Q, STM32U5F9VJT6Q, STM32U5F9ZIJ6QTR, STM32U5F9ZIT6Q, STM32U5F9ZJJ6QTR, STM32U5F9ZJT6Q, STM32U5G7VJT6, STM32U5G7VJT6Q, STM32U5G9BJY6QTR, STM32U5G9J-DK1, STM32U5G9J-DK2, STM32U5G9NJH6Q, STM32U5G9VJT6Q, STM32U5G9ZJJ6QTR, STM32U5G9ZJT6Q, STM32WB1MMCH6, STM32WBA50KEU6, STM32WBA50KEU6TR, STM32WBA50KGU6, STM32WBA50KGU6TR, STM32WBA52CEU6, STM32WBA52CEU6TR, STM32WBA52CEU7, STM32WBA52CEU7TR, STM32WBA52CGU6, STM32WBA52CGU6TR, STM32WBA52CGU6U, STM32WBA52CGU7, STM32WBA52CGU7TR, STM32WBA52KEU6, STM32WBA52KEU6TR, STM32WBA52KGU6, STM32WBA52KGU6TR, STM32WBA54CEU6, STM32WBA54CEU6TR, STM32WBA54CEU7, STM32WBA54CEU7TR, STM32WBA54CGU6, STM32WBA54CGU6TR, STM32WBA54CGU7, STM32WBA54CGU7TR, STM32WBA54KEU6, STM32WBA54KEU6TR, STM32WBA54KEU7, STM32WBA54KEU7TR, STM32WBA54KGU6, STM32WBA54KGU6TR, STM32WBA54KGU7, STM32WBA54KGU7TR, STM32WBA55CEU6, STM32WBA55CEU6TR, STM32WBA55CEU7, STM32WBA55CEU7TR, STM32WBA55CGU6, STM32WBA55CGU6TR, STM32WBA55CGU6U, STM32WBA55CGU7, STM32WBA55CGU7TR, STM32WBA55G-DK1, STM32WBA55HEF6, STM32WBA55HEF7, STM32WBA55HGF6, STM32WBA55HGF7, STM32WBA55UEI6, STM32WBA55UEI6TR, STM32WBA55UEI7, STM32WBA55UEI7TR, STM32WBA55UGI6, STM32WBA55UGI6TR, STM32WBA55UGI7, STM32WBA55UGI7TR, STM32WL5MOCH6, STM32WL5MOCH6TR]
+2024-05-27 15:27:24,067 [INFO] BoardInfo:889 - No configuration file found for board P-NUCLEO-WB55
+2024-05-27 15:27:24,067 [INFO] DbBoards:161 - Kit is not supported: P-NUCLEO-WB55
+2024-05-27 15:27:24,072 [INFO] BoardInfo:889 - No configuration file found for board STEVAL-BFA001V1B
+2024-05-27 15:27:24,073 [INFO] DbBoards:161 - Kit is not supported: STEVAL-BFA001V1B
+2024-05-27 15:27:24,074 [INFO] BoardInfo:889 - No configuration file found for board STEVAL-BFA001V2B
+2024-05-27 15:27:24,074 [INFO] DbBoards:161 - Kit is not supported: STEVAL-BFA001V2B
+2024-05-27 15:27:24,209 [INFO] DbBoards:168 - Found 199 boards, 196 are supported
+2024-05-27 15:27:24,209 [INFO] DbBoards:169 - Found 199 boards, 8 of them is supported for  Bsp
+2024-05-27 15:27:24,212 [INFO] ApiDb:423 - Load user favorites file C:\Users\Namya/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2024-05-27 15:27:24,212 [INFO] ApiDb:427 - User favorites Boards=[]
+2024-05-27 15:27:24,212 [INFO] DbBoards:198 - Set 0 / 0 favorites Boards
+2024-05-27 15:27:24,244 [INFO] LoadUrlFilesThread:185 - End of LoadServerUrlFiles without Thread
+2024-05-27 15:27:24,245 [INFO] TargetSelectorAdapter:259 - Refresh data is successful
+2024-05-27 15:27:24,251 [INFO] ApiDb:668 - CubeFinder database Data Model version=2.1
+2024-05-27 15:27:24,252 [INFO] ApiDb:669 - CubeFinder database Configuration version=3.0.39
+2024-05-27 15:27:24,252 [INFO] ApiDb:670 - CubeFinder database generation date=2024-04-15 (1713193726)
+2024-05-27 15:27:24,252 [INFO] ApiDb:671 - CubeFinder database FW Pack versions=[FP-ATR-ASTRA1_V2.0.0, FP-SNS-FLIGHT1_V5.0.1, FP-SNS-FLIGHT1_V5.0.2, FP-SNS-MOTENV1_V4.3.1, FP-SNS-MOTENV1_V4.3.2, FP-SNS-MOTENVWB1_V1.3.1, FP-SNS-SMARTAG2_V1.2.0, STM32Cube_FW_C0_V1.1.0, STM32Cube_FW_F4_V1.28.0, STM32Cube_FW_F7_V1.17.0, STM32Cube_FW_G0_V1.6.2, STM32Cube_FW_G4_V1.5.2, STM32Cube_FW_H5_V0.5.1, STM32Cube_FW_H5_V1.1.1, STM32Cube_FW_H5_V1.2.0, STM32Cube_FW_H5_V1.2.0RC4, STM32Cube_FW_H7RS_V1.0.0, STM32Cube_FW_H7RS_V1.0.0RC4, STM32Cube_FW_H7_V1.11.0, STM32Cube_FW_L0_V1.12.2, STM32Cube_FW_L5_V1.5.1, STM32Cube_FW_U0_V1.0.0, STM32Cube_FW_U0_V1.0.0RC1, STM32Cube_FW_U5_V1.3.0RC4, STM32Cube_FW_U5_V1.5.0, STM32Cube_FW_U5_V1.5.0RC1, STM32Cube_FW_WBA_V1.0.0RC1, STM32Cube_FW_WBA_V1.2.0, STM32Cube_FW_WBA_V1.2.0RC2, STM32Cube_FW_WBA_V1.3.0, STM32Cube_FW_WBA_V1.3.0RC1, STM32Cube_FW_WB_V1.15.0RC1, STM32Cube_FW_WB_V1.16.0, STM32Cube_FW_WB_V1.16.0RC2, STM32Cube_FW_WB_V1.18.0, STM32Cube_FW_WB_V1.19.0, STM32Cube_FW_WL_V1.3.0, X-CUBE-ALGOBUILD_V1.3.0, X-CUBE-ALS_V1.0.1, X-CUBE-AZRTOS-F4_V1.1.0, X-CUBE-AZRTOS-F7_V1.1.0, X-CUBE-AZRTOS-G0_V1.1.0, X-CUBE-AZRTOS-G4_V2.0.0, X-CUBE-AZRTOS-H7_V3.2.0, X-CUBE-AZRTOS-L4_V1.0.0, X-CUBE-AZRTOS-L4_V2.0.0, X-CUBE-AZRTOS-L5_V1.1.0, X-CUBE-AZRTOS-WB_V2.0.0, X-CUBE-AZRTOS-WL_V2.0.0, X-CUBE-BLE1_V7.0.0, X-CUBE-BLE2_V3.3.0, X-CUBE-BLEMGR_V3.1.0, X-CUBE-EEPRMA1_V4.1.0, X-CUBE-EEPRMA1_V5.1.0, X-CUBE-FREERTOS_V1.1.0, X-CUBE-GNSS1_V6.0.0, X-CUBE-MEMS1_V10.0.0, X-CUBE-MEMS1_V9.1.0, X-CUBE-MEMS1_V9.4.0, X-CUBE-MEMS1_V9.6.0, X-CUBE-NFC4_V3.0.0, X-CUBE-NFC7_V1.0.1, X-CUBE-SFXS2LP1_V4.0.0, X-CUBE-SUBG2_V5.0.0, X-CUBE-TOF1_V3.4.0]
+2024-05-27 15:27:25,176 [ERROR] DbExamplesSqlite:437 - Missing JSON key: board_cpn
+2024-05-27 15:27:25,176 [ERROR] DbExamplesSqlite:437 - Missing JSON key: board_cpn
+2024-05-27 15:27:25,176 [ERROR] DbExamplesSqlite:437 - Missing JSON key: board_cpn
+2024-05-27 15:27:25,177 [ERROR] DbExamplesSqlite:437 - Missing JSON key: board_cpn
+2024-05-27 15:27:25,450 [INFO] DbExamplesSqlite:395 - Ignored 60 examples not supported by CubeIDE
+2024-05-27 15:27:25,450 [INFO] DbExamplesSqlite:396 - Found 8152 examples active
+2024-05-27 15:27:25,451 [INFO] DbExamplesSqlite:397 - Found 871 examples obsolete
+2024-05-27 15:27:25,451 [INFO] DbExamplesSqlite:398 - Found 0 examples under development
+2024-05-27 15:27:25,451 [INFO] DbExamplesSqlite:399 - Found 10 examples not building
+2024-05-27 15:27:25,454 [INFO] DbExamples:125 - Found 8102 examples
+2024-05-27 15:27:25,479 [INFO] DbExamples:222 - Found 101 boards with related examples
+2024-05-27 15:27:25,481 [INFO] DbExamples:235 - Found 86 MCUs with related examples
+2024-05-27 15:27:25,537 [INFO] ApiDb:423 - Load user favorites file C:\Users\Namya/.stm32cubeide/favorites.examples.txt: 0 item(s)
+2024-05-27 15:27:25,538 [INFO] ApiDb:427 - User favorites Examples=[]
+2024-05-27 15:27:25,538 [INFO] DbExamples:250 - Set 0 / 0 favorites Examples
+2024-05-27 15:27:26,124 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2024-05-27 15:27:26,157 [INFO] MultiScanPanel:200 - Auto-refresh data requested => check proxy status ongoing
+2024-05-27 15:27:26,166 [INFO] FinderPluginLoader:95 - Searching for filters in installed packs
+2024-05-27 15:27:26,178 [INFO] FinderPluginLoader:108 - Found C:\Users\Namya\STM32Cube\Repository\Packs\STMicroelectronics\X-CUBE-AI\9.0.0\CubeMX\plugins\ip\ai.9.0.0.jar
+2024-05-27 15:27:26,180 [INFO] FinderPluginLoader:108 - Found C:\Users\Namya\STM32Cube\Repository\Packs\STMicroelectronics\X-CUBE-AI\5.2.0\CubeMX\plugins\ip\ai.5.2.0.jar
+2024-05-27 15:27:26,180 [INFO] FinderPluginLoader:108 - Found C:\Users\Namya\STM32Cube\Repository\Packs\STMicroelectronics\X-CUBE-AI\5.1.2\CubeMX\plugins\ip\ai.5.1.2.jar
+2024-05-27 15:27:26,180 [INFO] FinderPluginLoader:108 - Found C:\Users\Namya\STM32Cube\Repository\Packs\STMicroelectronics\X-CUBE-AI\5.0.0\CubeMX\plugins\ip\ai.5.0.0.jar
+2024-05-27 15:27:26,180 [INFO] FinderPluginLoader:118 - Loading ai.9.0.0
+2024-05-27 15:27:26,282 [INFO] McuExtendedFiltersManager:95 - Add MCU extended filter: Artificial Intelligence
+2024-05-27 15:27:27,462 [INFO] AInterface:112 - AInterface using toolDir: C:/Users/Namya/STM32Cube/Repository//Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-05-27 15:27:28,315 [INFO] LoadUrlFilesThread:185 - End of LoadServerUrlFiles without Thread
+2024-05-27 15:27:28,340 [INFO] DetailPanel:341 - Set advertising image to C:/Users/Namya/STM32Cube/Repository/\en.prom-stm32h7rs-mcu-finder.jpg
+2024-05-27 15:35:02,276 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2024-05-27 15:35:02,390 [INFO] ApiDb:448 - Save user favorites file C:\Users\Namya/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2024-05-27 15:35:02,390 [INFO] ApiDb:452 - User favorites MCUs=[]
+2024-05-27 15:35:38,097 [INFO] AIModelDetailledView:2350 - Analysis status: -
+2024-05-27 15:35:39,654 [INFO] AInterface:252 - ModelName:audiomodel; files:[C:\Glide_work\Project\model_development\saved_models\new_trained_STmodel.h5]; type:Keras; compression:None
+2024-05-27 15:35:39,664 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace6929953906363001731502919453900241
+2024-05-27 15:35:39,666 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-05-27 15:35:39,670 [INFO] STM32CubeIDEBuilder:265 - Looking for gnu-tools-for-stm32 tools/bin/arm-none-eabi-gcc.exe in C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE
+2024-05-27 15:35:39,727 [INFO] STM32CubeIDEBuilder:294 - checking C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-05-27 15:35:39,728 [INFO] STM32CubeIDEBuilder:297 - ret=C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-05-27 15:35:39,728 [INFO] STM32CubeIDEBuilder:311 - returning C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-05-27 15:35:39,729 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;;C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin
+2024-05-27 15:35:39,730 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe analyze --target stm32f4 --name audiomodel -m C:/Glide_work/Project/model_development/saved_models/new_trained_STmodel.h5 --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace6929953906363001731502919453900241 --output C:/Users/Namya/.stm32cubemx/audiomodel_output
+2024-05-27 15:35:39,732 [INFO] AIModelDetailledView:2350 - Analysis status: pending
+2024-05-27 15:36:25,905 [INFO] CmdLine:67 - STEdgeAI Core v9.0.0-19802
+2024-05-27 15:36:29,623 [INFO] CmdLine:67 - Creating c (debug) info json file C:\Users\Namya\AppData\Local\Temp\mxAI_workspace6929953906363001731502919453900241\audiomodel_c_info.json
+2024-05-27 15:36:29,722 [INFO] CmdLine:67 -  
+2024-05-27 15:36:29,723 [INFO] CmdLine:67 -  Exec/report summary (analyze)
+2024-05-27 15:36:29,723 [INFO] CmdLine:67 -  ------------------------------------------------------------------------------------------------------------
+2024-05-27 15:36:29,723 [INFO] CmdLine:67 -  model file         :   C:\Glide_work\Project\model_development\saved_models\new_trained_STmodel.h5          
+2024-05-27 15:36:29,723 [INFO] CmdLine:67 -  type               :   keras                                                                                
+2024-05-27 15:36:29,723 [INFO] CmdLine:67 -  c_name             :   audiomodel                                                                           
+2024-05-27 15:36:29,723 [INFO] CmdLine:67 -  compression        :   none                                                                                 
+2024-05-27 15:36:29,724 [INFO] CmdLine:67 -  options            :   allocate-inputs, allocate-outputs                                                    
+2024-05-27 15:36:29,724 [INFO] CmdLine:67 -  optimization       :   balanced                                                                             
+2024-05-27 15:36:29,724 [INFO] CmdLine:67 -  target/series      :   stm32f4                                                                              
+2024-05-27 15:36:29,724 [INFO] CmdLine:67 -  workspace dir      :   C:\Users\Namya\AppData\Local\Temp\mxAI_workspace6929953906363001731502919453900241   
+2024-05-27 15:36:29,726 [INFO] CmdLine:67 -  output dir         :   C:\Users\Namya\.stm32cubemx\audiomodel_output                                        
+2024-05-27 15:36:29,726 [INFO] CmdLine:67 -  model_fmt          :   float                                                                                
+2024-05-27 15:36:29,726 [INFO] CmdLine:67 -  model_name         :   new_trained_STmodel                                                                  
+2024-05-27 15:36:29,727 [INFO] CmdLine:67 -  model_hash         :   0x3902ae48bc9aacd00ad09f19927e41b1                                                   
+2024-05-27 15:36:29,727 [INFO] CmdLine:67 -  params #           :   440,394 items (1.68 MiB)                                                             
+2024-05-27 15:36:29,728 [INFO] CmdLine:67 -  ------------------------------------------------------------------------------------------------------------
+2024-05-27 15:36:29,729 [INFO] CmdLine:67 -  input 1/1          :   'input_2', f32(1x64x50x1), 12.50 KBytes, activations                                 
+2024-05-27 15:36:29,729 [INFO] CmdLine:67 -  output 1/1         :   'new_head', f32(1x10), 40 Bytes, activations                                         
+2024-05-27 15:36:29,729 [INFO] CmdLine:67 -  macc               :   12,806,304                                                                           
+2024-05-27 15:36:29,729 [INFO] CmdLine:67 -  weights (ro)       :   1,753,384 B (1.67 MiB) (1 segment) / -8,192(-0.5%) vs float model                    
+2024-05-27 15:36:29,731 [INFO] CmdLine:67 -  activations (rw)   :   238,592 B (233.00 KiB) (1 segment) *                                                 
+2024-05-27 15:36:29,732 [INFO] CmdLine:67 -  ram (total)        :   238,592 B (233.00 KiB) = 238,592 + 0 + 0                                             
+2024-05-27 15:36:29,732 [INFO] CmdLine:67 -  ------------------------------------------------------------------------------------------------------------
+2024-05-27 15:36:29,732 [INFO] CmdLine:67 -  (*) 'input'/'output' buffers can be used from the activations buffer
+2024-05-27 15:36:33,586 [INFO] CmdLine:67 -  Model name - new_trained_STmodel
+2024-05-27 15:36:33,587 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,587 [INFO] CmdLine:67 -  m_id   layer (original)                         oshape                 param/size               macc          connected to
+2024-05-27 15:36:33,589 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,589 [INFO] CmdLine:67 -  0      input_2 (InputLayer)                     [b:1,h:64,w:50,c:1]
+2024-05-27 15:36:33,590 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,591 [INFO] CmdLine:67 -  1      conv1_pad (ZeroPadding2D)                [b:1,h:70,w:56,c:1]                                                input_2
+2024-05-27 15:36:33,591 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,597 [INFO] CmdLine:67 -  2      conv1_conv (Conv2D)                      [b:1,h:32,w:25,c:64]   3,200/12,800        2,508,864             conv1_pad
+2024-05-27 15:36:33,598 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,598 [INFO] CmdLine:67 -  3      conv1_bn (BatchNormalization)            [b:1,h:32,w:25,c:64]   128/512               102,400            conv1_conv
+2024-05-27 15:36:33,599 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,599 [INFO] CmdLine:67 -  4      conv1_relu (Activation)                  [b:1,h:32,w:25,c:64]                          51,200              conv1_bn
+2024-05-27 15:36:33,602 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,603 [INFO] CmdLine:67 -  5      pool1_pad (ZeroPadding2D)                [b:1,h:34,w:27,c:64]                                            conv1_relu
+2024-05-27 15:36:33,603 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,604 [INFO] CmdLine:67 -  6      pool1_pool (MaxPooling2D)                [b:1,h:16,w:13,c:64]                         119,808             pool1_pad
+2024-05-27 15:36:33,604 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,605 [INFO] CmdLine:67 -  7      conv2_block1_1_conv (Conv2D)             [b:1,h:8,w:7,c:64]     4,160/16,640          229,440            pool1_pool
+2024-05-27 15:36:33,605 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,605 [INFO] CmdLine:67 -  8      conv2_block1_1_bn (BatchNormalization)   [b:1,h:8,w:7,c:64]     128/512                 7,168   conv2_block1_1_conv
+2024-05-27 15:36:33,605 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,606 [INFO] CmdLine:67 -  9      conv2_block1_1_relu (Activation)         [b:1,h:8,w:7,c:64]                             3,584     conv2_block1_1_bn
+2024-05-27 15:36:33,606 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,607 [INFO] CmdLine:67 -  10     conv2_block1_2_conv (Conv2D)             [b:1,h:8,w:7,c:64]     36,928/147,712      2,064,448   conv2_block1_1_relu
+2024-05-27 15:36:33,610 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,610 [INFO] CmdLine:67 -  11     conv2_block1_0_conv (Conv2D)             [b:1,h:8,w:7,c:64]     4,160/16,640          229,440            pool1_pool
+2024-05-27 15:36:33,611 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,612 [INFO] CmdLine:67 -  12     conv2_block1_2_bn (BatchNormalization)   [b:1,h:8,w:7,c:64]     128/512                 7,168   conv2_block1_2_conv
+2024-05-27 15:36:33,614 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,614 [INFO] CmdLine:67 -  13     conv2_block1_0_bn (BatchNormalization)   [b:1,h:8,w:7,c:64]     128/512                 7,168   conv2_block1_0_conv
+2024-05-27 15:36:33,615 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,615 [INFO] CmdLine:67 -  14     conv2_block1_2_relu (Activation)         [b:1,h:8,w:7,c:64]                             3,584     conv2_block1_2_bn
+2024-05-27 15:36:33,615 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,616 [INFO] CmdLine:67 -  15     conv2_block1_add (Add)                   [b:1,h:8,w:7,c:64]                             3,584     conv2_block1_0_bn
+2024-05-27 15:36:33,616 [INFO] CmdLine:67 -                                                                                                         conv2_block1_2_relu
+2024-05-27 15:36:33,616 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,617 [INFO] CmdLine:67 -  16     conv2_block1_out (Activation)            [b:1,h:8,w:7,c:64]                             3,584      conv2_block1_add
+2024-05-27 15:36:33,617 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,617 [INFO] CmdLine:67 -  17     conv2_block2_1_conv (Conv2D)             [b:1,h:8,w:7,c:64]     4,160/16,640          229,440      conv2_block1_out
+2024-05-27 15:36:33,617 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,618 [INFO] CmdLine:67 -  18     conv2_block2_1_bn (BatchNormalization)   [b:1,h:8,w:7,c:64]     128/512                 7,168   conv2_block2_1_conv
+2024-05-27 15:36:33,619 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,619 [INFO] CmdLine:67 -  19     conv2_block2_1_relu (Activation)         [b:1,h:8,w:7,c:64]                             3,584     conv2_block2_1_bn
+2024-05-27 15:36:33,619 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,620 [INFO] CmdLine:67 -  20     conv2_block2_2_conv (Conv2D)             [b:1,h:8,w:7,c:64]     36,928/147,712      2,064,448   conv2_block2_1_relu
+2024-05-27 15:36:33,620 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,620 [INFO] CmdLine:67 -  21     conv2_block2_2_bn (BatchNormalization)   [b:1,h:8,w:7,c:64]     128/512                 7,168   conv2_block2_2_conv
+2024-05-27 15:36:33,621 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,621 [INFO] CmdLine:67 -  22     conv2_block2_2_relu (Activation)         [b:1,h:8,w:7,c:64]                             3,584     conv2_block2_2_bn
+2024-05-27 15:36:33,621 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,622 [INFO] CmdLine:67 -  23     conv2_block2_add (Add)                   [b:1,h:8,w:7,c:64]                             3,584      conv2_block1_out
+2024-05-27 15:36:33,622 [INFO] CmdLine:67 -                                                                                                         conv2_block2_2_relu
+2024-05-27 15:36:33,622 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,622 [INFO] CmdLine:67 -  24     conv2_block2_out (Activation)            [b:1,h:8,w:7,c:64]                             3,584      conv2_block2_add
+2024-05-27 15:36:33,623 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,623 [INFO] CmdLine:67 -  25     conv3_block1_1_conv (Conv2D)             [b:1,h:4,w:4,c:128]    8,320/33,280          131,200      conv2_block2_out
+2024-05-27 15:36:33,624 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,624 [INFO] CmdLine:67 -  26     conv3_block1_1_bn (BatchNormalization)   [b:1,h:4,w:4,c:128]    256/1,024               4,096   conv3_block1_1_conv
+2024-05-27 15:36:33,624 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,625 [INFO] CmdLine:67 -  27     conv3_block1_1_relu (Activation)         [b:1,h:4,w:4,c:128]                            2,048     conv3_block1_1_bn
+2024-05-27 15:36:33,625 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,625 [INFO] CmdLine:67 -  28     conv3_block1_2_conv (Conv2D)             [b:1,h:4,w:4,c:128]    147,584/590,336     2,359,424   conv3_block1_1_relu
+2024-05-27 15:36:33,626 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,626 [INFO] CmdLine:67 -  29     conv3_block1_0_conv (Conv2D)             [b:1,h:4,w:4,c:128]    8,320/33,280          131,200      conv2_block2_out
+2024-05-27 15:36:33,626 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,627 [INFO] CmdLine:67 -  30     conv3_block1_2_bn (BatchNormalization)   [b:1,h:4,w:4,c:128]    256/1,024               4,096   conv3_block1_2_conv
+2024-05-27 15:36:33,627 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,627 [INFO] CmdLine:67 -  31     conv3_block1_0_bn (BatchNormalization)   [b:1,h:4,w:4,c:128]    256/1,024               4,096   conv3_block1_0_conv
+2024-05-27 15:36:33,627 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,628 [INFO] CmdLine:67 -  32     conv3_block1_2_relu (Activation)         [b:1,h:4,w:4,c:128]                            2,048     conv3_block1_2_bn
+2024-05-27 15:36:33,628 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,628 [INFO] CmdLine:67 -  33     conv3_block1_add (Add)                   [b:1,h:4,w:4,c:128]                            2,048     conv3_block1_0_bn
+2024-05-27 15:36:33,629 [INFO] CmdLine:67 -                                                                                                         conv3_block1_2_relu
+2024-05-27 15:36:33,629 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,629 [INFO] CmdLine:67 -  34     conv3_block1_out (Activation)            [b:1,h:4,w:4,c:128]                            2,048      conv3_block1_add
+2024-05-27 15:36:33,630 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,630 [INFO] CmdLine:67 -  35     conv3_block2_1_conv (Conv2D)             [b:1,h:4,w:4,c:128]    16,512/66,048         262,272      conv3_block1_out
+2024-05-27 15:36:33,630 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,631 [INFO] CmdLine:67 -  36     conv3_block2_1_bn (BatchNormalization)   [b:1,h:4,w:4,c:128]    256/1,024               4,096   conv3_block2_1_conv
+2024-05-27 15:36:33,631 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,631 [INFO] CmdLine:67 -  37     conv3_block2_1_relu (Activation)         [b:1,h:4,w:4,c:128]                            2,048     conv3_block2_1_bn
+2024-05-27 15:36:33,632 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,632 [INFO] CmdLine:67 -  38     conv3_block2_2_conv (Conv2D)             [b:1,h:4,w:4,c:128]    147,584/590,336     2,359,424   conv3_block2_1_relu
+2024-05-27 15:36:33,632 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,633 [INFO] CmdLine:67 -  39     conv3_block2_2_bn (BatchNormalization)   [b:1,h:4,w:4,c:128]    256/1,024               4,096   conv3_block2_2_conv
+2024-05-27 15:36:33,633 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,633 [INFO] CmdLine:67 -  40     conv3_block2_2_relu (Activation)         [b:1,h:4,w:4,c:128]                            2,048     conv3_block2_2_bn
+2024-05-27 15:36:33,634 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,634 [INFO] CmdLine:67 -  41     conv3_block2_add (Add)                   [b:1,h:4,w:4,c:128]                            2,048      conv3_block1_out
+2024-05-27 15:36:33,634 [INFO] CmdLine:67 -                                                                                                         conv3_block2_2_relu
+2024-05-27 15:36:33,635 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,647 [INFO] CmdLine:67 -  42     conv3_block2_out (Activation)            [b:1,h:4,w:4,c:128]                            2,048      conv3_block2_add
+2024-05-27 15:36:33,649 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,649 [INFO] CmdLine:67 -  43     flatten (Flatten)                        [b:1,c:2048]                                              conv3_block2_out
+2024-05-27 15:36:33,650 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,650 [INFO] CmdLine:67 -  44     new_head_dense (Dense)                   [b:1,c:10]             20,490/81,960          20,490               flatten
+2024-05-27 15:36:33,652 [INFO] CmdLine:67 -         new_head (Dense)                         [b:1,c:10]                                       150        new_head_dense
+2024-05-27 15:36:33,653 [INFO] CmdLine:67 -  ------ ---------------------------------------- ---------------------- ----------------- ----------- ---------------------
+2024-05-27 15:36:33,654 [INFO] CmdLine:67 -  model: macc=12,965,024 weights=1,761,576 activations=-- io=--
+2024-05-27 15:36:33,654 [INFO] CmdLine:67 -  Number of operations per c-layer
+2024-05-27 15:36:33,656 [INFO] CmdLine:67 -  ------- ------ ------------------------------------ ------------ --------------
+2024-05-27 15:36:33,657 [INFO] CmdLine:67 -  c_id    m_id   name (type)                                   #op           type
+2024-05-27 15:36:33,657 [INFO] CmdLine:67 -  ------- ------ ------------------------------------ ------------ --------------
+2024-05-27 15:36:33,657 [INFO] CmdLine:67 -  0       1      conv1_conv (Conv2D)                     2,508,864   smul_f32_f32
+2024-05-27 15:36:33,658 [INFO] CmdLine:67 -  1       4      conv1_relu (Nonlinearity)                  51,200     op_f32_f32
+2024-05-27 15:36:33,658 [INFO] CmdLine:67 -  2       5      pool1_pad (Pad)                                 0   smul_f32_f32
+2024-05-27 15:36:33,658 [INFO] CmdLine:67 -  3       6      pool1_pool (Pool)                         119,808   smul_f32_f32
+2024-05-27 15:36:33,659 [INFO] CmdLine:67 -  4       13     conv2_block1_0_conv (Conv2D)              229,440   smul_f32_f32
+2024-05-27 15:36:33,659 [INFO] CmdLine:67 -  5       8      conv2_block1_1_conv (Conv2D)              229,440   smul_f32_f32
+2024-05-27 15:36:33,659 [INFO] CmdLine:67 -  6       9      conv2_block1_1_relu (Nonlinearity)          3,584     op_f32_f32
+2024-05-27 15:36:33,659 [INFO] CmdLine:67 -  7       12     conv2_block1_2_conv (Conv2D)            2,064,448   smul_f32_f32
+2024-05-27 15:36:33,660 [INFO] CmdLine:67 -  8       14     conv2_block1_2_relu (Nonlinearity)          3,584     op_f32_f32
+2024-05-27 15:36:33,660 [INFO] CmdLine:67 -  9       15     conv2_block1_add (Eltwise/add)              3,584     op_f32_f32
+2024-05-27 15:36:33,660 [INFO] CmdLine:67 -  10      16     conv2_block1_out (Nonlinearity)             3,584     op_f32_f32
+2024-05-27 15:36:33,660 [INFO] CmdLine:67 -  11      18     conv2_block2_1_conv (Conv2D)              229,440   smul_f32_f32
+2024-05-27 15:36:33,661 [INFO] CmdLine:67 -  12      19     conv2_block2_1_relu (Nonlinearity)          3,584     op_f32_f32
+2024-05-27 15:36:33,661 [INFO] CmdLine:67 -  13      21     conv2_block2_2_conv (Conv2D)            2,064,448   smul_f32_f32
+2024-05-27 15:36:33,661 [INFO] CmdLine:67 -  14      22     conv2_block2_2_relu (Nonlinearity)          3,584     op_f32_f32
+2024-05-27 15:36:33,662 [INFO] CmdLine:67 -  15      23     conv2_block2_add (Eltwise/add)              3,584     op_f32_f32
+2024-05-27 15:36:33,662 [INFO] CmdLine:67 -  16      24     conv2_block2_out (Nonlinearity)             3,584     op_f32_f32
+2024-05-27 15:36:33,662 [INFO] CmdLine:67 -  17      31     conv3_block1_0_conv (Conv2D)              131,200   smul_f32_f32
+2024-05-27 15:36:33,663 [INFO] CmdLine:67 -  18      26     conv3_block1_1_conv (Conv2D)              131,200   smul_f32_f32
+2024-05-27 15:36:33,663 [INFO] CmdLine:67 -  19      27     conv3_block1_1_relu (Nonlinearity)          2,048     op_f32_f32
+2024-05-27 15:36:33,663 [INFO] CmdLine:67 -  20      30     conv3_block1_2_conv (Conv2D)            2,359,424   smul_f32_f32
+2024-05-27 15:36:33,668 [INFO] CmdLine:67 -  21      32     conv3_block1_2_relu (Nonlinearity)          2,048     op_f32_f32
+2024-05-27 15:36:33,669 [INFO] CmdLine:67 -  22      33     conv3_block1_add (Eltwise/add)              2,048     op_f32_f32
+2024-05-27 15:36:33,669 [INFO] CmdLine:67 -  23      34     conv3_block1_out (Nonlinearity)             2,048     op_f32_f32
+2024-05-27 15:36:33,669 [INFO] CmdLine:67 -  24      36     conv3_block2_1_conv (Conv2D)              262,272   smul_f32_f32
+2024-05-27 15:36:33,670 [INFO] CmdLine:67 -  25      37     conv3_block2_1_relu (Nonlinearity)          2,048     op_f32_f32
+2024-05-27 15:36:33,670 [INFO] CmdLine:67 -  26      39     conv3_block2_2_conv (Conv2D)            2,359,424   smul_f32_f32
+2024-05-27 15:36:33,670 [INFO] CmdLine:67 -  27      40     conv3_block2_2_relu (Nonlinearity)          2,048     op_f32_f32
+2024-05-27 15:36:33,671 [INFO] CmdLine:67 -  28      41     conv3_block2_add (Eltwise/add)              2,048     op_f32_f32
+2024-05-27 15:36:33,671 [INFO] CmdLine:67 -  29      42     conv3_block2_out (Nonlinearity)             2,048     op_f32_f32
+2024-05-27 15:36:33,671 [INFO] CmdLine:67 -  30      44     new_head_dense (Dense)                     20,490   smul_f32_f32
+2024-05-27 15:36:33,672 [INFO] CmdLine:67 -  31      44     new_head (Nonlinearity)                       150     op_f32_f32
+2024-05-27 15:36:33,672 [INFO] CmdLine:67 -  ------- ------ ------------------------------------ ------------ --------------
+2024-05-27 15:36:33,672 [INFO] CmdLine:67 -  total                                                 12,806,304
+2024-05-27 15:36:33,672 [INFO] CmdLine:67 -  Number of operation types
+2024-05-27 15:36:33,673 [INFO] CmdLine:67 -  ---------------- ------------ -----------
+2024-05-27 15:36:33,673 [INFO] CmdLine:67 -  operation type              #           %
+2024-05-27 15:36:33,673 [INFO] CmdLine:67 -  ---------------- ------------ -----------
+2024-05-27 15:36:33,673 [INFO] CmdLine:67 -  smul_f32_f32       12,709,898       99.2%
+2024-05-27 15:36:33,674 [INFO] CmdLine:67 -  op_f32_f32             96,406        0.8%
+2024-05-27 15:36:33,674 [INFO] CmdLine:67 -  Complexity report (model)
+2024-05-27 15:36:33,674 [INFO] CmdLine:67 -  ------ --------------------- ------------------------- ------------------------- ----------
+2024-05-27 15:36:33,674 [INFO] CmdLine:67 -  m_id   name                  c_macc                    c_rom                     c_id
+2024-05-27 15:36:33,675 [INFO] CmdLine:67 -  ------ --------------------- ------------------------- ------------------------- ----------
+2024-05-27 15:36:33,675 [INFO] CmdLine:67 -  1      conv1_pad             ||||||||||||||||  19.6%   |                  0.7%   [0]
+2024-05-27 15:36:33,676 [INFO] CmdLine:67 -  4      conv1_relu            |                  0.4%   |                  0.0%   [1]
+2024-05-27 15:36:33,676 [INFO] CmdLine:67 -  5      pool1_pad             |                  0.0%   |                  0.0%   [2]
+2024-05-27 15:36:33,676 [INFO] CmdLine:67 -  6      pool1_pool            |                  0.9%   |                  0.0%   [3]
+2024-05-27 15:36:33,677 [INFO] CmdLine:67 -  8      conv2_block1_1_bn     ||                 1.8%   |                  0.9%   [5]
+2024-05-27 15:36:33,677 [INFO] CmdLine:67 -  9      conv2_block1_1_relu   |                  0.0%   |                  0.0%   [6]
+2024-05-27 15:36:33,677 [INFO] CmdLine:67 -  12     conv2_block1_2_bn     |||||||||||||     16.1%   ||||               8.4%   [7]
+2024-05-27 15:36:33,678 [INFO] CmdLine:67 -  13     conv2_block1_0_bn     ||                 1.8%   |                  0.9%   [4]
+2024-05-27 15:36:33,678 [INFO] CmdLine:67 -  14     conv2_block1_2_relu   |                  0.0%   |                  0.0%   [8]
+2024-05-27 15:36:33,679 [INFO] CmdLine:67 -  15     conv2_block1_add      |                  0.0%   |                  0.0%   [9]
+2024-05-27 15:36:33,679 [INFO] CmdLine:67 -  16     conv2_block1_out      |                  0.0%   |                  0.0%   [10]
+2024-05-27 15:36:33,679 [INFO] CmdLine:67 -  18     conv2_block2_1_bn     ||                 1.8%   |                  0.9%   [11]
+2024-05-27 15:36:33,680 [INFO] CmdLine:67 -  19     conv2_block2_1_relu   |                  0.0%   |                  0.0%   [12]
+2024-05-27 15:36:33,680 [INFO] CmdLine:67 -  21     conv2_block2_2_bn     |||||||||||||     16.1%   ||||               8.4%   [13]
+2024-05-27 15:36:33,680 [INFO] CmdLine:67 -  22     conv2_block2_2_relu   |                  0.0%   |                  0.0%   [14]
+2024-05-27 15:36:33,680 [INFO] CmdLine:67 -  23     conv2_block2_add      |                  0.0%   |                  0.0%   [15]
+2024-05-27 15:36:33,681 [INFO] CmdLine:67 -  24     conv2_block2_out      |                  0.0%   |                  0.0%   [16]
+2024-05-27 15:36:33,681 [INFO] CmdLine:67 -  26     conv3_block1_1_bn     |                  1.0%   |                  1.9%   [18]
+2024-05-27 15:36:33,681 [INFO] CmdLine:67 -  27     conv3_block1_1_relu   |                  0.0%   |                  0.0%   [19]
+2024-05-27 15:36:33,682 [INFO] CmdLine:67 -  30     conv3_block1_2_bn     |||||||||||||||   18.4%   ||||||||||||||||  33.7%   [20]
+2024-05-27 15:36:33,682 [INFO] CmdLine:67 -  31     conv3_block1_0_bn     |                  1.0%   |                  1.9%   [17]
+2024-05-27 15:36:33,682 [INFO] CmdLine:67 -  32     conv3_block1_2_relu   |                  0.0%   |                  0.0%   [21]
+2024-05-27 15:36:33,683 [INFO] CmdLine:67 -  33     conv3_block1_add      |                  0.0%   |                  0.0%   [22]
+2024-05-27 15:36:33,683 [INFO] CmdLine:67 -  34     conv3_block1_out      |                  0.0%   |                  0.0%   [23]
+2024-05-27 15:36:33,683 [INFO] CmdLine:67 -  36     conv3_block2_1_bn     ||                 2.0%   ||                 3.8%   [24]
+2024-05-27 15:36:33,684 [INFO] CmdLine:67 -  37     conv3_block2_1_relu   |                  0.0%   |                  0.0%   [25]
+2024-05-27 15:36:33,684 [INFO] CmdLine:67 -  39     conv3_block2_2_bn     |||||||||||||||   18.4%   ||||||||||||||||  33.7%   [26]
+2024-05-27 15:36:33,684 [INFO] CmdLine:67 -  40     conv3_block2_2_relu   |                  0.0%   |                  0.0%   [27]
+2024-05-27 15:36:33,685 [INFO] CmdLine:67 -  41     conv3_block2_add      |                  0.0%   |                  0.0%   [28]
+2024-05-27 15:36:33,686 [INFO] CmdLine:67 -  42     conv3_block2_out      |                  0.0%   |                  0.0%   [29]
+2024-05-27 15:36:33,693 [INFO] CmdLine:67 -  44     new_head_dense        |                  0.2%   |||                4.7%   [30, 31]
+2024-05-27 15:36:33,694 [INFO] CmdLine:67 -  ------ --------------------- ------------------------- ------------------------- ----------
+2024-05-27 15:36:33,695 [INFO] CmdLine:67 -  macc=12,806,304 weights=1,753,384 act=238,592 ram_io=0
+2024-05-27 15:36:33,696 [INFO] CmdLine:67 -  Requested memory size per segment ("stm32f4" series)
+2024-05-27 15:36:33,696 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:36:33,697 [INFO] CmdLine:67 -  module                            text      rodata    data       bss
+2024-05-27 15:36:33,698 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:36:33,698 [INFO] CmdLine:67 -  NetworkRuntime900_CM4_GCC.a     11,852           0       0         0
+2024-05-27 15:36:33,698 [INFO] CmdLine:67 -  audiomodel.o                     1,368         276   8,124       432
+2024-05-27 15:36:33,699 [INFO] CmdLine:67 -  audiomodel_data.o                   52          16      88         0
+2024-05-27 15:36:33,699 [INFO] CmdLine:67 -  lib (toolchain)*                   614          24       0         0
+2024-05-27 15:36:33,699 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:36:33,700 [INFO] CmdLine:67 -  RT total**                      13,886         316   8,212       432
+2024-05-27 15:36:33,700 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:36:33,700 [INFO] CmdLine:67 -  weights                              0   1,753,384       0         0
+2024-05-27 15:36:33,701 [INFO] CmdLine:67 -  activations                          0           0       0   238,592
+2024-05-27 15:36:33,701 [INFO] CmdLine:67 -  io                                   0           0       0         0
+2024-05-27 15:36:33,702 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:36:33,702 [INFO] CmdLine:67 -  TOTAL                           13,886   1,753,700   8,212   239,024
+2024-05-27 15:36:33,702 [INFO] CmdLine:67 -  ----------------------------- -------- ----------- ------- ---------
+2024-05-27 15:36:33,702 [INFO] CmdLine:67 -  *  toolchain objects (libm/libgcc*)
+2024-05-27 15:36:33,703 [INFO] CmdLine:67 -  ** RT - AI runtime objects (kernels+infrastructure)
+2024-05-27 15:36:33,703 [INFO] CmdLine:67 -   Summary per type of memory device
+2024-05-27 15:36:33,703 [INFO] CmdLine:67 -   -----------------------------------------------
+2024-05-27 15:36:33,704 [INFO] CmdLine:67 -                    FLASH      %       RAM      %
+2024-05-27 15:36:33,704 [INFO] CmdLine:67 -   -----------------------------------------------
+2024-05-27 15:36:33,704 [INFO] CmdLine:67 -   RT total        22,414   1.3%     8,644   3.5%
+2024-05-27 15:36:33,705 [INFO] CmdLine:67 -   -----------------------------------------------
+2024-05-27 15:36:33,713 [INFO] CmdLine:67 -   TOTAL        1,775,798          247,236
+2024-05-27 15:36:33,713 [INFO] CmdLine:67 -   -----------------------------------------------
+2024-05-27 15:36:33,713 [INFO] CmdLine:67 - Creating txt report file C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel_analyze_report.txt
+2024-05-27 15:36:33,882 [INFO] CmdLine:67 - elapsed time (analyze): 8.005s
+2024-05-27 15:36:34,555 [INFO] CmdLine:134 - stm32ai exit with status: 0
+2024-05-27 15:36:34,581 [INFO] AIModelDetailledView:1172 - Model file:      new_trained_STmodel.h5
+2024-05-27 15:36:34,583 [INFO] AIModelDetailledView:1172 - Total Flash:     1775798 B (1.69 MiB)
+2024-05-27 15:36:34,585 [INFO] AIModelDetailledView:1172 -     Weights:     1753384 B (1.67 MiB)
+2024-05-27 15:36:34,588 [INFO] AIModelDetailledView:1172 -     Library:     22414 B (21.89 KiB)
+2024-05-27 15:36:34,589 [INFO] AIModelDetailledView:1172 - Total Ram:       247236 B (241.44 KiB)
+2024-05-27 15:36:34,591 [INFO] AIModelDetailledView:1172 -     Activations: 238592 B (233.00 KiB)
+2024-05-27 15:36:34,592 [INFO] AIModelDetailledView:1172 -     Library:     8644 B (8.44 KiB)
+2024-05-27 15:36:34,595 [INFO] AIModelDetailledView:1172 -     Input:       12800 B (12.50 KiB included in Activations)
+2024-05-27 15:36:34,596 [INFO] AIModelDetailledView:1172 -     Output:      40 B (included in Activations)
+2024-05-27 15:36:34,597 [INFO] AIModelDetailledView:1172 - Done
+2024-05-27 15:36:34,600 [INFO] AIModelDetailledView:2685 - Analyze complete on AI model
+2024-05-27 15:36:34,673 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:36:34,673 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:36:34,673 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:36:34,674 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:36:34,674 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:36:34,674 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 15:36:34,681 [INFO] AIModelDetailledView:2350 - Analysis status: done
+2024-05-27 16:22:50,782 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 517779816 Bytes (882900992)
+2024-05-27 16:22:51,420 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,420 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,420 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,422 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,422 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,422 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,465 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,465 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,465 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,465 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,465 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:51,465 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-27 16:22:54,507 [INFO] MainUpdater:2873 - connection check result : 10
+2024-05-27 16:22:54,507 [INFO] MainUpdater:2873 - connection check result : 10
+2024-05-27 16:22:54,604 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-05-27 16:22:54,605 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.111
+2024-05-27 16:22:54,677 [ERROR] ProjectManagerView:394 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$10.caretUpdate(ProjectChoiceTab.java:2504) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:412) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4491) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4513) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:842) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1313) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1212) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1193) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1789) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:226) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:780) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:739) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:698) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1729) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:944) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3475) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1816) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:544) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:391) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:900) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:776) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:315) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:293) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:247) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2024-05-27 16:22:54,773 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2024-05-27 16:22:54,773 [INFO] ThirdParty:873 - entering critical section [close project]
+2024-05-27 16:22:54,773 [INFO] ThirdParty:883 - exiting critical section [close project]
+2024-05-27 16:22:54,782 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-05-27 16:22:54,789 [INFO] AI:988 - onDisable adding AI com.st.microxplorer.plugins.ip.ai.AI@36986f84 on STMicroelectronics.X-CUBE-AI.9.0.0
+2024-05-27 16:22:54,847 [WARN] IpParametersView:151 - Warning: This peripheral hasn't parameters
+2024-05-27 16:22:54,858 [WARN] MainPanel:272 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2024-05-27 16:22:54,915 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 351538440 Bytes (882900992)
+2024-05-27 16:22:54,953 [INFO] MicroXplorer:468 - Change Database Path : C:/Users/Namya/.stm32cubemx/databases/DB.6.0.110/db/
+2024-05-27 16:22:54,953 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.110
+2024-05-27 16:22:56,599 [INFO] OpenFileManager:312 - Change cursor
+2024-05-27 16:22:56,686 [INFO] RulesReader:64 - Compatibility file has been processed (297 Rules)
+2024-05-27 16:22:56,722 [INFO] Mcu:2021 - Initializing MCU STM32F429ZITx STM32F429ZITx STM32F429ZIT6
+2024-05-27 16:23:02,469 [INFO] Context:663 - Trying to add GPIOservice into a context  which must be forbidden
+2024-05-27 16:23:04,150 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2024-05-27 16:23:04,150 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2024-05-27 16:23:04,150 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2024-05-27 16:23:04,150 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2024-05-27 16:23:04,150 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2024-05-27 16:23:04,172 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,173 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,176 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-05-27 16:23:04,324 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-05-27 16:23:04,816 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-05-27 16:23:04,869 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Instance) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:04,869 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Channel) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:04,869 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Direction) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:04,869 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (PeriphInc) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:04,869 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (MemInc) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:04,870 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (PeriphDataAlignment) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:04,871 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (MemDataAlignment) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:04,871 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Mode) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:04,871 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Priority) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:04,871 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (DMA) : Parameter (FIFOMode) has Id (SPI3_RX) currently not set
+2024-05-27 16:23:05,789 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 731571080 Bytes (1073741824)
+2024-05-27 16:23:05,829 [INFO] ApiDb:581 - Connected to CubeFinder SQLite database (C:\Users\Namya\.stmcufinder\plugins\mcufinder\mcu\cube-finder-db.db)
+2024-05-27 16:23:06,191 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2024-05-27 16:23:06,191 [INFO] ThirdParty:835 - entering critical section [change project]
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.1.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.2.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.6.6
+2024-05-27 16:23:06,191 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.1
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.2
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.8.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 4.3.2
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.3.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.13.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.5.1
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.7.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.3.1
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.1.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.1
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.1.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2024-05-27 16:23:06,192 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 8.1.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.0.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.1
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 5.2.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.2.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.6.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 5.0.0
+2024-05-27 16:23:06,193 [INFO] ThirdParty:841 - exiting critical section [change project]
+2024-05-27 16:23:06,784 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-05-27 16:23:06,791 [INFO] PinOutPanel:1561 - setPackage(STM32F429ZITx,LQFP144)
+2024-05-27 16:23:07,313 [INFO] UtilMem:75 - Before build in PCC Used Memory: 373881616 Bytes (1073741824)
+2024-05-27 16:23:08,164 [INFO] UtilMem:75 - After build in PCC Used Memory: 422638352 Bytes (1073741824)
+2024-05-27 16:23:08,234 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,234 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,234 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,234 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,235 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,235 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,235 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,235 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,236 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,236 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,236 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,236 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,236 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,237 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,238 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,238 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,238 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,238 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,238 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,239 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,239 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,239 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,240 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,240 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,241 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,242 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,243 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,243 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,243 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,244 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,244 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,245 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,245 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,246 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,246 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,246 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,251 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,251 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,251 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,252 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,252 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,253 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,253 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,255 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,255 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,256 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,257 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,257 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,258 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,259 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,260 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,261 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,261 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,262 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,264 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,265 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,266 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,267 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-05-27 16:23:08,297 [INFO] ApiDbMcu:508 - Load IP Config File for PDM2PCM
+2024-05-27 16:23:08,321 [INFO] I2sManager:658 - 9.6E7
+2024-05-27 16:23:08,323 [INFO] I2sManager:195 - I2S Clock Value : 9.6E7
+2024-05-27 16:23:08,328 [INFO] I2sManager:553 - AudioClock : 15957Divider : 94Odd : 0
+2024-05-27 16:23:08,478 [INFO] CADModel:165 - CPN selected for project levelSTM32F429ZIT6
+2024-05-27 16:23:08,479 [INFO] CADModel:114 - Register for checkConnection events
+2024-05-27 16:23:08,545 [INFO] OpenFileManager:343 - Restore cursor

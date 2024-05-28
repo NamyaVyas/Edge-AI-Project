@@ -1,0 +1,1001 @@
+2024-04-17 15:56:55,496 [INFO] MainUpdater:2873 - connection check result : 10
+2024-04-17 15:56:56,919 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2024-04-17 15:58:04,138 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AI.9.0.0.pack
+2024-04-17 15:58:09,252 [INFO] AnalyticsPlugin:368 - Accepted License(s): [STMicroelectronics.X-CUBE-AI.9.0.0]
+2024-04-17 15:58:09,253 [INFO] FileExtend:240 - Unzip File : STMicroelectronics.X-CUBE-AI.9.0.0.pack
+2024-04-17 15:58:09,253 [INFO] FileExtend:255 - Standard Zip Deflate
+2024-04-17 15:58:12,173 [INFO] LoadServerPackagesThread:196 - End of LoadServerPackages Thread
+2024-04-17 15:58:12,407 [WARN] ThirdParty:509 - waiting for thirdparty lock release [add software pack]
+2024-04-17 15:58:12,408 [INFO] ThirdParty:511 - entering critical section [add software pack]
+2024-04-17 15:58:12,838 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-04-17 15:58:13,987 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.1.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.6.6
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.1
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.2
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.8.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 4.3.2
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.3.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2024-04-17 15:58:14,042 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.5.1
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.0.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.3.1
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2024-04-17 15:58:14,044 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2024-04-17 15:58:14,050 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.1.0
+2024-04-17 15:58:14,050 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2024-04-17 15:58:14,050 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.0.0
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.1
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.1.0
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2024-04-17 15:58:14,051 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 8.1.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.0.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.1
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.2.0
+2024-04-17 15:58:14,052 [INFO] ThirdPartyPackRequestProcessor:621 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2024-04-17 15:58:14,056 [INFO] ThirdParty:514 - exiting critical section [add software pack]
+2024-04-17 15:58:14,104 [INFO] LoadServerUpdatesThread:375 - End of LoadServerUpdate Thread
+2024-04-17 15:58:14,392 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-04-17 15:58:15,043 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-04-17 15:58:15,060 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2024-04-17 15:58:44,242 [INFO] ServerAccessManage:473 - Download File updaters.zip
+2024-04-17 15:58:44,405 [INFO] FileExtend:240 - Unzip File : updaters.zip
+2024-04-17 15:58:44,406 [INFO] FileExtend:255 - Standard Zip Deflate
+2024-04-17 15:58:44,919 [INFO] ServerAccessManage:473 - Download File PacksControlFlags.xml
+2024-04-17 15:58:45,074 [INFO] ServerAccessManage:473 - Download File cubemx.pidx
+2024-04-17 15:58:45,419 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.FP-ATR-ASTRA1.pdsc
+2024-04-17 15:58:46,027 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.FP-ATR-SIGFOX1.pdsc
+2024-04-17 15:58:46,364 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.FP-SNS-FLIGHT1.pdsc
+2024-04-17 15:58:46,943 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.FP-SNS-MOTENV1.pdsc
+2024-04-17 15:58:47,685 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.FP-SNS-MOTENVWB1.pdsc
+2024-04-17 15:58:48,144 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.FP-SNS-SMARTAG2.pdsc
+2024-04-17 15:58:48,436 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AI.pdsc
+2024-04-17 15:58:50,154 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-ALS.pdsc
+2024-04-17 15:58:50,693 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-BLE1.pdsc
+2024-04-17 15:58:53,642 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:58:53,836 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-BLE2.pdsc
+2024-04-17 15:58:55,393 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-BLEMGR.pdsc
+2024-04-17 15:58:56,597 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-DISPLAY.pdsc
+2024-04-17 15:58:57,720 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-EEPRMA1.pdsc
+2024-04-17 15:58:58,775 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:58:59,350 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:00,339 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-FREERTOS.pdsc
+2024-04-17 15:59:00,994 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-GNSS1.pdsc
+2024-04-17 15:59:03,034 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:03,855 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:04,680 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:05,483 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:06,360 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:06,626 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:06,785 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-ISPU.pdsc
+2024-04-17 15:59:07,490 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-MEMS1.pdsc
+2024-04-17 15:59:11,234 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-NFC4.pdsc
+2024-04-17 15:59:13,516 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-NFC6.pdsc
+2024-04-17 15:59:14,044 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-NFC7.pdsc
+2024-04-17 15:59:14,602 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-SFXS2LP1.pdsc
+2024-04-17 15:59:15,475 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-SAFEA1.pdsc
+2024-04-17 15:59:15,907 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-SUBG2.pdsc
+2024-04-17 15:59:17,479 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-SMBUS.pdsc
+2024-04-17 15:59:18,694 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:19,144 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-TCPP.pdsc
+2024-04-17 15:59:19,765 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-TOF1.pdsc
+2024-04-17 15:59:21,963 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:22,269 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-TOUCHGFX.pdsc
+2024-04-17 15:59:25,367 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-ALGOBUILD.pdsc
+2024-04-17 15:59:26,469 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-H7.pdsc
+2024-04-17 15:59:27,772 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-H7RS.pdsc
+2024-04-17 15:59:28,217 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-F4.pdsc
+2024-04-17 15:59:28,888 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-F7.pdsc
+2024-04-17 15:59:29,478 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-L4.pdsc
+2024-04-17 15:59:30,138 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-L5.pdsc
+2024-04-17 15:59:30,938 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-G0.pdsc
+2024-04-17 15:59:31,525 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-G4.pdsc
+2024-04-17 15:59:32,142 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-WB.pdsc
+2024-04-17 15:59:32,721 [INFO] ServerAccessManage:473 - Download File STMicroelectronics.X-CUBE-AZRTOS-WL.pdsc
+2024-04-17 15:59:34,401 [INFO] ServerAccessManage:473 - Download File wolfSSL.I-CUBE-wolfSSL.pdsc
+2024-04-17 15:59:41,271 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:41,817 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:42,346 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:43,257 [INFO] ServerAccessManage:473 - Download File SEGGER.I-CUBE-embOS.pdsc
+2024-04-17 15:59:46,329 [INFO] ServerAccessManage:473 - Download File portGmbH.I-Cube-SoM-uGOAL.pdsc
+2024-04-17 15:59:47,814 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:47,954 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:48,091 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:48,802 [INFO] ServerAccessManage:473 - Download File emotas.I-CUBE-CANOPEN.pdsc
+2024-04-17 15:59:50,721 [INFO] ServerAccessManage:473 - Download File WES.I-CUBE-Cesium.pdsc
+2024-04-17 15:59:51,716 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:52,098 [ERROR] ServerAccessManage:1089 - Problem, file not found on Server
+2024-04-17 15:59:53,387 [INFO] ServerAccessManage:473 - Download File ITTIA_DB.I-CUBE-ITTIADB.pdsc
+2024-04-17 16:00:00,444 [INFO] ServerAccessManage:473 - Download File Infineon.AIROC-Wi-Fi-Bluetooth-STM32.pdsc
+2024-04-17 16:00:06,134 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.FP-ATR-ASTRA1.2.0.0
+2024-04-17 16:00:06,136 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2024-04-17 16:00:06,139 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.FP-SNS-FLIGHT1.5.0.2
+2024-04-17 16:00:06,141 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.FP-SNS-MOTENV1.5.0.0
+2024-04-17 16:00:06,142 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.FP-SNS-MOTENVWB1.1.4.0
+2024-04-17 16:00:06,144 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.FP-SNS-SMARTAG2.1.2.0
+2024-04-17 16:00:06,146 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AI.9.0.0
+2024-04-17 16:00:06,147 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-ALS.1.0.1
+2024-04-17 16:00:06,150 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-BLE1.7.0.0
+2024-04-17 16:00:06,152 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-BLE2.3.3.0
+2024-04-17 16:00:06,155 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-BLEMGR.3.1.0
+2024-04-17 16:00:06,156 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-DISPLAY.3.0.0
+2024-04-17 16:00:06,160 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-EEPRMA1.5.1.0
+2024-04-17 16:00:06,161 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-FREERTOS.1.1.0
+2024-04-17 16:00:06,163 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-GNSS1.6.0.0
+2024-04-17 16:00:06,164 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-ISPU.2.0.0
+2024-04-17 16:00:06,202 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-MEMS1.10.0.0
+2024-04-17 16:00:06,205 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-NFC4.3.0.0
+2024-04-17 16:00:06,208 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-NFC6.3.1.0
+2024-04-17 16:00:06,210 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-NFC7.1.0.1
+2024-04-17 16:00:06,213 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2024-04-17 16:00:06,216 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-SAFEA1.1.2.2
+2024-04-17 16:00:06,221 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2024-04-17 16:00:06,223 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-SMBUS.2.1.0
+2024-04-17 16:00:06,226 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-TCPP.4.1.0
+2024-04-17 16:00:06,233 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-TOF1.3.4.1
+2024-04-17 16:00:06,236 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-TOUCHGFX.4.23.2
+2024-04-17 16:00:06,239 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-ALGOBUILD.1.3.0
+2024-04-17 16:00:06,246 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-H7.3.2.0
+2024-04-17 16:00:06,253 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.0.0
+2024-04-17 16:00:06,260 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2024-04-17 16:00:06,269 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2024-04-17 16:00:06,275 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2024-04-17 16:00:06,283 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2024-04-17 16:00:06,290 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2024-04-17 16:00:06,297 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2024-04-17 16:00:06,303 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2024-04-17 16:00:06,310 [WARN] Engine:547 - Do no try to populate pack already in database: STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2024-04-17 16:00:06,319 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.7.0
+2024-04-17 16:00:06,326 [WARN] Engine:547 - Do no try to populate pack already in database: SEGGER.I-CUBE-embOS.1.3.1
+2024-04-17 16:00:06,333 [WARN] Engine:547 - Do no try to populate pack already in database: portGmbH.I-Cube-SoM-uGOAL.1.1.0
+2024-04-17 16:00:06,341 [WARN] Engine:547 - Do no try to populate pack already in database: emotas.I-CUBE-CANOPEN.1.3.0
+2024-04-17 16:00:06,343 [WARN] Engine:547 - Do no try to populate pack already in database: WES.I-CUBE-Cesium.1.3.0
+2024-04-17 16:00:06,356 [WARN] PackLoader:240 - Cannot read IP mode file for ITTIA_DB.I-CUBE-ITTIADB.8.9.0
+2024-04-17 16:00:06,390 [WARN] PackLoader:240 - Cannot read IP mode file for Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.6.0
+2024-04-17 16:00:06,395 [INFO] PopulateThirdPartyThread:66 - Ending populate Thread
+2024-04-17 16:00:06,402 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-04-17 16:00:06,621 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2024-04-17 16:00:06,911 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.1.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.6.6
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.1
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.2
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.8.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 4.3.2
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.3.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2024-04-17 16:00:06,919 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.5.1
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.3.1
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.7.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.1.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.1
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.1.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 8.1.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.1
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.2.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.6.0
+2024-04-17 16:00:06,920 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2024-04-17 16:00:06,921 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-04-17 16:00:07,227 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-04-17 16:00:07,237 [INFO] LoadServerUpdatesThread:375 - End of LoadServerUpdate Thread
+2024-04-17 16:01:20,112 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 313334000 Bytes (1073741824)
+2024-04-17 16:01:24,149 [INFO] MainUpdater:2873 - connection check result : 10
+2024-04-17 16:01:24,149 [INFO] MainUpdater:2873 - connection check result : 10
+2024-04-17 16:01:24,240 [INFO] I2sManager:658 - 9.6E7
+2024-04-17 16:01:24,241 [INFO] I2sManager:195 - I2S Clock Value : 9.6E7
+2024-04-17 16:01:24,246 [INFO] I2sManager:553 - AudioClock : 31914Divider : 47Odd : 0
+2024-04-17 16:01:24,263 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-04-17 16:01:24,264 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.110
+2024-04-17 16:01:24,306 [ERROR] ProjectManagerView:394 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$10.caretUpdate(ProjectChoiceTab.java:2504) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:412) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4491) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4513) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:842) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1313) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1212) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1193) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1789) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:226) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:780) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:739) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:698) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1729) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:944) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3475) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1816) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:544) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:391) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:900) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:776) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:315) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:293) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:247) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.11.0.202403141607/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.11.0.202403141607/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.11.0.202403141607/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.11.0.202403141607/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.11.0.202403141607/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2024-04-17 16:01:24,314 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2024-04-17 16:01:24,314 [INFO] ThirdParty:873 - entering critical section [close project]
+2024-04-17 16:01:24,315 [INFO] ThirdParty:883 - exiting critical section [close project]
+2024-04-17 16:01:24,320 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-04-17 16:01:24,348 [WARN] IpParametersView:151 - Warning: This peripheral hasn't parameters
+2024-04-17 16:01:24,358 [WARN] MainPanel:272 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2024-04-17 16:01:24,366 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 423434480 Bytes (1073741824)
+2024-04-17 16:01:24,367 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-04-17 16:01:24,367 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.110
+2024-04-17 16:01:24,368 [INFO] OpenFileManager:312 - Change cursor
+2024-04-17 16:01:24,431 [INFO] RulesReader:64 - Compatibility file has been processed (297 Rules)
+2024-04-17 16:01:24,457 [INFO] Mcu:2021 - Initializing MCU STM32F429ZITx STM32F429ZITx STM32F429ZIT6
+2024-04-17 16:01:28,376 [INFO] Context:663 - Trying to add GPIOservice into a context  which must be forbidden
+2024-04-17 16:01:30,368 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2024-04-17 16:01:30,368 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2024-04-17 16:01:30,368 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2024-04-17 16:01:30,368 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2024-04-17 16:01:30,368 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2024-04-17 16:01:30,396 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,397 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,398 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-04-17 16:01:30,552 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-04-17 16:01:30,957 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-04-17 16:01:31,636 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 863190592 Bytes (1073741824)
+2024-04-17 16:01:31,684 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2024-04-17 16:01:31,685 [INFO] ThirdParty:835 - entering critical section [change project]
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.1.0
+2024-04-17 16:01:31,685 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2024-04-17 16:01:31,689 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.6.6
+2024-04-17 16:01:31,691 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.1
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.2
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.8.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 4.3.2
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.3.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.5.1
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.3.1
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.7.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.1.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.1
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.1.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2024-04-17 16:01:31,692 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 8.1.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.0.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.1
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.2.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.6.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2024-04-17 16:01:31,693 [INFO] ThirdParty:841 - exiting critical section [change project]
+2024-04-17 16:01:32,107 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-04-17 16:01:32,110 [INFO] PinOutPanel:1561 - setPackage(STM32F429ZITx,LQFP144)
+2024-04-17 16:01:32,519 [INFO] UtilMem:75 - Before build in PCC Used Memory: 324324440 Bytes (1073741824)
+2024-04-17 16:01:33,002 [INFO] UtilMem:75 - After build in PCC Used Memory: 370984024 Bytes (1073741824)
+2024-04-17 16:01:33,066 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,066 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,066 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,066 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,066 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,066 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,067 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,067 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,067 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,067 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,067 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,068 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,068 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,069 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,070 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,070 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,070 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,070 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,070 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,071 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,071 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,071 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,072 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,072 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,072 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,073 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,073 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,073 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,073 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,074 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,074 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,074 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,074 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,075 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,075 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,075 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,075 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,075 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,076 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,076 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,076 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,076 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,076 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,077 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,077 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,077 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,078 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,078 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,079 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,079 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,079 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,079 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,080 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,080 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,080 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,080 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,081 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,081 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,081 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,081 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,082 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,082 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,095 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,096 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,096 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,097 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:01:33,123 [INFO] ApiDbMcu:508 - Load IP Config File for PDM2PCM
+2024-04-17 16:01:33,126 [INFO] I2sManager:658 - 9.6E7
+2024-04-17 16:01:33,126 [INFO] I2sManager:195 - I2S Clock Value : 9.6E7
+2024-04-17 16:01:33,126 [INFO] I2sManager:553 - AudioClock : 31914Divider : 47Odd : 0
+2024-04-17 16:01:33,230 [INFO] CADModel:165 - CPN selected for project levelSTM32F429ZIT6
+2024-04-17 16:01:33,230 [INFO] CADModel:114 - Register for checkConnection events
+2024-04-17 16:01:33,317 [INFO] OpenFileManager:343 - Restore cursor
+2024-04-17 16:03:18,601 [INFO] ApiDbMcu:508 - Load IP Config File for STMicroelectronics.X-CUBE-AI.9.0.0
+2024-04-17 16:03:18,848 [WARN] SupportedApi:132 - Cannot load RTOS API schema: s4s-elt-must-match.1: The content of 'definitions' must match (annotation?, (simpleType | complexType)?, (unique | key | keyref)*)). A problem was found starting at: attribute.
+2024-04-17 16:03:18,962 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:03:20,695 [INFO] PlatformPackageDownloader:214 - STEdgeAI Core will be downloaded from: https://api.stm32ai.com/marketplace/v1/file/stedgeai-windows-9.0.0.zip?o=X-CUBE-AI&token=10
+2024-04-17 16:03:21,910 [INFO] PlatformPackageDownloader:385 - 614868601 bytes to download
+2024-04-17 16:03:31,927 [INFO] PlatformPackageDownloader:404 - 174149632 bytes downloaded
+2024-04-17 16:03:41,948 [INFO] PlatformPackageDownloader:404 - 350146560 bytes downloaded
+2024-04-17 16:03:51,950 [INFO] PlatformPackageDownloader:404 - 524259328 bytes downloaded
+2024-04-17 16:03:57,156 [INFO] PlatformPackageDownloader:408 - 614868601 bytes downloaded
+2024-04-17 16:04:59,331 [INFO] ZipFileManager:192 - unzip 11%
+2024-04-17 16:06:03,722 [INFO] ZipFileManager:192 - unzip 22%
+2024-04-17 16:07:37,919 [INFO] ZipFileManager:192 - unzip 33%
+2024-04-17 16:07:53,986 [INFO] ZipFileManager:192 - unzip 67%
+2024-04-17 16:08:13,101 [INFO] ZipFileManager:192 - unzip 79%
+2024-04-17 16:08:27,380 [INFO] ZipFileManager:192 - unzip 90%
+2024-04-17 16:09:04,407 [INFO] PluginManager:220 - loadIPPluginJar : add ai.9.0.0
+2024-04-17 16:09:05,447 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-04-17 16:23:57,224 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:23:57,225 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:23:57,226 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:23:57,556 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:23:57,556 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:23:57,556 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:00,625 [INFO] AIMainUI:1266 - Restoring parameters from IP...
+2024-04-17 16:24:00,626 [INFO] AIMainUI:1389 - No old model detected
+2024-04-17 16:24:00,833 [INFO] AI:971 - getUI adding AI com.st.microxplorer.plugins.ip.ai.AI@187371ea on STMicroelectronics.X-CUBE-AI.9.0.0
+2024-04-17 16:24:00,834 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:00,834 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:00,834 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:00,992 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:00,992 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:00,992 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:00,993 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:00,993 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:00,993 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:01,028 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:01,028 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:01,028 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:01,028 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:01,028 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:01,028 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:24:01,031 [INFO] BoardParameter:100 - Parameter not set IP=RCC name=HCLKFreq_Value id=null desired value=180000000 actual value16000000
+2024-04-17 16:24:04,650 [INFO] BoardParameter:100 - Parameter not set IP=RCC name=APB1CLKDivider id=null desired value=RCC_HCLK_DIV4 actual valueRCC_HCLK_DIV1
+2024-04-17 16:25:14,041 [ERROR] N6Profiles:77 - java.io.FileNotFoundException: C:\Users\Namya\STM32Cube\Repository\Packs\STMicroelectronics\X-CUBE-AI\9.0.0\scripts\N6_scripts\user_neuralart.json (The system cannot find the path specified)
+2024-04-17 16:25:14,085 [INFO] AInterface:112 - AInterface using toolDir: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:25:14,111 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,111 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,111 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,111 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,111 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,111 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,121 [INFO] AIModelDetailledView:2350 - Analysis status: -
+2024-04-17 16:25:14,126 [INFO] AIModelDetailledView:926 - Selected model: Keras
+2024-04-17 16:25:14,150 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,150 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,150 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,150 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,150 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,150 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,171 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,171 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,171 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,171 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,171 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,171 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,197 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,198 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,198 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,198 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,198 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,198 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,218 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,218 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,218 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,218 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,218 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,218 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:14,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:18,331 [INFO] AIModelDetailledView:926 - Selected model: TFLite
+2024-04-17 16:25:18,355 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:18,355 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:18,355 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:18,355 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:18,355 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:18,356 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:40,191 [INFO] AIModelDetailledView:926 - Selected model: Keras
+2024-04-17 16:25:40,228 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:40,228 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:40,228 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:40,228 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:40,228 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:25:40,228 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:02,046 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:02,046 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:02,046 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:02,046 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:02,046 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:02,046 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,140 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,140 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,141 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,141 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,141 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,141 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,159 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,159 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,159 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,159 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,159 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:26,160 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:26:40,009 [INFO] AInterface:252 - ModelName:crnn; files:[C:\Glide_stuff\Project\proj\crnn_model.keras]; type:Keras; compression:None
+2024-04-17 16:26:40,024 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace4227318496273008218104484339818360
+2024-04-17 16:26:40,029 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:26:40,087 [INFO] STM32CubeIDEBuilder:265 - Looking for gnu-tools-for-stm32 tools/bin/arm-none-eabi-gcc.exe in C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE
+2024-04-17 16:26:40,197 [INFO] STM32CubeIDEBuilder:294 - checking C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:26:40,198 [INFO] STM32CubeIDEBuilder:297 - ret=C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:26:40,198 [INFO] STM32CubeIDEBuilder:311 - returning C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:26:40,200 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;;C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin
+2024-04-17 16:26:40,213 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe analyze --target stm32f4 --name crnn -m C:/Glide_stuff/Project/proj/crnn_model.keras --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace4227318496273008218104484339818360 --output C:/Users/Namya/.stm32cubemx/crnn_output
+2024-04-17 16:26:40,217 [INFO] AIModelDetailledView:2350 - Analysis status: pending
+2024-04-17 16:26:40,654 [INFO] CmdLine:67 - Error, long paths are not enabled on your machine.
+2024-04-17 16:26:40,656 [INFO] CmdLine:67 - Please set HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem LongPathsEnabled key to 1
+2024-04-17 16:26:40,705 [INFO] CmdLine:134 - stm32ai exit with status: 1
+2024-04-17 16:26:40,705 [ERROR] CmdLine:137 - stm32ai return with an error
+2024-04-17 16:26:40,801 [ERROR] AIModelDetailledView:2731 - Analyze fail on the AI model
+2024-04-17 16:26:40,821 [INFO] AIModelDetailledView:2350 - Analysis status: error
+2024-04-17 16:27:39,367 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:27:39,367 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:27:39,367 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:27:39,367 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:27:39,367 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:27:39,367 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:27:39,369 [INFO] AIModelDetailledView:2350 - Analysis status: -
+2024-04-17 16:28:05,345 [INFO] AInterface:252 - ModelName:crnn; files:[C:\Users\Namya\Documents\crnn_model.keras]; type:Keras; compression:None
+2024-04-17 16:28:05,346 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace42281717621430010411856620895449162
+2024-04-17 16:28:05,346 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:28:05,349 [INFO] STM32CubeIDEBuilder:265 - Looking for gnu-tools-for-stm32 tools/bin/arm-none-eabi-gcc.exe in C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE
+2024-04-17 16:28:05,372 [INFO] STM32CubeIDEBuilder:294 - checking C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:28:05,374 [INFO] STM32CubeIDEBuilder:297 - ret=C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:28:05,375 [INFO] STM32CubeIDEBuilder:311 - returning C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:28:05,376 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;;C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin
+2024-04-17 16:28:05,377 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe analyze --target stm32f4 --name crnn -m C:/Users/Namya/Documents/crnn_model.keras --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace42281717621430010411856620895449162 --output C:/Users/Namya/.stm32cubemx/crnn_output
+2024-04-17 16:28:05,383 [INFO] AIModelDetailledView:2350 - Analysis status: pending
+2024-04-17 16:28:05,529 [INFO] CmdLine:67 - Error, long paths are not enabled on your machine.
+2024-04-17 16:28:05,530 [INFO] CmdLine:67 - Please set HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem LongPathsEnabled key to 1
+2024-04-17 16:28:05,560 [INFO] CmdLine:134 - stm32ai exit with status: 1
+2024-04-17 16:28:05,560 [ERROR] CmdLine:137 - stm32ai return with an error
+2024-04-17 16:28:05,572 [ERROR] AIModelDetailledView:2731 - Analyze fail on the AI model
+2024-04-17 16:28:05,573 [INFO] AIModelDetailledView:2350 - Analysis status: error
+2024-04-17 16:28:50,954 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:28:50,954 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:28:50,954 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:28:50,954 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:28:50,954 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:28:50,954 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:28:50,956 [INFO] AIModelDetailledView:2350 - Analysis status: -
+2024-04-17 16:28:55,073 [INFO] AInterface:252 - ModelName:crnn; files:[C:\crnn_model.keras]; type:Keras; compression:None
+2024-04-17 16:28:55,074 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace42286690528840012621578628778476983
+2024-04-17 16:28:55,075 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:28:55,079 [INFO] STM32CubeIDEBuilder:265 - Looking for gnu-tools-for-stm32 tools/bin/arm-none-eabi-gcc.exe in C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE
+2024-04-17 16:28:55,086 [INFO] STM32CubeIDEBuilder:294 - checking C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:28:55,089 [INFO] STM32CubeIDEBuilder:297 - ret=C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:28:55,090 [INFO] STM32CubeIDEBuilder:311 - returning C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:28:55,090 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;;C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin
+2024-04-17 16:28:55,091 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe analyze --target stm32f4 --name crnn -m C:/crnn_model.keras --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace42286690528840012621578628778476983 --output C:/Users/Namya/.stm32cubemx/crnn_output
+2024-04-17 16:28:55,107 [INFO] AIModelDetailledView:2350 - Analysis status: pending
+2024-04-17 16:28:55,173 [INFO] CmdLine:67 - Error, long paths are not enabled on your machine.
+2024-04-17 16:28:55,174 [INFO] CmdLine:67 - Please set HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem LongPathsEnabled key to 1
+2024-04-17 16:28:55,175 [INFO] CmdLine:134 - stm32ai exit with status: 1
+2024-04-17 16:28:55,175 [ERROR] CmdLine:137 - stm32ai return with an error
+2024-04-17 16:28:55,188 [ERROR] AIModelDetailledView:2731 - Analyze fail on the AI model
+2024-04-17 16:28:55,188 [INFO] AIModelDetailledView:2350 - Analysis status: error
+2024-04-17 16:29:38,148 [ERROR] N6Profiles:77 - java.io.FileNotFoundException: C:\Users\Namya\STM32Cube\Repository\Packs\STMicroelectronics\X-CUBE-AI\9.0.0\scripts\N6_scripts\user_neuralart.json (The system cannot find the path specified)
+2024-04-17 16:29:38,151 [INFO] AInterface:112 - AInterface using toolDir: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:29:38,171 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,172 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,172 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,172 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,172 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,172 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,178 [INFO] AIModelDetailledView:2350 - Analysis status: -
+2024-04-17 16:29:38,179 [INFO] AIModelDetailledView:926 - Selected model: Keras
+2024-04-17 16:29:38,201 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,201 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,201 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,201 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,201 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,201 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,234 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,234 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,234 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,235 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,235 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,235 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,257 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,257 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,257 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,257 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,257 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,257 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,275 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,275 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,276 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,276 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,276 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:38,276 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,952 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,952 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,952 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,952 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,952 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,952 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,977 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,977 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,977 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,977 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,977 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:44,977 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:47,498 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:47,498 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:47,498 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:47,498 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:47,498 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:47,498 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:54,639 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:54,639 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:54,639 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:54,639 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:54,639 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:29:54,639 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:30:00,291 [INFO] AInterface:252 - ModelName:crnn; files:[C:\crnn_model.keras]; type:Keras; compression:None
+2024-04-17 16:30:00,295 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace42293212305410017101797655513067222
+2024-04-17 16:30:00,298 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:30:00,301 [INFO] STM32CubeIDEBuilder:265 - Looking for gnu-tools-for-stm32 tools/bin/arm-none-eabi-gcc.exe in C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE
+2024-04-17 16:30:00,305 [INFO] STM32CubeIDEBuilder:294 - checking C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:30:00,306 [INFO] STM32CubeIDEBuilder:297 - ret=C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:30:00,307 [INFO] STM32CubeIDEBuilder:311 - returning C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:30:00,309 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;;C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin
+2024-04-17 16:30:00,313 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe analyze --target stm32f4 --name crnn -m C:/crnn_model.keras --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace42293212305410017101797655513067222 --output C:/Users/Namya/.stm32cubemx/crnn_output
+2024-04-17 16:30:00,315 [INFO] AIModelDetailledView:2350 - Analysis status: pending
+2024-04-17 16:30:00,379 [INFO] CmdLine:67 - Error, long paths are not enabled on your machine.
+2024-04-17 16:30:00,380 [INFO] CmdLine:67 - Please set HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem LongPathsEnabled key to 1
+2024-04-17 16:30:00,380 [INFO] CmdLine:134 - stm32ai exit with status: 1
+2024-04-17 16:30:00,381 [ERROR] CmdLine:137 - stm32ai return with an error
+2024-04-17 16:30:00,389 [ERROR] AIModelDetailledView:2731 - Analyze fail on the AI model
+2024-04-17 16:30:00,389 [INFO] AIModelDetailledView:2350 - Analysis status: error
+2024-04-17 16:33:00,303 [ERROR] N6Profiles:77 - java.io.FileNotFoundException: C:\Users\Namya\STM32Cube\Repository\Packs\STMicroelectronics\X-CUBE-AI\9.0.0\scripts\N6_scripts\user_neuralart.json (The system cannot find the path specified)
+2024-04-17 16:33:00,314 [INFO] AInterface:112 - AInterface using toolDir: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:33:00,340 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,340 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,340 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,340 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,340 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,341 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,345 [INFO] AIModelDetailledView:2350 - Analysis status: -
+2024-04-17 16:33:00,347 [INFO] AIModelDetailledView:926 - Selected model: Keras
+2024-04-17 16:33:00,383 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,383 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,383 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,383 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,383 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,383 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,423 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,423 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,423 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,423 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,423 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,423 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,460 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,460 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,460 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,460 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,460 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,460 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,493 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,493 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,493 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,493 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,493 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,493 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,525 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,525 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,525 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,525 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,525 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:00,525 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,325 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,325 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,325 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,325 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,325 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,325 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,360 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,360 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,360 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,360 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,360 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,360 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,396 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,396 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,397 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,397 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,397 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:03,397 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:11,010 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 463706616 Bytes (1063256064)
+2024-04-17 16:33:11,184 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:11,184 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:11,184 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:11,184 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:11,184 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:11,184 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,087 [ERROR] N6Profiles:77 - java.io.FileNotFoundException: C:\Users\Namya\STM32Cube\Repository\Packs\STMicroelectronics\X-CUBE-AI\9.0.0\scripts\N6_scripts\user_neuralart.json (The system cannot find the path specified)
+2024-04-17 16:33:16,092 [INFO] AInterface:112 - AInterface using toolDir: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:33:16,118 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,118 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,118 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,118 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,118 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,118 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,124 [INFO] AIModelDetailledView:2350 - Analysis status: -
+2024-04-17 16:33:16,125 [INFO] AIModelDetailledView:926 - Selected model: Keras
+2024-04-17 16:33:16,157 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,157 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,157 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,157 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,157 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,157 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,190 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,190 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,190 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,191 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,191 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,191 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,222 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,223 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,223 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,223 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,223 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,223 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:16,255 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:22,136 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:22,136 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:22,136 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:22,136 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:22,136 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:22,136 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:28,624 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:28,624 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:28,624 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:28,624 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:28,624 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:28,624 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:33:34,118 [INFO] AInterface:252 - ModelName:crnn; files:[C:\crnn_model.keras]; type:Keras; compression:None
+2024-04-17 16:33:34,120 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace4231459500032007061918171944070910
+2024-04-17 16:33:34,120 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:33:34,122 [INFO] STM32CubeIDEBuilder:265 - Looking for gnu-tools-for-stm32 tools/bin/arm-none-eabi-gcc.exe in C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE
+2024-04-17 16:33:34,130 [INFO] STM32CubeIDEBuilder:294 - checking C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:33:34,131 [INFO] STM32CubeIDEBuilder:297 - ret=C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:33:34,132 [INFO] STM32CubeIDEBuilder:311 - returning C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 16:33:34,133 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;;C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin
+2024-04-17 16:33:34,134 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe analyze --target stm32f4 --name crnn -m C:/crnn_model.keras --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace4231459500032007061918171944070910 --output C:/Users/Namya/.stm32cubemx/crnn_output
+2024-04-17 16:33:34,139 [INFO] AIModelDetailledView:2350 - Analysis status: pending
+2024-04-17 16:35:17,269 [INFO] CmdLine:67 - STEdgeAI Core v9.0.0-19802
+2024-04-17 16:35:17,487 [INFO] CmdLine:67 - E010(InvalidModelError): Couldn't load Keras model C:\crnn_model.keras,
+2024-04-17 16:35:17,487 [INFO] CmdLine:67 - error: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 128, 600, 1], 'dtype': 'float32', 'sparse': False, 'name': 'input_layer'}.
+2024-04-17 16:35:17,497 [INFO] CmdLine:67 - Exception encountered: Unrecognized keyword arguments: ['batch_shape']
+2024-04-17 16:35:18,233 [INFO] CmdLine:134 - stm32ai exit with status: -1
+2024-04-17 16:35:18,233 [ERROR] CmdLine:137 - stm32ai return with an error
+2024-04-17 16:35:18,248 [ERROR] AIModelDetailledView:2731 - Analyze fail on the AI model
+2024-04-17 16:35:18,248 [INFO] AIModelDetailledView:2350 - Analysis status: error
+2024-04-17 16:38:49,579 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace4234614095552009705324073576236100
+2024-04-17 16:38:49,580 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 16:38:49,581 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;
+2024-04-17 16:38:49,582 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe validate --target stm32f4 --name crnn -m C:/crnn_model.keras --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace4234614095552009705324073576236100 --output C:/Users/Namya/.stm32cubemx/crnn_output
+2024-04-17 16:38:59,503 [INFO] CmdLine:67 - STEdgeAI Core v9.0.0-19802
+2024-04-17 16:38:59,669 [INFO] CmdLine:67 - E010(InvalidModelError): Couldn't load Keras model C:\crnn_model.keras,
+2024-04-17 16:38:59,669 [INFO] CmdLine:67 - error: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 128, 600, 1], 'dtype': 'float32', 'sparse': False, 'name': 'input_layer'}.
+2024-04-17 16:38:59,671 [INFO] CmdLine:67 - Exception encountered: Unrecognized keyword arguments: ['batch_shape']
+2024-04-17 16:39:00,392 [INFO] CmdLine:134 - stm32ai exit with status: -1
+2024-04-17 16:39:00,392 [ERROR] CmdLine:137 - stm32ai return with an error
+2024-04-17 16:39:00,399 [INFO] AInterface:628 - PINNR file not found at: C:\Users\Namya\AppData\Local\Temp\mxAI_workspace4234614095552009705324073576236100\crnn_report.json
+2024-04-17 16:39:00,402 [INFO] AIModelDetailledView:2793 - 
+2024-04-17 16:39:00,453 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,453 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,453 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,453 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,453 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,453 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,502 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,502 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,502 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,502 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,502 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,502 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,550 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,550 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,550 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,550 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,550 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,550 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,597 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,597 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,597 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,597 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,597 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 16:39:00,597 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:28,978 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 316356912 Bytes (891289600)
+2024-04-17 18:43:30,585 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,585 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,585 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,587 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,587 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,587 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,702 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,702 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,702 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,702 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,703 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,703 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-04-17 18:43:30,767 [INFO] AIModelDetailledView:2350 - Analysis status: -
+2024-04-17 18:43:30,826 [INFO] AInterface:252 - ModelName:crnn; files:[C:\crnn_model.keras]; type:Keras; compression:None
+2024-04-17 18:43:30,831 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace43094265712080011756395518032225819
+2024-04-17 18:43:30,838 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-04-17 18:43:30,860 [INFO] STM32CubeIDEBuilder:265 - Looking for gnu-tools-for-stm32 tools/bin/arm-none-eabi-gcc.exe in C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE
+2024-04-17 18:43:30,992 [INFO] STM32CubeIDEBuilder:294 - checking C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 18:43:30,995 [INFO] STM32CubeIDEBuilder:297 - ret=C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 18:43:30,995 [INFO] STM32CubeIDEBuilder:311 - returning C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin\arm-none-eabi-gcc.exe
+2024-04-17 18:43:30,997 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;;C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin
+2024-04-17 18:43:30,998 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe analyze --target stm32f4 --name crnn -m C:/crnn_model.keras --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace43094265712080011756395518032225819 --output C:/Users/Namya/.stm32cubemx/crnn_output
+2024-04-17 18:43:30,999 [INFO] AIModelDetailledView:2350 - Analysis status: pending
+2024-04-17 18:43:58,381 [INFO] CmdLine:67 - STEdgeAI Core v9.0.0-19802
+2024-04-17 18:43:58,587 [INFO] CmdLine:67 - E010(InvalidModelError): Couldn't load Keras model C:\crnn_model.keras,
+2024-04-17 18:43:58,589 [INFO] CmdLine:67 - error: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 128, 600, 1], 'dtype': 'float32', 'sparse': False, 'name': 'input_layer'}.
+2024-04-17 18:43:58,591 [INFO] CmdLine:67 - Exception encountered: Unrecognized keyword arguments: ['batch_shape']
+2024-04-17 18:43:59,150 [INFO] CmdLine:134 - stm32ai exit with status: -1
+2024-04-17 18:43:59,151 [ERROR] CmdLine:137 - stm32ai return with an error
+2024-04-17 18:43:59,202 [ERROR] AIModelDetailledView:2731 - Analyze fail on the AI model
+2024-04-17 18:43:59,212 [INFO] AIModelDetailledView:2350 - Analysis status: error

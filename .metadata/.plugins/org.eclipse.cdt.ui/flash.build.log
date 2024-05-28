@@ -1,0 +1,10 @@
+01:18:34 **** Build of configuration Debug for project flash ****
+make -j4 all 
+arm-none-eabi-size  flash.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4712	     12	   1572	   6296	   1898	flash.elf
+Finished building: default.size.stdout
+ 
+
+01:18:34 Build Finished. 0 errors, 0 warnings. (took 599ms)
+

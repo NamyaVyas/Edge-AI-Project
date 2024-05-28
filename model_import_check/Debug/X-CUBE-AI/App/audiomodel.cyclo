@@ -1,0 +1,13 @@
+../X-CUBE-AI/App/audiomodel.c:1408:9:audiomodel_configure_activations	2
+../X-CUBE-AI/App/audiomodel.c:1493:9:audiomodel_configure_weights	2
+../X-CUBE-AI/App/audiomodel.c:1586:9:ai_audiomodel_get_info	4
+../X-CUBE-AI/App/audiomodel.c:1633:9:ai_audiomodel_get_report	4
+../X-CUBE-AI/App/audiomodel.c:1680:10:ai_audiomodel_get_error	1
+../X-CUBE-AI/App/audiomodel.c:1687:10:ai_audiomodel_create	1
+../X-CUBE-AI/App/audiomodel.c:1698:10:ai_audiomodel_create_and_init	8
+../X-CUBE-AI/App/audiomodel.c:1733:12:ai_audiomodel_inputs_get	2
+../X-CUBE-AI/App/audiomodel.c:1744:12:ai_audiomodel_outputs_get	2
+../X-CUBE-AI/App/audiomodel.c:1755:11:ai_audiomodel_destroy	1
+../X-CUBE-AI/App/audiomodel.c:1762:9:ai_audiomodel_init	2
+../X-CUBE-AI/App/audiomodel.c:1779:8:ai_audiomodel_run	1
+../X-CUBE-AI/App/audiomodel.c:1787:8:ai_audiomodel_forward	1

@@ -1,0 +1,142 @@
+2024-05-20 02:32:08,982 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-20 02:32:09,021 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-20 02:32:09,021 [INFO] Middleware:617 - instanceName : STMicroelectronics.X-CUBE-AI.9.0.0 bspName : COM Port check condition success for : !SEMDeviceJjApplicationJjApplicationTemplate
+2024-05-20 02:32:15,036 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 289832824 Bytes (810549248)
+2024-05-20 02:32:17,073 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 319192952 Bytes (810549248)
+2024-05-20 02:32:18,900 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 416188280 Bytes (810549248)
+2024-05-20 02:32:19,883 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-05-20 02:32:19,883 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-05-20 02:32:19,883 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: CRC
+2024-05-20 02:32:19,883 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: STMicroelectronics.X-CUBE-AI.9.0.0
+2024-05-20 02:32:19,883 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-05-20 02:32:19,883 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: USART
+2024-05-20 02:32:19,884 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-05-20 02:32:19,902 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.11.1.202404110753\\db\
+2024-05-20 02:32:20,130 [INFO] IP:3348 - RTE Config file name : RTE_Component
+2024-05-20 02:32:20,132 [INFO] IP:3366 - RTE template : RTE_Components.ftl
+2024-05-20 02:32:20,236 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\MXTmpFiles\license.tmp_save
+2024-05-20 02:32:20,865 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\MXTmpFiles\license.tmp
+2024-05-20 02:32:21,068 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\MXTmpFiles\gpio.tmp_save
+2024-05-20 02:32:21,433 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\MXTmpFiles\gpio.tmp
+2024-05-20 02:32:21,749 [INFO] Middleware:1439 - No code input for Bsp Dependency
+2024-05-20 02:32:21,750 [INFO] Middleware:1439 - No code input for Bsp Dependency
+2024-05-20 02:32:21,863 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Src\stm32f4xx_it.c_save
+2024-05-20 02:32:22,502 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Src\stm32f4xx_it.c
+2024-05-20 02:32:22,535 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Inc\stm32f4xx_it.h_save
+2024-05-20 02:32:22,688 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Inc\stm32f4xx_it.h
+2024-05-20 02:32:22,752 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Src\stm32f4xx_hal_msp.c_save
+2024-05-20 02:32:23,104 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Src\stm32f4xx_hal_msp.c
+2024-05-20 02:32:23,118 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\MXTmpFiles\system.tmp_save
+2024-05-20 02:32:23,241 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\MXTmpFiles\system.tmp
+2024-05-20 02:32:23,287 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-05-20 02:32:23,467 [INFO] CodeEngine:335 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Inc\stm32f4xx_hal_conf.h
+2024-05-20 02:32:23,601 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Inc\main.h_save
+2024-05-20 02:32:23,856 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Inc\main.h
+2024-05-20 02:32:23,919 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Src\main.c_save
+2024-05-20 02:32:24,305 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.4_Project\model_import_check\Core\Src\main.c
+2024-05-20 02:32:26,010 [INFO] AInterface:315 - ModelName:audiomodel; files:[C:\Users\Namya\Downloads\new_trained_STmodel.h5]; type:Keras; compression:None
+2024-05-20 02:32:26,013 [INFO] AInterface:523 - workspaceTempDir: C:/Users/Namya/AppData/Local/Temp/mxAI_workspace4117781838280011036464391565249974
+2024-05-20 02:32:26,014 [INFO] AInterface:1117 - Setting Env: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows
+2024-05-20 02:32:26,016 [INFO] AInterface:1174 - Custom PATH variable: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/bin;C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/mingw64/libexec/gcc/x86_64-w64-mingw32/7.3.0;
+2024-05-20 02:32:26,020 [INFO] CmdLine:102 - Command: C:/Users/Namya/STM32Cube/Repository/Packs/STMicroelectronics/X-CUBE-AI/9.0.0/Utilities/windows/stedgeai.exe generate --target stm32f4 --name audiomodel -m C:/Users/Namya/Downloads/new_trained_STmodel.h5 --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace4117781838280011036464391565249974 --output C:/Users/Namya/.stm32cubemx/audiomodel_output
+2024-05-20 02:32:26,020 [INFO] AIModelDetailledView:2350 - Analysis status: pending
+2024-05-20 02:33:17,641 [INFO] CmdLine:67 - STEdgeAI Core v9.0.0-19802
+2024-05-20 02:33:20,839 [INFO] CmdLine:67 - Creating c (debug) info json file C:\Users\Namya\AppData\Local\Temp\mxAI_workspace4117781838280011036464391565249974\audiomodel_c_info.json
+2024-05-20 02:33:20,929 [INFO] CmdLine:67 -  
+2024-05-20 02:33:20,930 [INFO] CmdLine:67 -  Exec/report summary (generate)
+2024-05-20 02:33:20,930 [INFO] CmdLine:67 -  ------------------------------------------------------------------------------------------------------------
+2024-05-20 02:33:20,930 [INFO] CmdLine:67 -  model file         :   C:\Users\Namya\Downloads\new_trained_STmodel.h5                                      
+2024-05-20 02:33:20,931 [INFO] CmdLine:67 -  type               :   keras                                                                                
+2024-05-20 02:33:20,931 [INFO] CmdLine:67 -  c_name             :   audiomodel                                                                           
+2024-05-20 02:33:20,931 [INFO] CmdLine:67 -  compression        :   none                                                                                 
+2024-05-20 02:33:20,931 [INFO] CmdLine:67 -  options            :   allocate-inputs, allocate-outputs                                                    
+2024-05-20 02:33:20,932 [INFO] CmdLine:67 -  optimization       :   balanced                                                                             
+2024-05-20 02:33:20,933 [INFO] CmdLine:67 -  target/series      :   stm32f4                                                                              
+2024-05-20 02:33:20,933 [INFO] CmdLine:67 -  workspace dir      :   C:\Users\Namya\AppData\Local\Temp\mxAI_workspace4117781838280011036464391565249974   
+2024-05-20 02:33:20,933 [INFO] CmdLine:67 -  output dir         :   C:\Users\Namya\.stm32cubemx\audiomodel_output                                        
+2024-05-20 02:33:20,934 [INFO] CmdLine:67 -  model_fmt          :   float                                                                                
+2024-05-20 02:33:20,934 [INFO] CmdLine:67 -  model_name         :   new_trained_STmodel                                                                  
+2024-05-20 02:33:20,934 [INFO] CmdLine:67 -  model_hash         :   0x3902ae48bc9aacd00ad09f19927e41b1                                                   
+2024-05-20 02:33:20,934 [INFO] CmdLine:67 -  params #           :   440,394 items (1.68 MiB)                                                             
+2024-05-20 02:33:20,934 [INFO] CmdLine:67 -  ------------------------------------------------------------------------------------------------------------
+2024-05-20 02:33:20,935 [INFO] CmdLine:67 -  input 1/1          :   'input_2', f32(1x64x50x1), 12.50 KBytes, activations                                 
+2024-05-20 02:33:20,935 [INFO] CmdLine:67 -  output 1/1         :   'new_head', f32(1x10), 40 Bytes, activations                                         
+2024-05-20 02:33:20,935 [INFO] CmdLine:67 -  macc               :   12,806,304                                                                           
+2024-05-20 02:33:20,935 [INFO] CmdLine:67 -  weights (ro)       :   1,753,384 B (1.67 MiB) (1 segment) / -8,192(-0.5%) vs float model                    
+2024-05-20 02:33:20,936 [INFO] CmdLine:67 -  activations (rw)   :   238,592 B (233.00 KiB) (1 segment) *                                                 
+2024-05-20 02:33:20,936 [INFO] CmdLine:67 -  ram (total)        :   238,592 B (233.00 KiB) = 238,592 + 0 + 0                                             
+2024-05-20 02:33:20,936 [INFO] CmdLine:67 -  ------------------------------------------------------------------------------------------------------------
+2024-05-20 02:33:20,936 [INFO] CmdLine:67 -  (*) 'input'/'output' buffers can be used from the activations buffer
+2024-05-20 02:33:21,095 [INFO] CmdLine:67 -  Generated files (7)
+2024-05-20 02:33:21,096 [INFO] CmdLine:67 -  ------------------------------------------------------------------------
+2024-05-20 02:33:21,097 [INFO] CmdLine:67 -  C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel_data_params.h
+2024-05-20 02:33:21,097 [INFO] CmdLine:67 -  C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel_data_params.c
+2024-05-20 02:33:21,097 [INFO] CmdLine:67 -  C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel_data.h
+2024-05-20 02:33:21,099 [INFO] CmdLine:67 -  C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel_data.c
+2024-05-20 02:33:21,099 [INFO] CmdLine:67 -  C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel_config.h
+2024-05-20 02:33:21,100 [INFO] CmdLine:67 -  C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel.h
+2024-05-20 02:33:21,100 [INFO] CmdLine:67 -  C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel.c
+2024-05-20 02:33:21,100 [INFO] CmdLine:67 - Creating txt report file C:\Users\Namya\.stm32cubemx\audiomodel_output\audiomodel_generate_report.txt
+2024-05-20 02:33:21,259 [INFO] CmdLine:67 - elapsed time (generate): 3.642s
+2024-05-20 02:33:21,976 [INFO] CmdLine:134 - stm32ai exit with status: 0
+2024-05-20 02:33:21,997 [INFO] AIModelDetailledView:2350 - Analysis status: done
+2024-05-20 02:33:22,935 [INFO] ProjectBuilder:3163 - Time for Copy HAL[1] : 326mS.
+2024-05-20 02:33:22,936 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,936 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,936 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,937 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,938 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,939 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,939 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,939 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,939 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,939 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,939 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,939 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,939 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,939 [ERROR] Middleware:2969 - Invalid RefComponent liste
+2024-05-20 02:33:22,949 [INFO] ProjectBuilder:4736 - Project Generator version: 4.3.0-B58
+2024-05-20 02:33:23,103 [INFO] ConfigFileManager:1503 - The Die is : DIE419
+2024-05-20 02:33:23,128 [INFO] ApiDbMcu:508 - Load IP Config File for FATFS
+2024-05-20 02:33:23,151 [INFO] ApiDbMcu:508 - Load IP Config File for FREERTOS
+2024-05-20 02:33:23,172 [INFO] ApiDbMcu:508 - Load IP Config File for LIBJPEG
+2024-05-20 02:33:23,194 [INFO] ApiDbMcu:508 - Load IP Config File for LWIP
+2024-05-20 02:33:23,222 [INFO] ApiDbMcu:508 - Load IP Config File for MBEDTLS
+2024-05-20 02:33:23,249 [INFO] ApiDbMcu:508 - Load IP Config File for USB_DEVICE
+2024-05-20 02:33:23,269 [INFO] ApiDbMcu:508 - Load IP Config File for USB_HOST
