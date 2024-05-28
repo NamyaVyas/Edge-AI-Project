@@ -1,0 +1,439 @@
+2024-02-25 17:00:52,793 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-02-25 17:01:02,364 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 447713776 Bytes (1003487232)
+2024-02-25 17:01:06,631 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 489656816 Bytes (1003487232)
+2024-02-25 17:01:10,112 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 574065136 Bytes (1003487232)
+2024-02-25 17:01:11,151 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-02-25 17:01:11,151 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-02-25 17:01:11,151 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-02-25 17:01:11,151 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: WWDG
+2024-02-25 17:01:11,152 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-02-25 17:01:11,154 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.10.0.202311202037\\db\
+2024-02-25 17:01:11,739 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\license.tmp_save
+2024-02-25 17:01:11,924 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\license.tmp
+2024-02-25 17:01:11,961 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\gpio.tmp_save
+2024-02-25 17:01:12,205 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\gpio.tmp
+2024-02-25 17:01:12,309 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\stm32f4xx_it.c_save
+2024-02-25 17:01:14,792 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\stm32f4xx_it.c
+2024-02-25 17:01:14,897 [ERROR] LocalSettings:60 - multiple points
+2024-02-25 17:01:14,897 [ERROR] LocalSettings:60 - multiple points
+2024-02-25 17:01:14,897 [ERROR] LocalSettings:60 - multiple points
+2024-02-25 17:01:15,085 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\stm32f4xx_it.h_save
+2024-02-25 17:01:15,779 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\stm32f4xx_it.h
+2024-02-25 17:01:15,848 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\stm32f4xx_hal_msp.c_save
+2024-02-25 17:01:16,547 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\stm32f4xx_hal_msp.c
+2024-02-25 17:01:16,572 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\system.tmp_save
+2024-02-25 17:01:16,705 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\system.tmp
+2024-02-25 17:01:16,756 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-02-25 17:01:17,005 [INFO] CodeEngine:335 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\stm32f4xx_hal_conf.h
+2024-02-25 17:01:17,322 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\main.h_save
+2024-02-25 17:01:17,756 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\main.h
+2024-02-25 17:01:17,811 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\main.c_save
+2024-02-25 17:01:18,443 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\main.c
+2024-02-25 17:01:19,274 [INFO] ProjectBuilder:3076 - Time for Copy HAL[1] : 336mS.
+2024-02-25 17:01:19,278 [INFO] ProjectBuilder:4485 - Project Generator version: 4.2.0-B44
+2024-02-25 17:01:19,586 [INFO] ConfigFileManager:1495 - The Die is : DIE419
+2024-02-25 17:01:26,289 [INFO] ProjectBuilder:4747 - Time for Generating toolchain IDE Files: 7011mS.
+2024-02-25 17:01:26,290 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 1mS.
+2024-02-25 17:01:26,293 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 0mS.
+2024-02-25 17:03:08,112 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-02-25 17:03:13,329 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-02-25 17:03:14,857 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 700405024 Bytes (1048576000)
+2024-02-25 17:03:17,381 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 728716576 Bytes (1048576000)
+2024-02-25 17:03:19,304 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 362495264 Bytes (1048576000)
+2024-02-25 17:03:19,808 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-02-25 17:03:19,808 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-02-25 17:03:19,808 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-02-25 17:03:19,808 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: WWDG
+2024-02-25 17:03:19,808 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-02-25 17:03:19,812 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.10.0.202311202037\\db\
+2024-02-25 17:03:20,158 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\license.tmp_save
+2024-02-25 17:03:21,761 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\license.tmp
+2024-02-25 17:03:22,252 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\gpio.tmp_save
+2024-02-25 17:03:22,539 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\gpio.tmp
+2024-02-25 17:03:22,600 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\stm32f4xx_it.c_save
+2024-02-25 17:03:22,744 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\stm32f4xx_it.c
+2024-02-25 17:03:22,755 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\stm32f4xx_it.h_save
+2024-02-25 17:03:22,839 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\stm32f4xx_it.h
+2024-02-25 17:03:22,924 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\stm32f4xx_hal_msp.c_save
+2024-02-25 17:03:23,086 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\stm32f4xx_hal_msp.c
+2024-02-25 17:03:23,090 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\system.tmp_save
+2024-02-25 17:03:23,182 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\MXTmpFiles\system.tmp
+2024-02-25 17:03:23,225 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-02-25 17:03:23,378 [INFO] CodeEngine:335 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\stm32f4xx_hal_conf.h
+2024-02-25 17:03:23,448 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\main.h_save
+2024-02-25 17:03:23,586 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Inc\main.h
+2024-02-25 17:03:23,612 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\main.c_save
+2024-02-25 17:03:23,795 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog\Core\Src\main.c
+2024-02-25 17:03:26,260 [INFO] ProjectBuilder:3076 - Time for Copy HAL[1] : 1147mS.
+2024-02-25 17:03:26,269 [INFO] ProjectBuilder:4485 - Project Generator version: 4.2.0-B44
+2024-02-25 17:03:26,616 [INFO] ConfigFileManager:1495 - The Die is : DIE419
+2024-02-25 17:03:29,897 [INFO] ProjectBuilder:4747 - Time for Generating toolchain IDE Files: 3627mS.
+2024-02-25 17:03:29,901 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 4mS.
+2024-02-25 17:03:29,903 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 0mS.
+2024-02-25 17:06:11,663 [INFO] MainUpdater:2873 - connection check result : 10
+2024-02-25 17:06:13,059 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2024-02-25 17:06:13,104 [INFO] MultiScanPanel:200 - Auto-refresh data requested => check proxy status ongoing
+2024-02-25 17:06:13,122 [INFO] FinderPluginLoader:95 - Searching for filters in installed packs
+2024-02-25 17:06:15,671 [INFO] LoadUrlFilesThread:185 - End of LoadServerUrlFiles without Thread
+2024-02-25 17:06:15,676 [INFO] DetailPanel:341 - Set advertising image to C:/Users/Namya/STM32Cube/Repository/\en.prom-stm32wl3-mcu-finder.jpg
+2024-02-25 17:07:28,369 [INFO] MainUpdater:2873 - connection check result : 10
+2024-02-25 17:07:28,369 [INFO] MainUpdater:2873 - connection check result : 10
+2024-02-25 17:07:28,620 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-02-25 17:07:28,623 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.100
+2024-02-25 17:07:28,680 [ERROR] ProjectManagerView:394 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$10.caretUpdate(ProjectChoiceTab.java:2493) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:412) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4491) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4513) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:842) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1313) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1212) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1193) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1789) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:226) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:780) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:739) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:698) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1729) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:933) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3426) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1813) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:533) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:244) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:391) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:900) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:776) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:290) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:247) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1184) ~[com.st.stm32cube.common.mx_6.10.0.202311202037/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1065) ~[com.st.stm32cube.common.mx_6.10.0.202311202037/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.10.0.202311202037/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.10.0.202311202037/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.10.0.202311202037/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2024-02-25 17:07:28,708 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2024-02-25 17:07:28,708 [INFO] ThirdParty:873 - entering critical section [close project]
+2024-02-25 17:07:28,710 [INFO] ThirdParty:883 - exiting critical section [close project]
+2024-02-25 17:07:28,723 [INFO] PinOutPanel:1499 - setPackage(No Configuration,No Configuration)
+2024-02-25 17:07:28,763 [WARN] IpParametersView:151 - Warning: This peripheral hasn't parameters
+2024-02-25 17:07:28,782 [WARN] MainPanel:272 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2024-02-25 17:07:28,801 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 840437328 Bytes (1073741824)
+2024-02-25 17:07:28,803 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-02-25 17:07:28,803 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.100
+2024-02-25 17:07:28,805 [INFO] OpenFileManager:312 - Change cursor
+2024-02-25 17:07:28,944 [INFO] RulesReader:64 - Compatibility file has been processed (297 Rules)
+2024-02-25 17:07:28,979 [INFO] Mcu:2016 - Initializing MCU STM32F429ZITx STM32F429ZITx STM32F429ZIT6
+2024-02-25 17:07:34,745 [INFO] Context:659 - Trying to add GPIOservice into a context  which must be forbidden
+2024-02-25 17:07:35,315 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) Unable to find key (Mcu.ThirdPartyNb) in loaded IOC file
+2024-02-25 17:07:35,315 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) Unable to find key (Mcu.PinsNb) in loaded IOC file
+2024-02-25 17:07:35,315 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) Unable to find key (Mcu.IPNb) in loaded IOC file
+2024-02-25 17:07:35,366 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2024-02-25 17:07:35,367 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2024-02-25 17:07:35,367 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2024-02-25 17:07:35,367 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2024-02-25 17:07:35,367 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,390 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,392 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-02-25 17:07:35,563 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-02-25 17:07:35,960 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-02-25 17:07:36,495 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 762432200 Bytes (1073741824)
+2024-02-25 17:07:36,529 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-02-25 17:07:36,529 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.100
+2024-02-25 17:07:36,534 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2024-02-25 17:07:36,534 [INFO] ThirdParty:835 - entering critical section [change project]
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.6.6
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.23.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.8.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 4.3.2
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.3.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.5.1
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2024-02-25 17:07:36,535 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.3.1
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.1.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.1
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 8.1.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2024-02-25 17:07:36,536 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2024-02-25 17:07:36,537 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.0
+2024-02-25 17:07:36,537 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.2.0
+2024-02-25 17:07:36,537 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2024-02-25 17:07:36,537 [INFO] ThirdParty:841 - exiting critical section [change project]
+2024-02-25 17:07:36,856 [INFO] PinOutPanel:1499 - setPackage(No Configuration,No Configuration)
+2024-02-25 17:07:36,865 [INFO] PinOutPanel:1499 - setPackage(STM32F429ZITx,LQFP144)
+2024-02-25 17:07:37,722 [INFO] UtilMem:75 - Before build in PCC Used Memory: 413954992 Bytes (1073741824)
+2024-02-25 17:07:38,195 [INFO] UtilMem:75 - After build in PCC Used Memory: 459043760 Bytes (1073741824)
+2024-02-25 17:07:38,278 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,279 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,279 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,279 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,279 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,280 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,280 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,281 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,281 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,281 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,281 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,281 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,281 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,282 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,283 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,284 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,284 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,285 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,285 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,286 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,287 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,287 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,288 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,288 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,289 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,289 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,289 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,290 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,292 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,292 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,293 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,294 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,294 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,295 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,296 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,296 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,297 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,298 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,299 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,300 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,303 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,303 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,304 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,305 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,305 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,306 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,306 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,307 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,308 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,308 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,309 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,310 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,310 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,312 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,313 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,314 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,316 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,317 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,318 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,320 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,320 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,322 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,325 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,326 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,326 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,327 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-02-25 17:07:38,353 [INFO] ApiDbMcu:508 - Load IP Config File for PDM2PCM
+2024-02-25 17:07:38,389 [INFO] CADModel:165 - CPN selected for project levelSTM32F429ZIT6
+2024-02-25 17:07:38,389 [INFO] CADModel:114 - Register for checkConnection events
+2024-02-25 17:07:38,446 [INFO] OpenFileManager:343 - Restore cursor
+2024-02-25 17:07:38,970 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 573338544 Bytes (1073741824)
+2024-02-25 17:07:39,088 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 599552944 Bytes (1073741824)
+2024-02-25 17:07:39,379 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-02-25 17:07:39,380 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-02-25 17:07:39,382 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.10.0.202311202037\\db\
+2024-02-25 17:07:39,596 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\license.tmp_save
+2024-02-25 17:07:39,941 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\license.tmp
+2024-02-25 17:07:39,959 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_it.c_save
+2024-02-25 17:07:40,124 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_it.c
+2024-02-25 17:07:40,128 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_it.h_save
+2024-02-25 17:07:40,208 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_it.h
+2024-02-25 17:07:40,283 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_hal_msp.c_save
+2024-02-25 17:07:40,445 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_hal_msp.c
+2024-02-25 17:07:40,468 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\system.tmp_save
+2024-02-25 17:07:40,542 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\system.tmp
+2024-02-25 17:07:40,555 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-02-25 17:07:40,729 [INFO] CodeEngine:335 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_hal_conf.h
+2024-02-25 17:07:40,805 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\main.h_save
+2024-02-25 17:07:40,982 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\main.h
+2024-02-25 17:07:41,004 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\main.c_save
+2024-02-25 17:07:41,172 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\main.c
+2024-02-25 17:07:43,027 [INFO] ProjectBuilder:3076 - Time for Copy HAL[1] : 659mS.
+2024-02-25 17:07:43,036 [INFO] ProjectBuilder:4485 - Project Generator version: 4.2.0-B44
+2024-02-25 17:07:43,372 [INFO] ConfigFileManager:1495 - The Die is : DIE419
+2024-02-25 17:07:43,451 [INFO] ApiDbMcu:508 - Load IP Config File for FATFS
+2024-02-25 17:07:43,534 [INFO] ApiDbMcu:508 - Load IP Config File for FREERTOS
+2024-02-25 17:07:43,557 [INFO] ApiDbMcu:508 - Load IP Config File for LIBJPEG
+2024-02-25 17:07:43,616 [INFO] ApiDbMcu:508 - Load IP Config File for LWIP
+2024-02-25 17:07:43,640 [INFO] ApiDbMcu:508 - Load IP Config File for MBEDTLS
+2024-02-25 17:07:43,701 [INFO] ApiDbMcu:508 - Load IP Config File for USB_DEVICE
+2024-02-25 17:07:43,718 [INFO] ApiDbMcu:508 - Load IP Config File for USB_HOST
+2024-02-25 17:07:49,109 [INFO] ProjectBuilder:4747 - Time for Generating toolchain IDE Files: 6072mS.
+2024-02-25 17:07:49,110 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 0mS.
+2024-02-25 17:07:49,112 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 0mS.
+2024-02-25 17:07:50,178 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2024-02-25 17:07:50,184 [INFO] ApiDb:448 - Save user favorites file C:\Users\Namya/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2024-02-25 17:07:50,185 [INFO] ApiDb:452 - User favorites MCUs=[]
+2024-02-25 17:16:25,273 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-02-25 17:18:11,629 [INFO] ParamManager:896 - [Generic UI] PropertyChangeEvent: TAB_STATUS_CHANGED , "dont care", "never mind"
+2024-02-25 17:18:11,668 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-02-25 17:18:44,092 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-02-25 17:18:47,448 [INFO] ParamManager:896 - [Generic UI] PropertyChangeEvent: TAB_STATUS_CHANGED , "dont care", "never mind"
+2024-02-25 17:18:47,472 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-02-25 17:28:22,034 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 322675304 Bytes (1073741824)
+2024-02-25 17:28:23,695 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 366193256 Bytes (1073741824)
+2024-02-25 17:28:25,771 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 495690344 Bytes (1073741824)
+2024-02-25 17:28:26,175 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-02-25 17:28:26,175 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-02-25 17:28:26,175 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-02-25 17:28:26,175 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: WWDG
+2024-02-25 17:28:26,175 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-02-25 17:28:26,178 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.10.0.202311202037\\db\
+2024-02-25 17:28:26,428 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\license.tmp_save
+2024-02-25 17:28:26,646 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\license.tmp
+2024-02-25 17:28:26,691 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\gpio.tmp_save
+2024-02-25 17:28:26,820 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\gpio.tmp
+2024-02-25 17:28:26,903 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_it.c_save
+2024-02-25 17:28:27,062 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_it.c
+2024-02-25 17:28:27,068 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_it.h_save
+2024-02-25 17:28:27,133 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_it.h
+2024-02-25 17:28:27,169 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_hal_msp.c_save
+2024-02-25 17:28:27,269 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_hal_msp.c
+2024-02-25 17:28:27,276 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\system.tmp_save
+2024-02-25 17:28:27,333 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\system.tmp
+2024-02-25 17:28:27,378 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-02-25 17:28:27,514 [INFO] CodeEngine:335 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_hal_conf.h
+2024-02-25 17:28:27,594 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\main.h_save
+2024-02-25 17:28:27,695 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\main.h
+2024-02-25 17:28:27,716 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\main.c_save
+2024-02-25 17:28:27,827 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\main.c
+2024-02-25 17:28:28,567 [INFO] ProjectBuilder:3076 - Time for Copy HAL[1] : 364mS.
+2024-02-25 17:28:28,570 [INFO] ProjectBuilder:4485 - Project Generator version: 4.2.0-B44
+2024-02-25 17:28:29,742 [INFO] ConfigFileManager:1495 - The Die is : DIE419
+2024-02-25 17:28:32,870 [INFO] ProjectBuilder:4747 - Time for Generating toolchain IDE Files: 4300mS.
+2024-02-25 17:28:32,871 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 0mS.
+2024-02-25 17:28:32,874 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 0mS.
+2024-02-25 17:37:17,184 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-02-25 17:37:19,718 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 486182024 Bytes (1073741824)
+2024-02-25 17:37:21,613 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 515019912 Bytes (1073741824)
+2024-02-25 17:37:23,650 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 601525384 Bytes (1073741824)
+2024-02-25 17:37:24,306 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-02-25 17:37:24,307 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-02-25 17:37:24,307 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-02-25 17:37:24,307 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: WWDG
+2024-02-25 17:37:24,308 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-02-25 17:37:24,314 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.14.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.10.0.202311202037\\db\
+2024-02-25 17:37:24,742 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\license.tmp_save
+2024-02-25 17:37:25,277 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\license.tmp
+2024-02-25 17:37:25,331 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\gpio.tmp_save
+2024-02-25 17:37:25,551 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\gpio.tmp
+2024-02-25 17:37:25,668 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_it.c_save
+2024-02-25 17:37:25,859 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_it.c
+2024-02-25 17:37:25,867 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_it.h_save
+2024-02-25 17:37:25,982 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_it.h
+2024-02-25 17:37:26,054 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_hal_msp.c_save
+2024-02-25 17:37:26,601 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\stm32f4xx_hal_msp.c
+2024-02-25 17:37:26,607 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\system.tmp_save
+2024-02-25 17:37:26,763 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\MXTmpFiles\system.tmp
+2024-02-25 17:37:26,977 [INFO] CodeEngine:311 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-02-25 17:37:27,262 [INFO] CodeEngine:335 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\stm32f4xx_hal_conf.h
+2024-02-25 17:37:27,350 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\main.h_save
+2024-02-25 17:37:27,501 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Inc\main.h
+2024-02-25 17:37:27,531 [INFO] CodeEngine:255 - oldGeneratedFile, C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\main.c_save
+2024-02-25 17:37:28,413 [INFO] CodeEngine:279 - Generated code: C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Watchdog2\Core\Src\main.c
+2024-02-25 17:37:31,213 [INFO] ProjectBuilder:3076 - Time for Copy HAL[1] : 1605mS.
+2024-02-25 17:37:31,229 [INFO] ProjectBuilder:4485 - Project Generator version: 4.2.0-B44
+2024-02-25 17:37:31,683 [INFO] ConfigFileManager:1495 - The Die is : DIE419
+2024-02-25 17:37:36,837 [INFO] ProjectBuilder:4747 - Time for Generating toolchain IDE Files: 5610mS.
+2024-02-25 17:37:36,845 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 6mS.
+2024-02-25 17:37:36,850 [INFO] ProjectBuilder:2947 - Time for Copy CMSIS : 1mS.

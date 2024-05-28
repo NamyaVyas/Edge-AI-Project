@@ -1,0 +1,17 @@
+11:43:33 **** Incremental Build of configuration Debug for project Internal_RTC ****
+make -j4 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Internal_RTC.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Namya\STM32CubeIDE\workspace_1.14.1\Internal_RTC\STM32F429ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Internal_RTC.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Internal_RTC.elf
+ 
+arm-none-eabi-size  Internal_RTC.elf 
+arm-none-eabi-objdump -h -S Internal_RTC.elf  > "Internal_RTC.list"
+   text	   data	    bss	    dec	    hex	filename
+   9568	     20	   1604	  11192	   2bb8	Internal_RTC.elf
+Finished building: default.size.stdout
+ 
+Finished building: Internal_RTC.list
+ 
+
+11:43:36 Build Finished. 0 errors, 0 warnings. (took 3s.317ms)
+
