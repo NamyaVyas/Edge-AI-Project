@@ -1,0 +1,10 @@
+16:08:58 **** Build of configuration Debug for project I2C_BME_Module ****
+make -j4 all 
+arm-none-eabi-size  I2C_BME_Module.elf 
+   text	   data	    bss	    dec	    hex	filename
+  19536	    100	   2076	  21712	   54d0	I2C_BME_Module.elf
+Finished building: default.size.stdout
+ 
+
+16:08:59 Build Finished. 0 errors, 0 warnings. (took 659ms)
+
