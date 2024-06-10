@@ -1,0 +1,557 @@
+/* USER CODE BEGIN Header */
+/**
+  ******************************************************************************
+  * @file           : main.c
+  * @brief          : Main program body
+  ******************************************************************************
+  * @attention
+  *
+  * Copyright (c) 2024 STMicroelectronics.
+  * All rights reserved.
+  *
+  * This software is licensed under terms that can be found in the LICENSE file
+  * in the root directory of this software component.
+  * If no LICENSE file comes with this software, it is provided AS-IS.
+  *
+  ******************************************************************************
+  */
+/* USER CODE END Header */
+/* Includes ------------------------------------------------------------------*/
+#include "main.h"
+
+/* Private includes ----------------------------------------------------------*/
+/* USER CODE BEGIN Includes */
+#include <stdio.h>
+#include "ai_datatypes_defines.h"
+#include "ai_platform.h"
+#include "model.h"
+#include "model_data.h"
+/* USER CODE END Includes */
+
+/* Private typedef -----------------------------------------------------------*/
+/* USER CODE BEGIN PTD */
+#define INPUT_WIDTH 32
+#define INPUT_HEIGHT 32
+#define OUTPUT_SIZE 6
+#define ACTIVATIONS_SIZE 85248
+/* USER CODE END PTD */
+
+/* Private define ------------------------------------------------------------*/
+/* USER CODE BEGIN PD */
+ai_u8 activations[ACTIVATIONS_SIZE] = {0};
+
+float in_data[32][32] = {{-21.872395 -18.994629 -22.910156 -26.758728 -19.545048 -28.014168
+		  -21.289906 -16.34893  -31.163544 -27.603529 -24.402348 -32.00083
+		  -24.072308 -24.088501 -28.73563  -21.20363  -19.99326  -27.580236
+		  -20.184185 -26.423561 -25.294434 -29.867132 -26.618065 -19.240507
+		  -19.43322  -25.321152 -28.806473 -19.832687 -16.194916 -28.262836
+		  -23.079472 -20.485779},
+		 {-30.563686 -44.064133 -26.166683 -26.156334 -35.02655  -50.477974
+		  -49.92102  -57.20472  -50.544357 -34.255817 -46.041496 -44.481033
+		  -41.93741  -40.93496  -42.506058 -37.76837  -42.06886  -40.26877
+		  -29.369972 -51.70778  -54.12098  -39.287125 -47.219322 -49.805267
+		  -37.7097   -50.360527 -50.01165  -41.25863  -47.411873 -42.43551
+		  -33.117626 -42.15571 },
+		 {-35.339386 -46.64653  -39.225403 -35.1587   -34.188858 -53.292046
+		  -59.633575 -60.467026 -51.558197 -48.64074  -49.24003  -50.71309
+		  -49.793    -43.317352 -47.70514  -43.562653 -41.21588  -41.606136
+		  -29.613522 -60.338303 -72.64111  -51.498337 -60.77961  -54.16217
+		  -43.886307 -59.569267 -60.434273 -56.784073 -53.0468   -48.852795
+		  -41.986984 -49.76541 },
+		 {-37.51413  -53.285095 -45.465096 -37.632103 -39.35682  -56.87214
+		  -73.002884 -64.572    -61.17327  -52.56697  -50.343163 -49.268806
+		  -54.052406 -48.14084  -52.467934 -46.83377  -50.69487  -51.568993
+		  -29.553774 -65.84221  -77.51753  -56.60498  -65.47204  -61.25894
+		  -40.378883 -61.925606 -59.716324 -59.034653 -54.71644  -53.717056
+		  -46.04116  -56.426376},
+		 {-39.26439  -62.180977 -55.322548 -53.816254 -44.934082 -59.989006
+		  -73.50769  -77.32915  -64.65189  -60.3377   -54.970985 -54.893227
+		  -56.204544 -50.519165 -52.99946  -49.419296 -53.924034 -52.370613
+		  -30.392902 -73.59328  -78.545395 -62.48118  -74.5722   -61.852097
+		  -44.37422  -65.25488  -69.686295 -61.024063 -64.34796  -57.767082
+		  -61.909042 -57.264   },
+		 {-41.120564 -68.57792  -61.967888 -57.305824 -62.48783  -69.29301
+		  -70.11964  -77.63637  -66.933846 -66.74423  -63.8276   -56.310738
+		  -60.3127   -53.418785 -57.11261  -51.501686 -51.613388 -54.429146
+		  -34.339226 -74.68994  -77.97502  -66.22862  -74.82783  -70.03958
+		  -50.436127 -70.38031  -74.273796 -71.19425  -75.35373  -64.94699
+		  -69.55458  -61.533066},
+		 {-42.483276 -69.70743  -61.35414  -58.363747 -61.152122 -71.89591
+		  -73.6983   -76.55451  -70.03406  -69.048805 -64.78853  -61.792717
+		  -63.148384 -57.267563 -55.572952 -53.054924 -47.164177 -60.298134
+		  -40.61975  -78.524895 -78.289085 -68.979095 -77.54019  -73.11019
+		  -57.706947 -71.484795 -75.16859  -76.58362  -69.10294  -63.100334
+		  -68.68344  -64.606804},
+		 {-43.640915 -71.01305  -67.3119   -66.095245 -69.24461  -75.7054
+		  -76.60321  -77.445755 -77.08175  -77.70977  -66.639046 -65.94147
+		  -61.953926 -62.675995 -60.031265 -61.967644 -51.507385 -62.312363
+		  -41.348663 -77.04276  -79.10929  -71.2215   -75.13638  -74.069115
+		  -61.999268 -71.06403  -74.42082  -80.       -67.75317  -64.55393
+		  -66.55018  -70.23784 },
+		 {-44.510048 -73.60691  -70.25834  -63.37641  -72.6203   -78.50227
+		  -75.467    -80.       -72.8251   -74.35311  -70.781364 -69.08678
+		  -66.59093  -58.682465 -67.33031  -59.332222 -51.686996 -63.798874
+		  -40.14636  -77.64299  -77.83719  -75.00111  -75.88189  -73.258766
+		  -61.515434 -75.19952  -75.7876   -76.31537  -70.982635 -69.488335
+		  -71.985344 -74.70637 },
+		 {-45.617367 -77.972145 -69.642876 -65.09547  -76.75691  -73.9149
+		  -80.       -78.470634 -78.34689  -73.448814 -72.22434  -70.999306
+		  -67.04483  -64.91321  -64.716385 -57.862328 -51.488686 -69.37993
+		  -38.72609  -75.85167  -78.58815  -76.500854 -78.49275  -68.47783
+		  -55.617958 -75.33824  -77.15033  -76.50769  -74.92921  -72.24057
+		  -76.23543  -73.09636 },
+		 {-46.270607 -75.247826 -71.82541  -68.46051  -79.92573  -79.633224
+		  -78.34803  -80.       -79.66686  -80.       -71.30003  -70.441246
+		  -71.745575 -70.19839  -68.184204 -62.657524 -53.359802 -70.62853
+		  -38.829567 -76.48646  -79.45416  -79.444145 -74.25412  -73.18317
+		  -53.690323 -74.142815 -80.       -78.79608  -75.39038  -74.72664
+		  -73.188515 -73.67057 },
+		 {-47.22564  -72.44967  -76.708    -75.089035 -80.       -77.17602
+		  -80.       -79.88713  -77.997665 -77.00007  -74.53987  -71.1445
+		  -72.67765  -71.29824  -66.8988   -68.98221  -60.639877 -75.04041
+		  -40.53635  -77.644806 -79.1001   -74.65286  -74.30698  -72.35621
+		  -64.678566 -77.86135  -78.97659  -75.03069  -77.72969  -77.21921
+		  -74.62769  -74.43682 },
+		 {-47.882885 -74.9043   -78.56491  -73.14744  -80.       -75.05793
+		  -78.7472   -79.661835 -78.18186  -75.10283  -75.72024  -77.809586
+		  -76.08586  -74.00749  -69.984085 -68.99615  -65.29133  -78.462906
+		  -41.966957 -77.01251  -80.       -78.85321  -76.06145  -73.83208
+		  -59.97605  -75.723366 -75.624115 -76.32266  -79.862335 -78.27181
+		  -75.93079  -80.      },
+		 {-48.864723 -76.355576 -75.75932  -75.124825 -80.       -78.96997
+		  -80.       -77.954216 -80.       -78.426544 -74.83784  -80.
+		  -78.8903   -71.520226 -73.320724 -74.119865 -68.36376  -70.861946
+		  -41.21585  -80.       -78.971466 -77.85512  -75.34918  -73.540504
+		  -61.430016 -75.64689  -77.011734 -73.762985 -77.881454 -78.55445
+		  -77.74696  -77.008484},
+		 {-49.7286   -75.202774 -74.841415 -77.8188   -78.70102  -79.68647
+		  -80.       -78.87619  -80.       -79.79088  -75.54943  -79.82796
+		  -75.14577  -71.02036  -72.426414 -73.25985  -69.39808  -73.96247
+		  -40.06333  -80.       -80.       -77.282646 -74.826065 -73.5949
+		  -58.72235  -72.26361  -75.291824 -75.50694  -78.43939  -75.44497
+		  -78.655014 -78.24219 },
+		 {-50.70237  -75.361786 -76.25874  -77.24831  -80.       -80.
+		  -80.       -76.50904  -80.       -80.       -78.611206 -75.29987
+		  -79.353584 -75.11994  -75.058266 -74.41469  -73.27546  -76.255295
+		  -42.112297 -78.534676 -78.96068  -79.14319  -78.54018  -75.5664
+		  -61.53868  -76.49083  -78.88762  -79.34662  -77.65115  -80.
+		  -79.32127  -78.611145},
+		 {-51.434105 -78.2039   -79.621506 -79.60871  -80.       -80.
+		  -80.       -78.97679  -79.36257  -80.       -80.       -80.
+		  -80.       -79.3      -80.       -80.       -75.95124  -80.
+		  -50.153885 -78.59856  -80.       -80.       -77.46513  -78.72718
+		  -67.72972  -80.       -80.       -80.       -80.       -80.
+		  -78.28659  -80.      },
+		 {-52.297325 -80.       -80.       -79.90696  -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -78.382065 -80.
+		  -59.77063  -78.245476 -80.       -79.10052  -78.30042  -79.94096
+		  -74.60565  -80.       -80.       -80.       -80.       -80.
+		  -76.68276  -80.      },
+		 {-53.118248 -80.       -78.459915 -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -79.929276
+		  -79.91942  -80.       -79.90107  -80.       -80.       -80.
+		  -66.201195 -78.927155 -80.       -80.       -79.906425 -80.
+		  -74.72599  -80.       -80.       -80.       -80.       -80.
+		  -77.37604  -80.      },
+		 {-53.863327 -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -66.9559   -80.       -80.       -80.       -80.       -80.
+		  -75.184135 -78.295784 -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-54.826927 -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -68.65431  -80.       -80.       -80.       -80.       -80.
+		  -78.45745  -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-55.69519  -79.567986 -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -79.90549  -80.       -80.       -80.
+		  -72.00447  -80.       -80.       -80.       -80.       -80.
+		  -76.473434 -78.874596 -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-56.569496 -79.42786  -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -76.12878  -80.       -80.       -80.       -80.       -80.
+		  -79.34889  -79.79578  -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-57.42285  -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-58.26626  -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-59.289825 -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-60.400055 -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-61.512398 -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-62.86122  -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-64.09403  -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-65.69748  -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      },
+		 {-67.521385 -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.       -80.       -80.       -80.       -80.
+		  -80.       -80.      }
+};
+/* USER CODE END PD */
+
+/* Private macro -------------------------------------------------------------*/
+/* USER CODE BEGIN PM */
+
+/* USER CODE END PM */
+
+/* Private variables ---------------------------------------------------------*/
+CRC_HandleTypeDef hcrc;
+
+UART_HandleTypeDef huart3;
+
+/* USER CODE BEGIN PV */
+
+/* USER CODE END PV */
+
+/* Private function prototypes -----------------------------------------------*/
+void SystemClock_Config(void);
+static void MX_GPIO_Init(void);
+static void MX_CRC_Init(void);
+static void MX_USART3_UART_Init(void);
+/* USER CODE BEGIN PFP */
+
+/* USER CODE END PFP */
+
+/* Private user code ---------------------------------------------------------*/
+/* USER CODE BEGIN 0 */
+
+/* USER CODE END 0 */
+
+/**
+  * @brief  The application entry point.
+  * @retval int
+  */
+int main(void)
+{
+
+  /* USER CODE BEGIN 1 */
+	char buf[100];
+	int buf_len =0;
+	ai_error ai_err;
+
+	ai_handle model = AI_HANDLE_NULL;
+
+	AI_ALIGNED(4) ai_i8 in_data[AI_MODEL_IN_1_SIZE_BYTES];
+	AI_ALIGNED(4) ai_i8 out_data[AI_MODEL_OUT_1_SIZE_BYTES];
+
+	ai_buffer ai_input[AI_MODEL_IN_NUM] = AI_MODEL_IN;
+	ai_buffer ai_output[AI_MODEL_OUT_NUM] = AI_MODEL_OUT;
+
+	ai_input[0].data = AI_HANDLE_PTR(in_data);
+	ai_output[0].data = AI_HANDLE_PTR(out_data);
+
+	/* Set pointers to the actual data buffers */
+	ai_input[0].data = AI_HANDLE_PTR(in_data);
+	ai_input[0].shape.data = (ai_shape_dimension[]){1, INPUT_HEIGHT, INPUT_WIDTH, 1};
+	ai_input[0].shape.size = 4;
+
+	ai_output[0].data = AI_HANDLE_PTR(out_data);
+	ai_output[0].shape.data = (ai_shape_dimension[]){1, OUTPUT_SIZE};
+	ai_output[0].shape.size = 2;
+
+  /* USER CODE END 1 */
+
+  /* MCU Configuration--------------------------------------------------------*/
+
+  /* Reset of all peripherals, Initializes the Flash interface and the Systick. */
+  HAL_Init();
+
+  /* USER CODE BEGIN Init */
+  ai_network_params ai_params = {
+       AI_MODEL_DATA_WEIGHTS(g_model_weights_table[1]),
+       AI_MODEL_DATA_ACTIVATIONS(activations)
+     };
+  /* USER CODE END Init */
+
+  /* Configure the system clock */
+  SystemClock_Config();
+
+  /* USER CODE BEGIN SysInit */
+
+  /* USER CODE END SysInit */
+
+  /* Initialize all configured peripherals */
+  MX_GPIO_Init();
+  MX_CRC_Init();
+  MX_USART3_UART_Init();
+  /* USER CODE BEGIN 2 */
+  buf_len = sprintf(buf, "STM32 X-Cube-AI test\r\nBronchiectasis = 0, Bronchialitis = 1, COPD = 2, Healthy = 3, Pneumonia = 4, URTI = 5\r\n");
+  HAL_UART_Transmit(&huart3, (uint8_t *)buf, buf_len, 100);
+
+   // Create instance of neural network
+   ai_err = ai_model_create(&model, AI_MODEL_DATA_CONFIG);
+   if (ai_err.type != AI_ERROR_NONE)
+   {
+     buf_len = sprintf(buf, "Error: could not create NN instance\r\n");
+     HAL_UART_Transmit(&huart3, (uint8_t *)buf, buf_len, 100);
+     while(1);
+   }
+
+   // Initialize neural network
+   if (!ai_model_init(model, &ai_params))
+   {
+     buf_len = sprintf(buf, "Error: could not initialize NN\r\n");
+     HAL_UART_Transmit(&huart3, (uint8_t *)buf, buf_len, 100);
+     while(1);
+   }
+  /* USER CODE END 2 */
+
+  /* Infinite loop */
+  /* USER CODE BEGIN WHILE */
+  while (1)
+  {
+	  buf_len = sprintf(buf, "STM32 X-Cube-AI test\r\nBronchiectasis = 0, Bronchialitis = 1, COPD = 2, Healthy = 3, Pneumonia = 4, URTI = 5\r\n");
+	   HAL_UART_Transmit(&huart3, (uint8_t *)buf, buf_len, 100);
+	  // Perform inference
+	   ai_i32 nbatch = ai_model_run(model, ai_input, ai_output);
+		if (nbatch == 1) {
+		  buf_len = sprintf(buf, "Error: could not run inference\r\n");
+		  HAL_UART_Transmit(&huart3, (uint8_t *)buf, buf_len, 100);
+		}
+	float y_val;
+	uint32_t label;
+	uint32_t k;
+	// Find the max prediction score value from out_data and returning its index as label. (5 is for URTI).
+
+	float max_val = ((float *)out_data)[0];
+	for (uint32_t i = 1; i < AI_MODEL_OUT_1_SIZE; i++) {
+	  float current_val = ((float *)out_data)[i];
+	  if (current_val > max_val) {
+		  max_val = current_val;
+		  k = i;
+	  }
+	}
+	y_val = max_val;
+	label = k;
+	buf_len = sprintf(buf,"Score: %f | Label: %d \r\n",y_val,label);
+	HAL_UART_Transmit(&huart3, (uint8_t *)buf, buf_len, 100);
+
+    /* USER CODE END WHILE */
+
+    /* USER CODE BEGIN 3 */
+	HAL_Delay(5000);
+  }
+  /* USER CODE END 3 */
+}
+
+/**
+  * @brief System Clock Configuration
+  * @retval None
+  */
+void SystemClock_Config(void)
+{
+  RCC_OscInitTypeDef RCC_OscInitStruct = {0};
+  RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
+
+  /** Configure the main internal regulator output voltage
+  */
+  __HAL_RCC_PWR_CLK_ENABLE();
+  __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
+
+  /** Initializes the RCC Oscillators according to the specified parameters
+  * in the RCC_OscInitTypeDef structure.
+  */
+  RCC_OscInitStruct.OscillatorType = RCC_OSCILLATORTYPE_HSI;
+  RCC_OscInitStruct.HSIState = RCC_HSI_ON;
+  RCC_OscInitStruct.HSICalibrationValue = RCC_HSICALIBRATION_DEFAULT;
+  RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
+  RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSI;
+  RCC_OscInitStruct.PLL.PLLM = 8;
+  RCC_OscInitStruct.PLL.PLLN = 180;
+  RCC_OscInitStruct.PLL.PLLP = RCC_PLLP_DIV2;
+  RCC_OscInitStruct.PLL.PLLQ = 4;
+  if (HAL_RCC_OscConfig(&RCC_OscInitStruct) != HAL_OK)
+  {
+    Error_Handler();
+  }
+
+  /** Activate the Over-Drive mode
+  */
+  if (HAL_PWREx_EnableOverDrive() != HAL_OK)
+  {
+    Error_Handler();
+  }
+
+  /** Initializes the CPU, AHB and APB buses clocks
+  */
+  RCC_ClkInitStruct.ClockType = RCC_CLOCKTYPE_HCLK|RCC_CLOCKTYPE_SYSCLK
+                              |RCC_CLOCKTYPE_PCLK1|RCC_CLOCKTYPE_PCLK2;
+  RCC_ClkInitStruct.SYSCLKSource = RCC_SYSCLKSOURCE_PLLCLK;
+  RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
+  RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV4;
+  RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV2;
+
+  if (HAL_RCC_ClockConfig(&RCC_ClkInitStruct, FLASH_LATENCY_5) != HAL_OK)
+  {
+    Error_Handler();
+  }
+}
+
+/**
+  * @brief CRC Initialization Function
+  * @param None
+  * @retval None
+  */
+static void MX_CRC_Init(void)
+{
+
+  /* USER CODE BEGIN CRC_Init 0 */
+
+  /* USER CODE END CRC_Init 0 */
+
+  /* USER CODE BEGIN CRC_Init 1 */
+
+  /* USER CODE END CRC_Init 1 */
+  hcrc.Instance = CRC;
+  if (HAL_CRC_Init(&hcrc) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  /* USER CODE BEGIN CRC_Init 2 */
+
+  /* USER CODE END CRC_Init 2 */
+
+}
+
+/**
+  * @brief USART3 Initialization Function
+  * @param None
+  * @retval None
+  */
+static void MX_USART3_UART_Init(void)
+{
+
+  /* USER CODE BEGIN USART3_Init 0 */
+
+  /* USER CODE END USART3_Init 0 */
+
+  /* USER CODE BEGIN USART3_Init 1 */
+
+  /* USER CODE END USART3_Init 1 */
+  huart3.Instance = USART3;
+  huart3.Init.BaudRate = 115200;
+  huart3.Init.WordLength = UART_WORDLENGTH_8B;
+  huart3.Init.StopBits = UART_STOPBITS_1;
+  huart3.Init.Parity = UART_PARITY_NONE;
+  huart3.Init.Mode = UART_MODE_TX_RX;
+  huart3.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+  huart3.Init.OverSampling = UART_OVERSAMPLING_16;
+  if (HAL_UART_Init(&huart3) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  /* USER CODE BEGIN USART3_Init 2 */
+
+  /* USER CODE END USART3_Init 2 */
+
+}
+
+/**
+  * @brief GPIO Initialization Function
+  * @param None
+  * @retval None
+  */
+static void MX_GPIO_Init(void)
+{
+  GPIO_InitTypeDef GPIO_InitStruct = {0};
+/* USER CODE BEGIN MX_GPIO_Init_1 */
+/* USER CODE END MX_GPIO_Init_1 */
+
+  /* GPIO Ports Clock Enable */
+  __HAL_RCC_GPIOB_CLK_ENABLE();
+
+  /*Configure GPIO pin Output Level */
+  HAL_GPIO_WritePin(GPIOB, GPIO_PIN_6, GPIO_PIN_RESET);
+
+  /*Configure GPIO pin : PB6 */
+  GPIO_InitStruct.Pin = GPIO_PIN_6;
+  GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+  HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
+
+/* USER CODE BEGIN MX_GPIO_Init_2 */
+/* USER CODE END MX_GPIO_Init_2 */
+}
+
+/* USER CODE BEGIN 4 */
+
+/* USER CODE END 4 */
+
+/**
+  * @brief  This function is executed in case of error occurrence.
+  * @retval None
+  */
+void Error_Handler(void)
+{
+  /* USER CODE BEGIN Error_Handler_Debug */
+  /* User can add his own implementation to report the HAL error return state */
+  __disable_irq();
+  while (1)
+  {
+  }
+  /* USER CODE END Error_Handler_Debug */
+}
+
+#ifdef  USE_FULL_ASSERT
+/**
+  * @brief  Reports the name of the source file and the source line number
+  *         where the assert_param error has occurred.
+  * @param  file: pointer to the source file name
+  * @param  line: assert_param error line source number
+  * @retval None
+  */
+void assert_failed(uint8_t *file, uint32_t line)
+{
+  /* USER CODE BEGIN 6 */
+  /* User can add his own implementation to report the file name and line number,
+     ex: printf("Wrong parameters value: file %s on line %d\r\n", file, line) */
+  /* USER CODE END 6 */
+}
+#endif /* USE_FULL_ASSERT */

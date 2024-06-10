@@ -1,0 +1,10 @@
+17:07:30 **** Incremental Build of configuration Debug for project 32x32_st_model_again ****
+make -j4 all 
+arm-none-eabi-size  32x32_st_model_again.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 763984	   5216	  90040	 859240	  d1c68	32x32_st_model_again.elf
+Finished building: default.size.stdout
+ 
+
+17:07:31 Build Finished. 0 errors, 0 warnings. (took 463ms)
+

@@ -1,4 +1,4 @@
-11:34:51 **** Incremental Build of configuration Debug for project test ****
+10:53:30 **** Incremental Build of configuration Debug for project test ****
 make -j4 all 
 arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
 ../Core/Src/main.c: In function 'HAL_I2S_RxCpltCallback':
@@ -27,5 +27,5 @@ Finished building: default.size.stdout
 Finished building: test.list
  
 
-11:34:52 Build Finished. 0 errors, 2 warnings. (took 990ms)
+10:53:32 Build Finished. 0 errors, 2 warnings. (took 2s.792ms)
 

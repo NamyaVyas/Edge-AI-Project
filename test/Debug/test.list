@@ -569,9 +569,9 @@ static void MX_I2S3_Init(void)
  8000602:	4b10      	ldr	r3, [pc, #64]	@ (8000644 <MX_I2S3_Init+0x54>)
  8000604:	2200      	movs	r2, #0
  8000606:	609a      	str	r2, [r3, #8]
-  hi2s3.Init.DataFormat = I2S_DATAFORMAT_16B;
+  hi2s3.Init.DataFormat = I2S_DATAFORMAT_32B;
  8000608:	4b0e      	ldr	r3, [pc, #56]	@ (8000644 <MX_I2S3_Init+0x54>)
- 800060a:	2200      	movs	r2, #0
+ 800060a:	2205      	movs	r2, #5
  800060c:	60da      	str	r2, [r3, #12]
   hi2s3.Init.MCLKOutput = I2S_MCLKOUTPUT_DISABLE;
  800060e:	4b0d      	ldr	r3, [pc, #52]	@ (8000644 <MX_I2S3_Init+0x54>)

@@ -1,0 +1,1597 @@
+{
+    "activations": {
+        "heap_overlay_pool": {
+            "activation_alignment": 4,
+            "buffer_data_size": 0,
+            "buffer_offsets": [
+                {
+                    "buffer_name": "serving_default_input_10_output_array",
+                    "offset": 15616,
+                    "size": 4096
+                },
+                {
+                    "buffer_name": "conv2d_1_output_array",
+                    "offset": 19712,
+                    "size": 65536
+                },
+                {
+                    "buffer_name": "nl_1_nl_output_array",
+                    "offset": 19712,
+                    "size": 65536
+                },
+                {
+                    "buffer_name": "pad_2_output_array",
+                    "offset": 2304,
+                    "size": 82944
+                },
+                {
+                    "buffer_name": "pool_3_output_array",
+                    "offset": 0,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "conv2d_5_output_array",
+                    "offset": 16384,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "nl_5_nl_output_array",
+                    "offset": 32768,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "conv2d_6_output_array",
+                    "offset": 16384,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "conv2d_4_output_array",
+                    "offset": 32768,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "eltwise_7_output_array",
+                    "offset": 0,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "nl_7_nl_output_array",
+                    "offset": 16384,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "conv2d_8_output_array",
+                    "offset": 0,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "nl_8_nl_output_array",
+                    "offset": 32768,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "conv2d_9_output_array",
+                    "offset": 0,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "eltwise_10_output_array",
+                    "offset": 32768,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "nl_10_nl_output_array",
+                    "offset": 0,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "gemm_12_output_array",
+                    "offset": 16384,
+                    "size": 24
+                },
+                {
+                    "buffer_name": "nl_13_output_array",
+                    "offset": 0,
+                    "size": 24
+                }
+            ],
+            "data_alignment": 4,
+            "pool_id": 0,
+            "pool_size": -1,
+            "used_size": 85248
+        }
+    },
+    "activations_alignment": 4,
+    "arguments": "generate --target stm32f4 --name 32x32_st_model -m C:/Glide_work/Project/model_development/saved_models/miniresnet_1stack_32x32.tflite --compression high --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/Namya/AppData/Local/Temp/mxAI_workspace77971191717460053787497113736621 --output C:/Users/Namya/.stm32cubemx/32x32_st_model_output",
+    "c_activations_count": 1,
+    "c_arrays": [
+        {
+            "c_bits": 32,
+            "c_id": 0,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 256,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 64,
+            "name": "conv2d_1_bias_array",
+            "offset": 12544,
+            "scale": [],
+            "size": 64,
+            "tensors": [
+                {
+                    "name": "conv2d_1_bias",
+                    "shape": [
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 1,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 65536,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 16384,
+            "name": "conv2d_1_output_array",
+            "offset": 19712,
+            "scale": [],
+            "size": 16384,
+            "tensors": [
+                {
+                    "name": "conv2d_1_output",
+                    "shape": [
+                        16,
+                        16,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 2,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 12544,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 3136,
+            "name": "conv2d_1_weights_array",
+            "offset": 0,
+            "scale": [],
+            "size": 3136,
+            "tensors": [
+                {
+                    "name": "conv2d_1_weights",
+                    "shape": [
+                        64,
+                        7,
+                        7,
+                        1
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 3,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 256,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 64,
+            "name": "conv2d_4_bias_array",
+            "offset": 324608,
+            "scale": [],
+            "size": 64,
+            "tensors": [
+                {
+                    "name": "conv2d_4_bias",
+                    "shape": [
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 4,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "conv2d_4_output_array",
+            "offset": 32768,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "conv2d_4_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 5,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 16384,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 4096,
+            "name": "conv2d_4_weights_array",
+            "offset": 308224,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "conv2d_4_weights",
+                    "shape": [
+                        64,
+                        1,
+                        1,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 6,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 256,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 64,
+            "name": "conv2d_5_bias_array",
+            "offset": 160256,
+            "scale": [],
+            "size": 64,
+            "tensors": [
+                {
+                    "name": "conv2d_5_bias",
+                    "shape": [
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 7,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "conv2d_5_output_array",
+            "offset": 16384,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "conv2d_5_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 8,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 147456,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 36864,
+            "name": "conv2d_5_weights_array",
+            "offset": 12800,
+            "scale": [],
+            "size": 36864,
+            "tensors": [
+                {
+                    "name": "conv2d_5_weights",
+                    "shape": [
+                        64,
+                        3,
+                        3,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 9,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 256,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 64,
+            "name": "conv2d_6_bias_array",
+            "offset": 307968,
+            "scale": [],
+            "size": 64,
+            "tensors": [
+                {
+                    "name": "conv2d_6_bias",
+                    "shape": [
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 10,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "conv2d_6_output_array",
+            "offset": 16384,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "conv2d_6_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 11,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 147456,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 36864,
+            "name": "conv2d_6_weights_array",
+            "offset": 160512,
+            "scale": [],
+            "size": 36864,
+            "tensors": [
+                {
+                    "name": "conv2d_6_weights",
+                    "shape": [
+                        64,
+                        3,
+                        3,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 12,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 256,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 64,
+            "name": "conv2d_8_bias_array",
+            "offset": 472320,
+            "scale": [],
+            "size": 64,
+            "tensors": [
+                {
+                    "name": "conv2d_8_bias",
+                    "shape": [
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 13,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "conv2d_8_output_array",
+            "offset": 0,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "conv2d_8_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 14,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 147456,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 36864,
+            "name": "conv2d_8_weights_array",
+            "offset": 324864,
+            "scale": [],
+            "size": 36864,
+            "tensors": [
+                {
+                    "name": "conv2d_8_weights",
+                    "shape": [
+                        64,
+                        3,
+                        3,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 15,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 256,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 64,
+            "name": "conv2d_9_bias_array",
+            "offset": 620032,
+            "scale": [],
+            "size": 64,
+            "tensors": [
+                {
+                    "name": "conv2d_9_bias",
+                    "shape": [
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 16,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "conv2d_9_output_array",
+            "offset": 0,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "conv2d_9_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 17,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 147456,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 36864,
+            "name": "conv2d_9_weights_array",
+            "offset": 472576,
+            "scale": [],
+            "size": 36864,
+            "tensors": [
+                {
+                    "name": "conv2d_9_weights",
+                    "shape": [
+                        64,
+                        3,
+                        3,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 18,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "eltwise_10_output_array",
+            "offset": 32768,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "eltwise_10_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 19,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "eltwise_7_output_array",
+            "offset": 0,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "eltwise_7_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 20,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 24,
+            "c_type": "const float",
+            "format": "float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 6,
+            "name": "gemm_12_bias_array",
+            "offset": 632640,
+            "scale": [],
+            "size": 6,
+            "tensors": [
+                {
+                    "name": "gemm_12_bias",
+                    "shape": [
+                        6
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 21,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 24,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 6,
+            "name": "gemm_12_output_array",
+            "offset": 16384,
+            "scale": [],
+            "size": 6,
+            "tensors": [
+                {
+                    "name": "gemm_12_output",
+                    "shape": [
+                        6
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 4,
+            "c_id": 22,
+            "c_mem_pool": "weights",
+            "c_size_in_byte": 12288,
+            "c_type": "const lut4_float",
+            "format": "lut4_float",
+            "is_const": true,
+            "mem_pool": "weights",
+            "n_items": 24576,
+            "name": "gemm_12_weights_array",
+            "offset": 620352,
+            "scale": [],
+            "size": 24576,
+            "tensors": [
+                {
+                    "name": "gemm_12_weights",
+                    "shape": [
+                        6,
+                        4096
+                    ]
+                }
+            ],
+            "zeropoint": [],
+            "zeros": 0
+        },
+        {
+            "c_bits": 32,
+            "c_id": 23,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "nl_10_nl_output_array",
+            "offset": 0,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "nl_10_nl_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 24,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 24,
+            "c_type": "float",
+            "format": "float",
+            "io_type": "output",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 6,
+            "name": "nl_13_output_array",
+            "offset": 0,
+            "scale": [],
+            "size": 6,
+            "tensors": [
+                {
+                    "name": "nl_13_output",
+                    "shape": [
+                        6
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 25,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 65536,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 16384,
+            "name": "nl_1_nl_output_array",
+            "offset": 19712,
+            "scale": [],
+            "size": 16384,
+            "tensors": [
+                {
+                    "name": "nl_1_nl_output",
+                    "shape": [
+                        16,
+                        16,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 26,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "nl_5_nl_output_array",
+            "offset": 32768,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "nl_5_nl_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 27,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "nl_7_nl_output_array",
+            "offset": 16384,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "nl_7_nl_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 28,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "nl_8_nl_output_array",
+            "offset": 32768,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "nl_8_nl_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 29,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 82944,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 20736,
+            "name": "pad_2_output_array",
+            "offset": 2304,
+            "scale": [],
+            "size": 20736,
+            "tensors": [
+                {
+                    "name": "pad_2_output",
+                    "shape": [
+                        18,
+                        18,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 30,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 16384,
+            "c_type": "float",
+            "format": "float",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 4096,
+            "name": "pool_3_output_array",
+            "offset": 0,
+            "scale": [],
+            "size": 4096,
+            "tensors": [
+                {
+                    "name": "pool_3_output",
+                    "shape": [
+                        8,
+                        8,
+                        64
+                    ]
+                }
+            ],
+            "zeropoint": []
+        },
+        {
+            "c_bits": 32,
+            "c_id": 31,
+            "c_mem_pool": "**default**",
+            "c_size_in_byte": 4096,
+            "c_type": "float",
+            "format": "float",
+            "io_type": "input",
+            "is_const": false,
+            "mem_pool": "activations",
+            "n_items": 1024,
+            "name": "serving_default_input_10_output_array",
+            "offset": 15616,
+            "scale": [],
+            "size": 1024,
+            "tensors": [
+                {
+                    "name": "serving_default_input_10_output",
+                    "shape": [
+                        32,
+                        32,
+                        1
+                    ]
+                }
+            ],
+            "zeropoint": []
+        }
+    ],
+    "c_arrays_n": 32,
+    "c_layers": [
+        {
+            "c_forward": [
+                "forward_conv2d_if32of32wf32"
+            ],
+            "c_id": 0,
+            "is_wrapped": "",
+            "layer_type": "Conv2D",
+            "m_id": 0,
+            "macc": 802880,
+            "name": "conv2d_1",
+            "op_by_type": {
+                "smul_f32_f32": 802880
+            },
+            "rom": 12800,
+            "tensors": {
+                "inputs": [
+                    "serving_default_input_10_output"
+                ],
+                "outputs": [
+                    "conv2d_1_output"
+                ],
+                "scratchs": [],
+                "weights": [
+                    "conv2d_1_weights",
+                    "conv2d_1_bias"
+                ]
+            },
+            "weight_sparsity": [
+                0.0,
+                3200,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_relu"
+            ],
+            "c_id": 1,
+            "is_wrapped": "",
+            "layer_type": "Nonlinearity",
+            "m_id": 1,
+            "macc": 16384,
+            "name": "nl_1_nl",
+            "op_by_type": {
+                "op_f32_f32": 16384
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "conv2d_1_output"
+                ],
+                "outputs": [
+                    "nl_1_nl_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_pad"
+            ],
+            "c_id": 2,
+            "is_wrapped": "",
+            "layer_type": "Pad",
+            "m_id": 2,
+            "macc": 0,
+            "name": "pad_2",
+            "op_by_type": {
+                "smul_f32_f32": 0
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "nl_1_nl_output"
+                ],
+                "outputs": [
+                    "pad_2_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_mp"
+            ],
+            "c_id": 3,
+            "is_wrapped": "",
+            "layer_type": "Pool",
+            "m_id": 3,
+            "macc": 36864,
+            "name": "pool_3",
+            "op_by_type": {
+                "smul_f32_f32": 36864
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "pad_2_output"
+                ],
+                "outputs": [
+                    "pool_3_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_conv2d_if32of32wf32"
+            ],
+            "c_id": 4,
+            "is_wrapped": "",
+            "layer_type": "Conv2D",
+            "m_id": 5,
+            "macc": 2359360,
+            "name": "conv2d_5",
+            "op_by_type": {
+                "smul_f32_f32": 2359360
+            },
+            "rom": 147712,
+            "tensors": {
+                "inputs": [
+                    "pool_3_output"
+                ],
+                "outputs": [
+                    "conv2d_5_output"
+                ],
+                "scratchs": [],
+                "weights": [
+                    "conv2d_5_weights",
+                    "conv2d_5_bias"
+                ]
+            },
+            "weight_sparsity": [
+                0.0,
+                36928,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_relu"
+            ],
+            "c_id": 5,
+            "is_wrapped": "",
+            "layer_type": "Nonlinearity",
+            "m_id": 5,
+            "macc": 4096,
+            "name": "nl_5_nl",
+            "op_by_type": {
+                "op_f32_f32": 4096
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "conv2d_5_output"
+                ],
+                "outputs": [
+                    "nl_5_nl_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_conv2d_if32of32wf32"
+            ],
+            "c_id": 6,
+            "is_wrapped": "",
+            "layer_type": "Conv2D",
+            "m_id": 6,
+            "macc": 2359360,
+            "name": "conv2d_6",
+            "op_by_type": {
+                "smul_f32_f32": 2359360
+            },
+            "rom": 147712,
+            "tensors": {
+                "inputs": [
+                    "nl_5_nl_output"
+                ],
+                "outputs": [
+                    "conv2d_6_output"
+                ],
+                "scratchs": [],
+                "weights": [
+                    "conv2d_6_weights",
+                    "conv2d_6_bias"
+                ]
+            },
+            "weight_sparsity": [
+                0.0,
+                36928,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_conv2d_if32of32wf32"
+            ],
+            "c_id": 7,
+            "is_wrapped": "",
+            "layer_type": "Conv2D",
+            "m_id": 4,
+            "macc": 262208,
+            "name": "conv2d_4",
+            "op_by_type": {
+                "smul_f32_f32": 262208
+            },
+            "rom": 16640,
+            "tensors": {
+                "inputs": [
+                    "pool_3_output"
+                ],
+                "outputs": [
+                    "conv2d_4_output"
+                ],
+                "scratchs": [],
+                "weights": [
+                    "conv2d_4_weights",
+                    "conv2d_4_bias"
+                ]
+            },
+            "weight_sparsity": [
+                0.0,
+                4160,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_eltwise"
+            ],
+            "c_id": 8,
+            "is_wrapped": "",
+            "layer_type": "Eltwise/add",
+            "m_id": 7,
+            "macc": 4096,
+            "name": "eltwise_7",
+            "op_by_type": {
+                "op_f32_f32": 4096
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "conv2d_6_output",
+                    "conv2d_4_output"
+                ],
+                "outputs": [
+                    "eltwise_7_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_relu"
+            ],
+            "c_id": 9,
+            "is_wrapped": "",
+            "layer_type": "Nonlinearity",
+            "m_id": 7,
+            "macc": 4096,
+            "name": "nl_7_nl",
+            "op_by_type": {
+                "op_f32_f32": 4096
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "eltwise_7_output"
+                ],
+                "outputs": [
+                    "nl_7_nl_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_conv2d_if32of32wf32"
+            ],
+            "c_id": 10,
+            "is_wrapped": "",
+            "layer_type": "Conv2D",
+            "m_id": 8,
+            "macc": 2359360,
+            "name": "conv2d_8",
+            "op_by_type": {
+                "smul_f32_f32": 2359360
+            },
+            "rom": 147712,
+            "tensors": {
+                "inputs": [
+                    "nl_7_nl_output"
+                ],
+                "outputs": [
+                    "conv2d_8_output"
+                ],
+                "scratchs": [],
+                "weights": [
+                    "conv2d_8_weights",
+                    "conv2d_8_bias"
+                ]
+            },
+            "weight_sparsity": [
+                0.0,
+                36928,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_relu"
+            ],
+            "c_id": 11,
+            "is_wrapped": "",
+            "layer_type": "Nonlinearity",
+            "m_id": 8,
+            "macc": 4096,
+            "name": "nl_8_nl",
+            "op_by_type": {
+                "op_f32_f32": 4096
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "conv2d_8_output"
+                ],
+                "outputs": [
+                    "nl_8_nl_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_conv2d_if32of32wf32"
+            ],
+            "c_id": 12,
+            "is_wrapped": "",
+            "layer_type": "Conv2D",
+            "m_id": 9,
+            "macc": 2359360,
+            "name": "conv2d_9",
+            "op_by_type": {
+                "smul_f32_f32": 2359360
+            },
+            "rom": 147712,
+            "tensors": {
+                "inputs": [
+                    "nl_8_nl_output"
+                ],
+                "outputs": [
+                    "conv2d_9_output"
+                ],
+                "scratchs": [],
+                "weights": [
+                    "conv2d_9_weights",
+                    "conv2d_9_bias"
+                ]
+            },
+            "weight_sparsity": [
+                0.0,
+                36928,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_eltwise"
+            ],
+            "c_id": 13,
+            "is_wrapped": "",
+            "layer_type": "Eltwise/add",
+            "m_id": 10,
+            "macc": 4096,
+            "name": "eltwise_10",
+            "op_by_type": {
+                "op_f32_f32": 4096
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "conv2d_9_output",
+                    "nl_7_nl_output"
+                ],
+                "outputs": [
+                    "eltwise_10_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_relu"
+            ],
+            "c_id": 14,
+            "is_wrapped": "",
+            "layer_type": "Nonlinearity",
+            "m_id": 10,
+            "macc": 4096,
+            "name": "nl_10_nl",
+            "op_by_type": {
+                "op_f32_f32": 4096
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "eltwise_10_output"
+                ],
+                "outputs": [
+                    "nl_10_nl_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_dense"
+            ],
+            "c_id": 15,
+            "is_wrapped": "",
+            "layer_type": "Dense",
+            "m_id": 12,
+            "macc": 24582,
+            "name": "gemm_12",
+            "op_by_type": {
+                "smul_f32_f4": 24582
+            },
+            "rom": 12312,
+            "tensors": {
+                "inputs": [
+                    "nl_10_nl_output"
+                ],
+                "outputs": [
+                    "gemm_12_output"
+                ],
+                "scratchs": [],
+                "weights": [
+                    "gemm_12_weights",
+                    "gemm_12_bias"
+                ]
+            },
+            "weight_sparsity": [
+                null,
+                24582,
+                0
+            ]
+        },
+        {
+            "c_forward": [
+                "forward_sm"
+            ],
+            "c_id": 16,
+            "is_wrapped": "",
+            "layer_type": "Nonlinearity",
+            "m_id": 13,
+            "macc": 90,
+            "name": "nl_13",
+            "op_by_type": {
+                "op_f32_f32": 90
+            },
+            "rom": 0,
+            "tensors": {
+                "inputs": [
+                    "gemm_12_output"
+                ],
+                "outputs": [
+                    "nl_13_output"
+                ],
+                "scratchs": [],
+                "weights": []
+            },
+            "weight_sparsity": [
+                0.0,
+                1,
+                0
+            ]
+        }
+    ],
+    "c_name": "32x32_st_model",
+    "c_nodes_n": 17,
+    "c_weights_count": 1,
+    "c_weights_header": 0,
+    "compilation_options": {
+        "compression": "high",
+        "optimization": "balanced",
+        "options": [
+            "allocate-inputs",
+            "allocate-outputs"
+        ]
+    },
+    "data_alignment": 4,
+    "date_time": "Tue May 28 15:40:59 2024",
+    "inputs": [
+        "serving_default_input_10_output"
+    ],
+    "macc": 10605024,
+    "memory_footprint": {
+        "activations": 85248,
+        "io": [
+            0,
+            0
+        ],
+        "series": "generic",
+        "weights": 632664
+    },
+    "memory_pools": [],
+    "model_fmt": "float",
+    "model_name": "miniresnet_1stack_32x32",
+    "model_signature": "0x9e32513be5474a70e724205d7dbafb1c",
+    "outputs": [
+        "nl_13_output"
+    ],
+    "st_ai_version": "9.0.0-19802",
+    "tool_version": "9.0.0-19802",
+    "type": "tflite",
+    "version": "1.2",
+    "weights": {
+        "weights_array": {
+            "buffer_data_size": 632664,
+            "buffer_offsets": [
+                {
+                    "buffer_name": "conv2d_1_bias_array",
+                    "offset": 12544,
+                    "size": 256
+                },
+                {
+                    "buffer_name": "conv2d_1_weights_array",
+                    "offset": 0,
+                    "size": 12544
+                },
+                {
+                    "buffer_name": "conv2d_4_bias_array",
+                    "offset": 324608,
+                    "size": 256
+                },
+                {
+                    "buffer_name": "conv2d_4_weights_array",
+                    "offset": 308224,
+                    "size": 16384
+                },
+                {
+                    "buffer_name": "conv2d_5_bias_array",
+                    "offset": 160256,
+                    "size": 256
+                },
+                {
+                    "buffer_name": "conv2d_5_weights_array",
+                    "offset": 12800,
+                    "size": 147456
+                },
+                {
+                    "buffer_name": "conv2d_6_bias_array",
+                    "offset": 307968,
+                    "size": 256
+                },
+                {
+                    "buffer_name": "conv2d_6_weights_array",
+                    "offset": 160512,
+                    "size": 147456
+                },
+                {
+                    "buffer_name": "conv2d_8_bias_array",
+                    "offset": 472320,
+                    "size": 256
+                },
+                {
+                    "buffer_name": "conv2d_8_weights_array",
+                    "offset": 324864,
+                    "size": 147456
+                },
+                {
+                    "buffer_name": "conv2d_9_bias_array",
+                    "offset": 620032,
+                    "size": 256
+                },
+                {
+                    "buffer_name": "conv2d_9_weights_array",
+                    "offset": 472576,
+                    "size": 147456
+                },
+                {
+                    "buffer_name": "gemm_12_bias_array",
+                    "offset": 632640,
+                    "size": 24
+                },
+                {
+                    "buffer_name": "gemm_12_weights_array",
+                    "offset": 620352,
+                    "size": 12288
+                }
+            ],
+            "pool_size": -1,
+            "used_size": 632664
+        }
+    }
+}
